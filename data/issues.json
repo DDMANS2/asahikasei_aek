@@ -1,6 +1,324 @@
 {
   "issues": [
     {
+      "date": "2026-11-29",
+      "title": {
+        "ko": "CATL·현대 교환식 배터리 제휴, GAC 수류탄 시험 팩, 성일하이텍 스페인 재활용 허가",
+        "en": "CATL–Hyundai battery-swap tie-up, GAC's grenade-tested pack, Sungeel's Spanish recycling permit",
+        "ja": "CATLと現代の電池交換提携、GACの手榴弾試験パック、ソンイルハイテクのスペイン再資源化許可"
+      },
+      "summary": {
+        "ko": "베이징현대가 CATL과 교환식 배터리 협력을 맺고 2027년 '아이오닉 M'에 적용할 계획입니다. GAC의 안전 강화 팩, 미국 나트륨이온 공장 신청, 스페인 재활용 허가 등도 함께 전합니다.",
+        "en": "Beijing Hyundai tied up with CATL on battery swapping for its planned 2027 IONIQ M. The issue also covers GAC's safety-focused pack, a US sodium-ion plant application and a Spanish recycling permit.",
+        "ja": "北京現代がCATLと電池交換で提携し、2027年の「IONIQ M」に適用する計画です。GACの安全強化パック、米国のナトリウムイオン工場申請、スペインのリサイクル許可なども伝えます。"
+      },
+      "highlights": {
+        "ko": [
+          "베이징현대가 CATL 교환식 배터리 제휴 체결, 2027년 아이오닉 M 출시 예정입니다.",
+          "GAC가 수류탄 폭발 시험을 거친 '단샤 배터리 3.0' 팩을 공개했습니다(회사 측 발표).",
+          "성일하이텍의 스페인 합작 재활용 공장이 환경허가를 받았고, 美 나트륨이온 공장은 FTZ 신청이 접수됐습니다."
+        ],
+        "en": [
+          "Beijing Hyundai signed a battery-swap deal with CATL; the IONIQ M is planned for 2027.",
+          "GAC unveiled the Danxia Battery 3.0 pack tested against a grenade blast (company claim).",
+          "Sungeel's Spanish recycling JV got its environmental permit, and a US sodium-ion plant's FTZ application was docketed."
+        ],
+        "ja": [
+          "北京現代がCATLと電池交換で提携、IONIQ Mは2027年発売予定です。",
+          "GACが手榴弾爆発試験を行った「丹霞電池3.0」パックを公開しました(会社側発表)。",
+          "ソンイルハイテクのスペイン合弁リサイクル工場が環境許可を取得し、米ナトリウムイオン工場のFTZ申請が受理されました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "배터리 스와핑(교환식 배터리)",
+          "en": "Battery swapping",
+          "ja": "バッテリースワップ(電池交換)"
+        },
+        "desc": {
+          "ko": "전기차를 충전하는 대신, 방전된 배터리 팩을 교환소에서 충전된 팩으로 통째로 바꾸는 방식입니다. 주유하듯 몇 분 만에 끝날 수 있지만, 교환소와 표준화된 팩이 필요합니다.",
+          "en": "Instead of plugging in to charge, the driver swaps a drained battery pack for a charged one at a station. It can take only minutes, like refueling, but it needs stations and standardized packs.",
+          "ja": "充電する代わりに、放電したバッテリーパックを交換ステーションで充電済みのものにまるごと入れ替える方式です。給油のように数分で済む可能性がありますが、ステーションと標準化されたパックが必要です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "catl-beijing-hyundai-swap-20261127",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "CATL·베이징현대",
+            "en": "CATL / Beijing Hyundai",
+            "ja": "CATL・北京現代"
+          },
+          "title": {
+            "ko": "베이징현대, CATL 교환식 배터리 시스템 도입…2027년 '아이오닉 M' 투입",
+            "en": "Beijing Hyundai adopts CATL battery-swap system for IONIQ M due in 2027",
+            "ja": "北京現代、CATLの交換式バッテリー採用へ…2027年「IONIQ M」に搭載"
+          },
+          "summary": {
+            "ko": "현대차 중국 합작사 베이징현대가 27일 광저우 모터쇼에서 콘셉트카 '머큐리'를 공개하고, CATL과 배터리 교환 분야 전략 협력 계약을 맺었다고 보도됐습니다. 양산형 '아이오닉 M'은 2027년 출시 예정이며, CATL의 '초코 스왑' 방식에 대응하는 합작사 첫 교환식 차량이 됩니다. 출시 일정은 예정이며 확정된 판매 실적은 아닙니다.",
+            "en": "Beijing Hyundai, Hyundai's joint venture in China, showed its Mercury concept car at the Guangzhou auto show on Nov. 27. Reports say it also signed a strategic battery-swap deal with CATL. The production IONIQ M is planned for 2027 and would be the JV's first swap-capable car; the schedule is a plan, not a confirmed result.",
+            "ja": "現代自動車の中国合弁、北京現代は27日、広州モーターショーでコンセプトカー「Mercury」を公開し、CATLと電池交換分野の戦略協力協定を結んだと報じられました。量産型「IONIQ M」は2027年発売予定で、CATLの「Choco(チョコ)交換」方式に対応する合弁初の交換式車両になります。発売時期は予定であり、確定した販売実績ではありません。"
+          },
+          "background": {
+            "ko": "교환식 배터리는 충전 대신 충전된 배터리 팩을 통째로 바꿔 끼우는 방식입니다. CATL은 이미 훙치·창안·아크폭스·치루이 iCAR·GAC 아이온 등과 승용차용 교환 제휴를 맺어 왔다고 합니다. 이번 제휴는 외국계 합작사까지 교환망 참여 업체가 넓어졌음을 보여주지만, 교환소 확충과 '서비스형 배터리' 수용도가 과제로 지적됩니다.",
+            "en": "Battery swapping means exchanging a charged pack instead of waiting to charge the car. CATL has reportedly already signed passenger-car swap partnerships with brands such as Hongqi, Changan, Arcfox, iCAR and GAC Aion. The new deal shows the network reaching a foreign-brand JV, though analysts point to swap-station coverage and consumer acceptance of battery-as-a-service as challenges.",
+            "ja": "電池交換とは、充電を待つ代わりに充電済みのパックごと入れ替える方式です。CATLはすでに紅旗、長安、アルクフォックス、奇瑞iCAR、GACアイオンなどと乗用車向けの交換提携を結んできたとされます。今回の提携は外資系合弁にも交換網が広がることを示しますが、交換ステーションの拡充や「サービスとしての電池」の受容性が課題と指摘されています。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "ChinaEVHome",
+            "date": "2026-11-27",
+            "url": "https://chinaevhome.com/2026/11/27/hyundais-china-jv-taps-catl-battery-swap-system-for-new-ioniq-m-suv/"
+          },
+          "related": [
+            {
+              "name": "Longbridge: Beijing Hyundai IONIQ M to Integrate CATL's Choco Battery Swap",
+              "url": "https://longbridge.com/en/news/307021939"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "교환식 팩은 반복 사용·고안전 요구가 크고 CATL 셀 물량 확대로 이어질 수 있어, 내열·안전성이 높은 분리막의 가치가 부각될 가능성이 있습니다.",
+              "en": "Swap packs are used repeatedly and demand high safety, and they may lift CATL's cell volumes, which could raise the value of heat-resistant, high-quality separators.",
+              "ja": "交換式パックは繰り返し使用され高い安全性が求められ、CATLのセル数量拡大につながる可能性があるため、耐熱性・品質の高いセパレータの価値が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "CATL의 분리막 조달은 중국 현지 업체 비중이 높은 것으로 알려져 있어, 이 수요가 하이포어·셀가드로 직결되기는 어려울 수 있습니다. 교환 규격이 표준화되면 조달 단가 압박이 커질 가능성도 있습니다.",
+              "en": "CATL is generally understood to source separators mostly from local Chinese makers, so this demand may not flow directly to Hipore or Celgard. Standardized swap packs could also add price pressure.",
+              "ja": "CATLのセパレータ調達は中国地場メーカーの比率が高いとされ、この需要がHipore/Celgardに直結しにくい可能性があります。交換規格の標準化が進めば、調達価格への圧力が強まる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "gac-danxia-battery-3-20261128",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "GAC 단샤 배터리 3.0",
+            "en": "GAC Danxia Battery 3.0",
+            "ja": "GAC「丹霞電池3.0」"
+          },
+          "title": {
+            "ko": "GAC, 수류탄 폭발에도 견디는 '단샤 배터리 3.0' 팩 공개",
+            "en": "GAC unveils Danxia Battery 3.0 pack that survived a grenade blast test",
+            "ja": "GAC、手榴弾の爆発に耐える「丹霞電池3.0」パックを公開"
+          },
+          "summary": {
+            "ko": "중국 GAC가 광저우 모터쇼에서 차체 하부 보호 구조를 갖춘 '단샤 배터리 3.0' 팩을 공개했습니다. 회사 측은 팩 바로 아래에서 82-2형 수류탄을 터뜨리는 시험 영상을 공개했고, 측면 기둥 충돌 시험(시속 32km)에서도 셀 침입이 없었다고 설명했습니다. 2mm 누액을 3초 안에 감지한다고도 밝혔으며, 모두 회사 측 발표입니다.",
+            "en": "China's GAC showed its Danxia Battery 3.0 pack, with underbody protection, at the Guangzhou auto show. The company released a video of an 82-2 type grenade blast under the pack and said no cells were penetrated in a 32 km/h side-pole crash test. It also says the system detects a 2 mm leak within three seconds; all of this is the company's own claim.",
+            "ja": "中国のGACは広州モーターショーで、車体下部の保護構造を備えた「丹霞電池3.0」パックを公開しました。同社はパックの真下で82-2型手榴弾を爆発させる試験映像を示し、時速32kmの側面ポール衝突試験でもセルへの侵入はなかったと説明しています。2mmの漏液を3秒以内に検知するとも述べており、いずれも会社側の発表です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "CarNewsChina",
+            "date": "2026-11-28",
+            "url": "https://carnewschina.com/2026/11/28/gac-released-a-battery-that-can-withstand-a-hand-grenade-blast-video/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "전기차 안전성 경쟁이 심해지면 셀 내부 단락을 막는 내열 분리막의 중요성이 커질 수 있습니다.",
+              "en": "As EV makers compete on safety, heat-resistant separators that prevent internal short circuits may gain importance.",
+              "ja": "EVの安全性競争が強まれば、セル内部の短絡を防ぐ耐熱セパレータの重要性が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "이번 발표는 셀 소재가 아닌 팩 구조 보호가 중심이라 분리막에 대한 직접 영향은 거의 없습니다.",
+              "en": "The announcement centers on pack structure rather than cell materials, so direct impact on separators is minimal.",
+              "ja": "今回の発表はセル材料ではなくパック構造の保護が中心で、セパレータへの直接的な影響はほぼありません。"
+            }
+          }
+        },
+        {
+          "id": "peak-energy-sodium-ion-ftz-20261128",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "피크 에너지",
+            "en": "Peak Energy",
+            "ja": "Peak Energy"
+          },
+          "title": {
+            "ko": "美 해외무역지대위원회, 피크에너지 나트륨이온 배터리 공장 하위지대 신청 접수",
+            "en": "US FTZ Board dockets subzone application for Peak Energy's sodium-ion battery plant",
+            "ja": "米FTZ委員会、Peak Energyのナトリウムイオン電池工場のサブゾーン申請を受理"
+          },
+          "summary": {
+            "ko": "미국 해외무역지대(FTZ) 위원회가 11월 24일, 새크라멘토 항만구가 낸 피크에너지 나트륨이온 배터리 공장용 FTZ 143 하위지대 지정 신청서를 정식 접수했다고 보도됐습니다. 이 시설은 연간 4GWh 규모의 나트륨이온 ESS 생산을 목표로 합니다. 접수는 심사 시작 단계이며 승인이 확정된 것은 아닙니다.",
+            "en": "A report says the US Foreign-Trade Zones Board formally docketed, on Nov. 24, an application from the Sacramento-Yolo Port District for an FTZ 143 subzone for Peak Energy's sodium-ion battery plant. The site aims to reach 4 GWh a year of sodium-ion energy-storage production. Docketing only starts the review; approval is not confirmed.",
+            "ja": "米外国貿易地域(FTZ)委員会が11月24日、サクラメント・ヨロ港湾地区によるPeak Energyのナトリウムイオン電池工場向けFTZ 143サブゾーン指定の申請を正式に受理したと報じられました。同施設は年間4GWh規模のナトリウムイオン蓄電システム生産を目指します。受理は審査の開始段階で、承認が確定したわけではありません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "CASRAI",
+            "date": "2026-11-28",
+            "url": "https://casrai.org/news/ftz-board-peak-energy-technologies-sodium-ion-battery-subzone-143-2026-23937"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미국 내 나트륨이온 ESS 공장이 늘면 현지 생산 전지용 분리막 수요가 새로 생길 가능성이 있습니다.",
+              "en": "More US sodium-ion storage plants could create new demand for separators in locally made cells.",
+              "ja": "米国内でナトリウムイオン蓄電池工場が増えれば、現地生産電池向けのセパレータ需要が新たに生まれる可能性があります。"
+            },
+            "cons": {
+              "ko": "나트륨이온이 일부 ESS 용도에서 리튬이온을 대체하면 리튬이온용 분리막 수요를 잠식할 수 있고, 규격·가격 요건이 달라질 수도 있습니다.",
+              "en": "If sodium-ion displaces lithium-ion in some storage uses, it could erode lithium-ion separator demand, and specifications and price targets may differ.",
+              "ja": "ナトリウムイオンが一部の蓄電用途でリチウムイオンを代替すれば、リチウムイオン用セパレータ需要を侵食する可能性があり、仕様や価格要件も異なる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "catl-financing-deals-20261128",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 금융·계약",
+            "en": "CATL deals",
+            "ja": "CATLの資金・契約"
+          },
+          "title": {
+            "ko": "CATL, 크레디 아그리콜과 5억 달러 판매금융 협약…자사주 매입·로팔 계약도 보도",
+            "en": "CATL signs $500M sales-finance pact with Crédit Agricole; buyback and Lopal contract also reported",
+            "ja": "CATL、クレディ・アグリコルと5億ドルの販売金融協定…自社株買い・ロパル契約も報道"
+          },
+          "summary": {
+            "ko": "한 투자 매체는 CATL이 11월 20일 크레디 아그리콜 그룹과 ESS 사업과 해외 파트너 지원을 위한 5억 달러 규모 판매금융 기본협약을 맺었다고 정리했습니다. 같은 보도에 따르면 장쑤 로팔 테크놀로지는 CATL과 2027·2028년 각각 연 25억 위안 한도의 기본계약을 공시했고, CATL은 약 3천만 위안어치 A주를 자사주로 매입했습니다. 이 내용은 2차 매체의 주간 정리로, 협약 체결일은 11월 20일이라 최근 48시간 새 사건은 아닙니다.",
+            "en": "An investment news site recapped that CATL signed a $500 million sales-finance framework with Crédit Agricole Group on Nov. 20 to support energy-storage projects and overseas partners. It also reports that Jiangsu Lopal Technology disclosed a framework contract with CATL with annual caps of RMB 2.5 billion for 2027 and 2028, and that CATL bought back about RMB 30 million of its A-shares. This is a secondary weekly recap, and the pact itself dates from Nov. 20, so it is not strictly a 48-hour event.",
+            "ja": "投資系メディアは、CATLが11月20日にクレディ・アグリコル・グループと、ESS事業や海外パートナー支援のための5億ドル規模の販売金融基本協定を結んだと伝えました。同報道によれば、江蘇ロパル・テクノロジーはCATLとの2027年・2028年各年25億元を上限とする基本契約を開示し、CATLは約3,000万元分のA株を自社株買いしました。これは二次メディアの週次まとめで、協定の締結日は11月20日のため、直近48時間の出来事ではありません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Boerse-Global (ad-hoc-news)",
+            "date": "2026-11-28",
+            "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/catl-s-busy-week-buyback-500-million-financing-pact-and-a-700-km-swap-battery/70566104"
+          },
+          "related": [
+            {
+              "name": "Boerse-Global: CATL Packs a Week of Deals",
+              "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/catl-packs-a-week-of-deals-german-cathode-cargo-a-100-kwh-swap-pack-and-a-500-million-finance-pact/70565483"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS 판매금융이 확대되면 글로벌 ESS 프로젝트가 늘어 전지 전체, 나아가 분리막 수요를 떠받칠 가능성이 있습니다.",
+              "en": "Wider sales financing for ESS could support more global storage projects and overall cell demand, and in turn separator demand.",
+              "ja": "ESS向け販売金融が広がれば、世界のESS案件が増えて電池全体、ひいてはセパレータ需要を下支えする可能性があります。"
+            },
+            "cons": {
+              "ko": "CATL이 금융·소재 조달망까지 넓히며 규모를 키우면 중국 내 공급망 결속이 강해져, 해외 소재사의 가격·점유율 경쟁이 심해질 수 있습니다.",
+              "en": "As CATL builds out financing and supply-chain ties, its China-centered supply chain may tighten, intensifying price and share competition for overseas materials makers.",
+              "ja": "CATLが金融・調達網まで広げて規模を拡大すれば、中国内サプライチェーンの結びつきが強まり、海外素材メーカーの価格・シェア競争が激しくなる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "sungeel-hitech-spain-permit-20261128",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "성일하이텍",
+            "en": "Sungeel Hitech",
+            "ja": "SUNGEEL HITECH"
+          },
+          "title": {
+            "ko": "성일하이텍·스페인 합작 폐배터리 공장, 통합환경허가 승인",
+            "en": "Sungeel Hitech's Spanish battery-recycling JV wins integrated environmental permit",
+            "ja": "ソンイルハイテクのスペイン合弁リサイクル工場、統合環境許可を取得"
+          },
+          "summary": {
+            "ko": "스페인 나바라주 정부가 성일하이텍과 현지 기업 비플래닛팩토리의 합작사 설립 폐배터리 재활용 공장에 통합환경허가를 승인했다고 보도됐습니다. 보도에 따르면 투자액은 273억 원이며, 연간 전기차 2만5천 대분을 처리해 블랙매스 약 1만 톤을 생산할 계획입니다. 계획 수치는 보도 내용이며 가동 시점은 기사에 명시되지 않았습니다.",
+            "en": "Spain's Navarra regional government has approved an integrated environmental permit for a battery-recycling plant run by a joint venture of Korea's Sungeel Hitech and local firm Be Planet Factory, according to a Korean report. The plant reportedly involves KRW 27.3 billion in investment and plans to process batteries from about 25,000 EVs a year into roughly 10,000 tonnes of black mass. These are planned figures, and the start-up date is not stated in the article.",
+            "ja": "スペイン・ナバーラ州政府が、韓国のソンイルハイテクと現地企業ビ・プラネット・ファクトリーの合弁による使用済み電池リサイクル工場に、統合環境許可を承認したと報じられました。報道によると投資額は273億ウォンで、年間EV約2万5,000台分を処理し、ブラックマス約1万トンを生産する計画です。数値は計画であり、稼働時期は記事に明記されていません。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "한국신용신문",
+            "date": "2026-11-28",
+            "url": "https://www.creditnews.kr/news/articleView.html?idxno=33003"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "유럽 리사이클 거점 확대는 역내 배터리 순환 체계를 키워 장기적으로 규제 대응 환경을 정비하는 데 도움이 될 수 있습니다.",
+              "en": "More recycling capacity in Europe may help build a regional battery loop and support regulatory compliance over the long term.",
+              "ja": "欧州のリサイクル拠点拡大は域内の電池循環体制を整え、長期的に規制対応の環境づくりに役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "블랙매스는 주로 금속 회수가 목적이라 분리막 사업에 직접적인 영향은 거의 없습니다.",
+              "en": "Black mass is mainly for metal recovery, so the direct effect on the separator business is minimal.",
+              "ja": "ブラックマスは主に金属回収が目的で、セパレータ事業への直接的な影響はほぼありません。"
+            }
+          }
+        },
+        {
+          "id": "gm-ultium-production-issues-20261128",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "GM 얼티엄 배터리",
+            "en": "GM Ultium",
+            "ja": "GM「Ultium」"
+          },
+          "title": {
+            "ko": "GM '얼티엄' 양산 난항 분석…모듈 조립 자동화 차질, 하이니켈·LFP·LMR로 다변화",
+            "en": "Analysis: GM's Ultium rollout hit module-assembly snags as GM diversifies to high-nickel, LFP and LMR",
+            "ja": "GM「Ultium」量産難航の分析…モジュール組立の自動化に支障、ハイニッケル・LFP・LMRへ多様化"
+          },
+          "summary": {
+            "ko": "국내 매체가 전한 한 EV 저널리스트의 온라인 분석에 따르면, GM 얼티엄 배터리는 모듈 조립 자동화 설비 문제와 공장 가동 지연을 겪었고 얼티엄 브랜드도 폐기됐습니다. GM은 장비사에 생산기술 인력을 보내고 수동 모듈 조립라인을 추가했으며, 하이니켈·LFP·LMR 포트폴리오를 구축하는 전략으로 알려졌습니다. 개인 분석을 인용한 보도이므로 GM의 공식 설명으로 확인된 내용은 아닙니다.",
+            "en": "A Korean outlet, citing an online analysis by an EV journalist, reports that GM's Ultium batteries ran into module-assembly automation problems and plant delays, and that the Ultium brand has been dropped. GM reportedly sent production engineers to equipment suppliers and added manual module lines, while building a portfolio of high-nickel, LFP and LMR cells. This relies on one analyst's view, not a confirmed GM statement.",
+            "ja": "韓国メディアが伝えたEVジャーナリストのオンライン分析によると、GMのUltium電池はモジュール組立の自動化設備の不具合や工場稼働の遅れに直面し、Ultiumブランドも廃止されたとされます。GMは装置メーカーに生産技術者を派遣し、手作業のモジュール組立ラインを追加したほか、ハイニッケル・LFP・LMRのポートフォリオを構築する戦略と伝えられています。個人の分析を引用した報道であり、GMの公式説明として確認されたものではありません。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "The Guru(Investing.com 한국어판 전재)",
+            "date": "2026-11-28",
+            "url": "https://kr.investing.com/news/stock-market-news/article-2192105"
+          },
+          "related": [
+            {
+              "name": "THE GURU 원문",
+              "url": "https://www.theguru.co.kr/news/article.html?no=110311"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "GM이 LFP·LMR 등 셀 종류를 늘리고 LG에너지솔루션과의 미국 합작 생산을 이어가면, 미국 내 셀 생산용 분리막 수요가 유지될 가능성이 있습니다.",
+              "en": "If GM widens its cell mix (LFP, LMR) and keeps US production with LG Energy Solution, separator demand for US-made cells may hold up.",
+              "ja": "GMがLFPやLMRなどセルの種類を広げ、LGエナジーソリューションとの米国合弁生産を続ければ、米国内セル生産向けのセパレータ需要が維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "조립 차질로 EV 생산 일정이 늦어지면 북미 셀 가동률과 분리막 출하 시점이 밀릴 수 있습니다.",
+              "en": "If assembly problems delay EV output, North American cell utilization and separator shipments could slip.",
+              "ja": "組立トラブルでEV生産が遅れれば、北米のセル稼働率やセパレータ出荷時期が後ずれする可能性があります。"
+            }
+          }
+        }
+      ],
+      "edition": 26
+    },
+    {
       "date": "2026-11-28",
       "title": {
         "ko": "중국 전고체, 로봇·저고도 항공기부터 상용화 가속, 국내 양극재 3사 설비투자 1조원 부담, CATL 교환식 배터리 확장설",
