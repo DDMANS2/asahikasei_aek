@@ -1,6 +1,267 @@
 {
   "issues": [
     {
+      "date": "2026-12-01",
+      "title": {
+        "ko": "LG엔솔 중국 ESS용 LFP 거점 설립, CATL 독일 시험 거점화, 이탈리아 16GWh 저장 입찰",
+        "en": "LG Energy Solution sets up China ESS LFP base, CATL's German test hub, Italy's 16 GWh storage auction",
+        "ja": "LGエナジーソリューションが中国にESS用LFP拠点、CATLのドイツ試験拠点化、イタリア16GWh蓄電入札"
+      },
+      "summary": {
+        "ko": "LG에너지솔루션이 중국 난징에 ESS용 LFP 사업을 위한 현지 법인을 세운 것으로 보도됐습니다. 이 밖에 CATL의 독일 공장 역할 변화, 이탈리아의 장기 저장 입찰 결과, 유럽연합의 하이브리드차 수입 한도 등 유럽 관련 소식도 정리했습니다.",
+        "en": "LG Energy Solution has reportedly set up a local unit in Nanjing, China, for ESS-focused LFP batteries. The issue also covers European news: a new role for CATL's German plant, the results of an Italian long-duration storage auction, and an EU import cap on hybrid cars.",
+        "ja": "LGエナジーソリューションが中国・南京にESS向けLFP事業の現地法人を設立したと報じられました。あわせて、CATLのドイツ工場の役割変化、イタリアの長期蓄電入札の結果、EUのハイブリッド車輸入枠など欧州関連の動きもまとめました。"
+      },
+      "highlights": {
+        "ko": [
+          "LG에너지솔루션이 중국 난징에 'Xensol Energy'를 설립하고 각형 LFP·ESS 사업 확대에 나선다고 보도됐습니다.",
+          "CATL이 독일 아른슈타트 공장을 전 세계 시험 거점으로 삼는다는 보도가 나왔고, 3분기 매출총이익률은 20.7%로 보도됐습니다.",
+          "이탈리아 MACSE 2차 입찰에서 16GWh가 낙찰됐고, EU는 12월 1일부터 하이브리드차 수입 한도를 시행합니다."
+        ],
+        "en": [
+          "LG Energy Solution has reportedly set up 'Xensol Energy' in Nanjing to expand into prismatic LFP and ESS in China.",
+          "A report says CATL is making its German plant near Arnstadt a global testing hub; Q3 gross margin was reported at 20.7%.",
+          "Italy's second MACSE auction awarded 16 GWh, and the EU's hybrid import cap starts on December 1."
+        ],
+        "ja": [
+          "LGエナジーソリューションが南京に「Xensol Energy」を設立し、角形LFPとESS事業の拡大を図ると報じられました。",
+          "CATLがドイツ・アルンシュタットの工場を世界の試験拠点にするとの報道があり、第3四半期の粗利益率は20.7%と伝えられています。",
+          "イタリアのMACSE第2回入札で16GWhが落札され、EUはハイブリッド車の輸入枠を12月1日から適用します。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP(リン酸鉄リチウム)電池"
+        },
+        "desc": {
+          "ko": "양극재에 인산철리튬을 쓰는 전지로, 니켈·코발트를 쓰지 않아 비교적 저렴하고 안전성이 높은 편입니다. 에너지 밀도는 낮은 편이어서 전력 저장장치(ESS)와 보급형 전기차에 많이 쓰입니다.",
+          "en": "An LFP battery uses lithium iron phosphate in its cathode. It contains no nickel or cobalt, so it is relatively cheap and safe, but it stores less energy for its size, which is why it is popular in energy storage systems (ESS) and affordable EVs.",
+          "ja": "正極材にリン酸鉄リチウムを使う電池で、ニッケルやコバルトを使わないため比較的安価で安全性が高いのが特徴です。エネルギー密度は低めなので、定置用蓄電システム(ESS)や普及価格帯のEVで多く使われています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "lges-nanjing-xensol-lfp-ess-20261201",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 중국 난징에 ESS용 LFP 현지 법인 'Xensol Energy' 설립 보도",
+            "en": "LG Energy Solution reportedly sets up 'Xensol Energy' in Nanjing for China ESS LFP business",
+            "ja": "LGエナジーソリューション、南京にESS向けLFPの現地法人「Xensol Energy」を設立と報道"
+          },
+          "summary": {
+            "ko": "서울경제 보도에 따르면 LG에너지솔루션이 중국 난징에 Xensol Energy를 세웠습니다. 기존 중국 법인으로부터 232억 원 상당의 현물 출자를 받아 토지 사용권과 건물·제조 설비를 확보했고, 이달 중국 기업 3곳과 ESS 관련 양해각서(MOU)도 맺었다고 합니다. 회사 관계자는 각형 LFP와 ESS로 중국 사업 기회를 넓히려는 것이라고 설명했으며, 업계 관계자 전언에 기반한 보도로 회사의 공식 발표 자료는 확인하지 못했습니다.",
+            "en": "According to Seoul Economic Daily, LG Energy Solution has set up Xensol Energy in Nanjing, China. The unit received about 23.2 billion won in in-kind contributions from existing Chinese units, covering land use rights, buildings and manufacturing facilities, and the company reportedly signed ESS-related MOUs with three Chinese firms this month. A company official said the aim is to widen business in China through prismatic LFP and ESS. This is based on industry sources; I could not confirm an official company release.",
+            "ja": "ソウル経済新聞によると、LGエナジーソリューションは中国・南京にXensol Energyを設立しました。既存の中国法人から約232億ウォン相当の現物出資を受け、土地使用権や建物・製造設備を確保し、今月は中国企業3社とESS関連の覚書(MOU)も結んだとのことです。同社関係者は、角形LFPとESSで中国事業の機会を広げる狙いだと説明しています。業界関係者の話に基づく報道で、会社の公式発表は確認できていません。"
+          },
+          "background": {
+            "ko": "LFP는 니켈·코발트를 쓰지 않는 저가형 전지로, 중국 업체들이 ESS 시장에서 강세를 보여 왔습니다. 한국 전지 업체들도 전기차 수요 둔화 속에 ESS와 LFP로 무게중심을 옮기고 있습니다. 이번 보도는 그 흐름이 세계 최대 전지 시장인 중국 현지 사업으로까지 확장된 사례입니다.",
+            "en": "LFP is a lower-cost chemistry that uses no nickel or cobalt, and Chinese makers have long been strong in the ESS market. Korean battery makers have also been shifting toward ESS and LFP as EV demand slows. This report shows that shift reaching into local business in China, the world's largest battery market.",
+            "ja": "LFPはニッケルやコバルトを使わない低コストの電池で、ESS市場では中国メーカーが強みを持ってきました。韓国の電池メーカーもEV需要の鈍化を受け、ESSとLFPへ重心を移しています。今回の報道は、その流れが世界最大の電池市場である中国での現地事業にまで広がったことを示します。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "Seoul Economic Daily",
+            "date": "2026-11-30",
+            "url": "https://en.sedaily.com/business/2026/11/30/lg-energy-solution-builds-first-ess-battery-base-in-china"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS용 LFP 셀 생산이 늘면 셀당 분리막 수요가 늘 수 있고, 중국 내 ESS 수요 확대는 분리막 시장에도 기회가 될 수 있습니다.",
+              "en": "More LFP cell production for ESS could lift separator demand, and growing ESS demand in China may be an opportunity for the separator market.",
+              "ja": "ESS向けLFPセルの生産が増えれば分離膜の需要も増える可能性があり、中国のESS需要拡大は分離膜市場の機会になり得ます。"
+            },
+            "cons": {
+              "ko": "중국 현지 생산은 현지 분리막 업체와의 가격 경쟁이 치열해 외국계 분리막의 채택 여지가 제한될 수 있습니다. 구체적인 조달처는 보도에 나와 있지 않습니다.",
+              "en": "Local production in China is a market with fierce price competition from local separator makers, which may limit room for foreign suppliers. The report does not say who will supply the separators.",
+              "ja": "中国での現地生産は現地分離膜メーカーとの価格競争が激しく、外資系の採用余地が限られる可能性があります。報道では分離膜の調達先には触れられていません。"
+            }
+          }
+        },
+        {
+          "id": "catl-arnstadt-testing-hub-20261201",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 독일 아른슈타트",
+            "en": "CATL Arnstadt plant",
+            "ja": "CATLアルンシュタット"
+          },
+          "title": {
+            "ko": "CATL, 독일 공장을 글로벌 배터리 시험 거점으로…3분기 매출총이익률 20.7%",
+            "en": "CATL turns German plant into global battery-testing hub; Q3 gross margin at 20.7%",
+            "ja": "CATL、ドイツ工場を世界の電池試験拠点に 第3四半期粗利益率は20.7%"
+          },
+          "summary": {
+            "ko": "독일 매체 쥐트도이체 차이퉁을 인용한 보도에 따르면 CATL은 튀링겐주 아른슈타트 공장을 300개 이상의 시험 설비를 갖춘 전 세계 시험망의 중심으로 삼고 있습니다. 같은 기사는 3분기 매출이 58.6% 늘었지만 매출총이익률은 20.7%로 낮아졌고, CATL이 제품 구성과 중국 전지 관련 세금을 이유로 설명했다고 전했습니다. 2차 인용 기사이며 수치의 1차 출처는 확인하지 못했습니다.",
+            "en": "Citing Germany's Süddeutsche Zeitung, a report says CATL is making its Arnstadt plant in Thuringia the hub of its global testing network, with more than 300 test stations. The same article says Q3 revenue rose 58.6% but gross margin fell to 20.7%, which CATL attributes to product mix and Chinese battery taxes. This is a secondary report, and I could not check the primary source for the figures.",
+            "ja": "ドイツ紙ズュートドイチェ・ツァイトゥングを引用した報道によると、CATLはテューリンゲン州アルンシュタットの工場を、300以上の試験設備を備えた世界の試験網の中核にしつつあります。同記事は、第3四半期の売上高が58.6%増えた一方、粗利益率は20.7%に低下し、CATLは製品構成と中国の電池関連税が理由だと説明していると伝えています。2次引用の記事であり、数値の一次情報は確認できていません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "ad-hoc-news (Süddeutsche Zeitung 인용)",
+            "date": "2026-11-30",
+            "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/catl-turns-thuringia-into-global-battery-testing-hub-as-margins-narrow-and-a-299-million-fund-stays/70567471"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "CATL의 유럽 거점 강화는 유럽에서의 셀 생산과 품질 검증이 늘어난다는 뜻이어서, 현지 조달 요건을 충족하는 분리막에는 기회가 될 수 있습니다.",
+              "en": "A stronger European base for CATL means more cell production and validation in Europe, which could be an opening for separators that meet local-sourcing needs.",
+              "ja": "CATLの欧州拠点強化は欧州でのセル生産・品質検証が増えることを意味し、現地調達ニーズに合う分離膜には機会となる可能性があります。"
+            },
+            "cons": {
+              "ko": "이익률 압박은 CATL이 소재 공급사에 원가 절감을 더 요구할 수 있는 요인입니다. 또 CATL은 중국계 공급망 의존이 큰 편이라 유럽에서도 중국계 소재가 우선될 수 있습니다.",
+              "en": "Margin pressure could push CATL to demand more cost cuts from suppliers, and its supply chain leans heavily on Chinese partners, so Chinese materials may be favored in Europe too.",
+              "ja": "利益率の圧力は、CATLが素材サプライヤーにさらなるコスト低減を求める要因になり得ます。また中国系サプライチェーンへの依存が大きく、欧州でも中国系素材が優先される可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "dongfeng-ep7-catl-swap-semisolid-20261201",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "둥펑 EP7",
+            "en": "Dongfeng EP7",
+            "ja": "東風 EP7"
+          },
+          "title": {
+            "ko": "둥펑 EP7 공개…CATL 교환식 배터리 탑재, 반고체 전지 버전은 '계획' 단계",
+            "en": "Dongfeng unveils EP7 with CATL battery swap; semi-solid version still only 'planned'",
+            "ja": "東風がEP7を公開、CATLの交換式電池を搭載 半固体電池版は「計画」段階"
+          },
+          "summary": {
+            "ko": "둥펑이 광저우 모터쇼에서 EP7 세단을 공개했고, CATL의 배터리 교환 방식을 적용합니다. 항속거리 1,010km(중국 CLTC 기준)의 자사 고체전지 버전도 있으나 시기는 정해지지 않은 '계획' 단계입니다. 둥펑이 밝힌 고체전지는 액체 전해질이 일부 남은 350Wh/kg급 산화물-고분자 복합 반고체 전지가 유일하며, 출시 시기는 여러 번 바뀌었다고 합니다.",
+            "en": "Dongfeng unveiled the EP7 sedan at the Guangzhou show, with CATL battery swapping. A version with Dongfeng's own solid-state battery and 1,010 km of CLTC range is listed only as 'planned', with no date. The only such cell Dongfeng has announced is a 350 Wh/kg oxide-polymer semi-solid unit that still contains some liquid electrolyte, and its timing has reportedly shifted several times.",
+            "ja": "東風は広州モーターショーでセダン「EP7」を公開し、CATLのバッテリー交換方式を採用します。航続距離1,010km(中国CLTC基準)の自社固体電池版もありますが、時期未定の「計画」段階です。東風が発表済みの固体電池は、液体電解質が一部残る350Wh/kg級の酸化物・ポリマー複合の半固体電池のみで、投入時期は何度か変わったと報じられています。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Paul Tan's Automotive News",
+            "date": "2026-11-30",
+            "url": "https://paultan.org/2026/11/30/dongfeng-epi-ep7-guangzhou-2026-debut"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "액체 전해질이 남는 반고체 전지는 당분간 분리막이 계속 쓰일 가능성이 있고, 교환식 배터리 확대는 전지 수요를 지지할 수 있습니다.",
+              "en": "Semi-solid cells that keep some liquid electrolyte may continue to use separators for now, and wider battery swapping could support cell demand.",
+              "ja": "液体電解質が残る半固体電池では当面分離膜が使われ続ける可能性があり、交換式電池の拡大は電池需要を下支えし得ます。"
+            },
+            "cons": {
+              "ko": "전고체 계열 전지가 상용화되면 분리막 수요가 줄 수 있어 장기적으로 주시할 필요가 있습니다. 다만 이번 건은 계획 단계이며 시기도 불확실합니다.",
+              "en": "If solid-state-type cells reach the market, separator demand could shrink, so this is worth watching over the long run. For now it is only a plan with an uncertain timeline.",
+              "ja": "固体電池系が商用化されれば分離膜の需要が減る可能性があり、長期的には注視が必要です。ただし今回は計画段階で、時期も不確実です。"
+            }
+          }
+        },
+        {
+          "id": "italy-macse-second-auction-20261201",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "이탈리아 MACSE 입찰",
+            "en": "Italy MACSE auction",
+            "ja": "イタリアMACSE入札"
+          },
+          "title": {
+            "ko": "이탈리아 2차 MACSE 입찰서 16GWh 장기 배터리 저장 계약 낙찰",
+            "en": "Italy's second MACSE auction awards 16 GWh of long-term battery storage",
+            "ja": "イタリア第2回MACSE入札、16GWhの長期蓄電契約を落札"
+          },
+          "summary": {
+            "ko": "배터리테크 네트워크의 주간 소식에 따르면 이탈리아 2차 MACSE 입찰에서 장기 배터리 저장 계약 16GWh가 낙찰됐습니다. 평균 낙찰가는 연간 MWh당 11,382유로로, 1차보다 12% 낮았고 이행 의무는 2029년부터 시작됩니다. 입찰 시점과 낙찰 기업은 확인하지 못한 2차 정보입니다.",
+            "en": "A weekly roundup from Battery-Tech Network says Italy's second MACSE auction awarded 16 GWh of long-term battery storage contracts. The average price was €11,382 per MWh-year, 12% below the first auction, and obligations begin in 2029. This is secondary information; I could not confirm the exact auction date or the winners.",
+            "ja": "Battery-Tech Networkの週次ニュースによると、イタリアの第2回MACSE入札で長期の蓄電池契約16GWhが落札されました。平均落札価格は年間MWhあたり11,382ユーロで、第1回より12%低く、履行義務は2029年に始まります。入札の時期や落札企業は確認できていない2次情報です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Battery-Tech Network",
+            "date": "2026-11-30",
+            "url": "https://battery-tech.net/batterytech-news-updates-2026-48/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "유럽에서 대규모 저장 배터리 계약이 확정되면 ESS용 셀 수요가 늘고, 이에 따라 분리막 수요도 늘 수 있습니다.",
+              "en": "Large storage contracts in Europe can raise demand for ESS cells and, in turn, for separators.",
+              "ja": "欧州で大規模な蓄電池契約が決まれば、ESS向けセルの需要が増え、分離膜の需要も増える可能性があります。"
+            },
+            "cons": {
+              "ko": "낙찰가가 1차보다 낮아져 셀·소재 업체에 대한 가격 인하 압력이 커질 수 있습니다.",
+              "en": "The lower price than the first round may increase pricing pressure on cell and materials suppliers.",
+              "ja": "落札価格が第1回より下がったため、セル・素材メーカーへの価格引き下げ圧力が強まる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "eu-hybrid-import-quota-china-20261201",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "EU 하이브리드차 쿼터",
+            "en": "EU hybrid import quota",
+            "ja": "EUハイブリッド車輸入枠"
+          },
+          "title": {
+            "ko": "EU, 12월 1일부터 하이브리드차 수입 한도…중국 쿼터 19만1,780대",
+            "en": "EU caps hybrid car imports from Dec. 1, with 191,780-vehicle quota for China",
+            "ja": "EU、12月1日からハイブリッド車の輸入枠 中国は19万1,780台"
+          },
+          "summary": {
+            "ko": "배터리테크 네트워크 보도에 따르면 유럽연합 집행위원회는 12월 1일부터 최대 200일간 하이브리드 승용차 수입에 한도를 두고, 중국에는 191,780대의 쿼터를 적용합니다. 중국 정부는 WTO 규정 준수와 비차별적 조건을 요구했다고 합니다. 세부 조치의 원문은 확인하지 못한 2차 정보입니다.",
+            "en": "Battery-Tech Network reports that the European Commission will cap hybrid passenger car imports for up to 200 days from December 1, including a 191,780-vehicle quota for China. Beijing has called for WTO compliance and non-discriminatory terms. This is secondary information; I did not check the original measure.",
+            "ja": "Battery-Tech Networkによると、欧州委員会は12月1日から最長200日間、ハイブリッド乗用車の輸入に上限を設け、中国には19万1,780台の枠を適用します。中国政府はWTO規則の順守と無差別な条件を求めたとされます。措置の原文は確認できていない2次情報です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Battery-Tech Network",
+            "date": "2026-11-30",
+            "url": "https://battery-tech.net/batterytech-news-updates-2026-48/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "수입 제한으로 유럽 현지 생산이 늘면 유럽 내 소재 조달 수요가 생길 수 있습니다.",
+              "en": "If the cap leads to more local production in Europe, it could create demand for locally sourced materials.",
+              "ja": "輸入制限で欧州での現地生産が増えれば、欧州域内での素材調達需要が生まれる可能性があります。"
+            },
+            "cons": {
+              "ko": "하이브리드차용 전지는 용량이 작고 이번 조치가 분리막 수요에 미치는 직접 영향은 불분명하며, 통상 갈등이 확대될 가능성은 있습니다.",
+              "en": "Hybrid batteries are small and the direct effect on separator demand is unclear, though trade tensions could widen.",
+              "ja": "ハイブリッド車用の電池は容量が小さく、分離膜需要への直接の影響は不明です。通商摩擦が広がる可能性はあります。"
+            }
+          }
+        }
+      ],
+      "edition": 28
+    },
+    {
       "date": "2026-11-30",
       "title": {
         "ko": "FINO 최대주주 CNGR, 美 규정 대응 지분 매각…맥셀 전고체 전지 PLC 채택, 호주 퀸즐랜드 배터리 재활용 지원",
