@@ -1,6 +1,262 @@
 {
   "issues": [
     {
+      "date": "2026-11-30",
+      "title": {
+        "ko": "FINO 최대주주 CNGR, 美 규정 대응 지분 매각…맥셀 전고체 전지 PLC 채택, 호주 퀸즐랜드 배터리 재활용 지원",
+        "en": "FINO's CNGR affiliate to sell shares over US rules, Maxell solid-state cell wins PLC use, Queensland backs battery recycling",
+        "ja": "FINO、CNGR系が米規制対応で持ち株売却へ、マクセル全固体電池がPLCに採用、豪クイーンズランド州が電池リサイクル支援"
+      },
+      "summary": {
+        "ko": "한국 소재 기업 FINO가 CNGR 계열사의 지분 매각 계획을 밝혔고, 맥셀의 전고체 전지가 요코가와전기 PLC에 처음 채택됐습니다. 호주 퀸즐랜드주의 폐배터리 재활용 지원, 제주의 사용후 배터리 농기계 보급, 연세대의 수소 감지 균열 진단 연구도 전해졌습니다.",
+        "en": "Korean materials maker FINO said a CNGR affiliate plans to sell shares, and Maxell's all-solid-state battery was adopted in a Yokogawa PLC for the first time. Other news covers Queensland's recycling grant, Jeju's used-battery farm machines and a Yonsei study on spotting cell cracks by hydrogen.",
+        "ja": "韓国の素材企業FINOが、CNGR系企業による持ち株売却の計画を明らかにしました。また、マクセルの全固体電池が横河電機のPLCに初めて採用されました。豪クイーンズランド州のリサイクル支援、済州の使用済み電池農機の普及、延世大の水素によるクラック検知研究も伝えられました。"
+      },
+      "highlights": {
+        "ko": [
+          "FINO가 30일, CNGR 홍콩 계열사가 12월 28~30일 시간외 매매로 333만 주를 팔 계획이라고 밝혔습니다(계획 단계). 美 규정 대응 차원으로 보도됐습니다.",
+          "맥셀의 양산형 전고체 전지가 요코가와전기의 새 PLC에 처음 채택됐습니다(회사 측 발표). 사용 온도 범위는 -20~70°C입니다.",
+          "재활용·안전 분야에서는 퀸즐랜드주 EcoBatt 공장 지원, 제주 사용후 배터리 농기계 보급, 연세대 수소 감지 균열 진단 연구가 나왔습니다."
+        ],
+        "en": [
+          "On Nov 30, FINO said a CNGR Hong Kong affiliate plans to sell 3.33 million shares off-market on Dec 28–30 (still a plan). Reports link it to US battery rules.",
+          "Maxell's mass-produced all-solid-state battery was adopted for the first time in a Yokogawa PLC (company announcement). It works from -20 to 70°C.",
+          "In recycling and safety, Queensland backed EcoBatt's plant, Jeju is rolling out used-battery farm machines, and a Yonsei team studied crack detection by hydrogen."
+        ],
+        "ja": [
+          "FINOは30日、CNGRの香港系企業が12月28〜30日の時間外取引で約333万株を売却する計画だと発表しました(計画段階)。米国の規制への対応と報じられています。",
+          "マクセルの量産型全固体電池が、横河電機の新型PLCに初めて採用されました(同社発表)。使用温度範囲は-20〜70℃です。",
+          "リサイクル・安全分野では、クイーンズランド州のEcoBatt工場支援、済州の使用済み電池農機の普及、延世大の水素検知によるクラック診断研究がありました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "전고체 전지",
+          "en": "All-solid-state battery",
+          "ja": "全固体電池"
+        },
+        "desc": {
+          "ko": "전해질로 액체 대신 고체를 쓰는 배터리입니다. 일반 리튬이온 전지에는 양극과 음극을 떼어 놓는 분리막이 들어가지만, 전고체 전지는 고체 전해질이 그 역할을 겸하는 구조로 설계되는 경우가 많습니다.",
+          "en": "This is a battery that uses a solid electrolyte instead of a liquid one. Ordinary lithium-ion cells have a separator that keeps the two electrodes apart, but in many solid-state designs the solid electrolyte also does that job.",
+          "ja": "電解質に液体ではなく固体を使う電池です。通常のリチウムイオン電池には正極と負極を隔てるセパレータが入りますが、全固体電池では固体電解質がその役割を兼ねる設計が多くなっています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "fino-cngr-share-sale-us-rules-20251130",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "FINO·CNGR 지분 매각",
+            "en": "FINO / CNGR stake sale",
+            "ja": "FINO・CNGR持ち株売却"
+          },
+          "title": {
+            "ko": "FINO, CNGR 계열사 333만 주 매각 계획 공개…美 배터리 규정 대응",
+            "en": "FINO says CNGR affiliate plans 3.33M-share sale to address US battery rules",
+            "ja": "FINO、CNGR系が約333万株の売却を計画と発表…米国の電池規制に対応"
+          },
+          "summary": {
+            "ko": "한국 배터리 소재 기업 FINO는 30일, CNGR의 홍콩 계열사가 12월 28~30일 시간외 매매로 보통주 3,333,333주를 팔 계획이라고 밝혔습니다. 앞서 발표한 2,018억 원 규모 상환전환우선주 발행과 함께 CNGR 등 주요 주주의 합산 지분을 35.56%에서 25% 미만으로 낮추는 것이 목표라고 회사는 설명했습니다. 매각은 아직 실행 전인 계획입니다.",
+            "en": "Korean battery materials maker FINO said on Nov 30 that CNGR's Hong Kong affiliate plans to sell 3,333,333 common shares off-market from Dec 28 to 30. Together with a previously announced KRW 201.8 billion issue of redeemable convertible preferred shares, FINO expects this to cut the major shareholders' combined stake from 35.56% to below 25%. The sale is a plan and has not yet been carried out.",
+            "ja": "韓国の電池素材企業FINOは30日、CNGRの香港系企業が12月28〜30日の時間外取引で普通株3,333,333株を売却する計画だと発表しました。先に発表済みの2,018億ウォン規模の償還転換優先株の発行と合わせ、CNGRなど主要株主の合計持ち株比率を35.56%から25%未満に下げる見込みだと同社は説明しています。売却はまだ実行前の計画です。"
+          },
+          "background": {
+            "ko": "미국은 전기차·배터리 관련 세제 혜택에서 중국 등 '우려 대상' 기업의 지분이나 영향력을 제한하는 방향의 규정을 운영하고 있는 것으로 알려져 있습니다. 이번 지분 조정이 구체적으로 어떤 조항에 대응하는지는 확인한 기사에 자세히 나오지 않습니다. 중국 자본이 들어간 소재 업체가 북미 공급망에 남기 위해 지분 구조를 바꾸는 사례로 볼 수 있습니다.",
+            "en": "The US is known to apply rules that limit the stake or influence of companies from countries of concern, such as China, in battery-related tax benefits. The article I read does not say which exact provision this move responds to. It is an example of a materials maker with Chinese capital changing its ownership to stay in North American supply chains.",
+            "ja": "米国は、電池・EV関連の税制優遇で、中国など「懸念国」企業の持ち分や影響力を制限する方向の規則を設けていると知られています。今回の持ち株調整がどの条項への対応なのかは、確認した記事には詳しく書かれていません。中国資本が入った素材企業が、北米のサプライチェーンに残るために株主構成を変える例といえます。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-11-30",
+            "url": "https://news.metal.com/newscontent/S6YGDHAFDT3BSK4D6IE43NHAMO5BFXB32EWX5QA-fino-says-cngr-affiliate-plans-to-sell-333-million-shares-to-address-us-battery-rules"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미국 규정 대응을 위해 중국 계열 지분을 줄이는 움직임이 이어지면 북미에서 중국계가 아닌 공급망이 선호될 수 있고, 북미에서 생산하는 건식 분리막 Celgard에 유리하게 작용할 가능성이 있습니다.",
+              "en": "If more firms cut China-linked stakes to meet US rules, non-Chinese supply chains in North America may be preferred. That could help Celgard, which makes dry separators in North America.",
+              "ja": "米国の規則に対応して中国系の持ち分を減らす動きが広がれば、北米では中国系でないサプライチェーンが選好される可能性があり、北米で乾式セパレータを生産するCelgardには追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "규정이 소재 업체 전반의 지분·조달 구조 점검으로 번지면 고객사의 공급사 심사와 대응 비용 부담이 커질 수 있습니다. 이번 건은 분리막이 아닌 소재 업체의 사례이므로 직접적 영향은 불확실합니다.",
+              "en": "If the rules lead to ownership and sourcing checks across all materials suppliers, customers' supplier reviews and compliance costs could grow. This case involves another materials maker, not a separator maker, so the direct effect is uncertain.",
+              "ja": "規則が素材企業全般の株主構成・調達の点検に広がれば、顧客のサプライヤー審査や対応コストが増える可能性があります。今回は分離膜ではなく別の素材企業の事例であり、直接の影響は不確実です。"
+            }
+          }
+        },
+        {
+          "id": "maxell-solid-state-yokogawa-plc-20251128",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "맥셀 전고체 전지",
+            "en": "Maxell solid-state cell",
+            "ja": "マクセル全固体電池"
+          },
+          "title": {
+            "ko": "맥셀 전고체 전지, 요코가와전기 PLC에 첫 채택",
+            "en": "Maxell all-solid-state battery adopted in Yokogawa PLC for the first time",
+            "ja": "マクセルの全固体電池、横河電機のPLCに初採用"
+          },
+          "summary": {
+            "ko": "맥셀은 양산 중인 전고체 전지 'PSB401010H'가 요코가와전기의 새 제어 시스템 'OpreX Universal Autonomous Control System'의 PLC에 채택됐다고 발표했습니다(회사 측 발표). PLC에 이 전지가 쓰이는 것은 처음입니다. 회사 측은 -20~70°C에서 안정적으로 작동해 한랭지나 선박 같은 가혹한 환경에도 쓸 수 있다고 설명했습니다.",
+            "en": "Maxell announced that its mass-produced all-solid-state battery 'PSB401010H' was adopted in the PLC of Yokogawa's new 'OpreX Universal Autonomous Control System' (company announcement). It is the first time the battery has been used in a PLC. Maxell says it works stably from -20 to 70°C, so it suits harsh places such as cold regions and ships.",
+            "ja": "マクセルは、量産中の全固体電池「PSB401010H」が、横河電機の新製品「OpreX Universal Autonomous Control System」のPLCに採用されたと発表しました(同社発表)。この電池がPLCに使われるのは初めてです。同社は、-20〜70℃で安定して動作し、寒冷地や船舶などの過酷な環境でも使えると説明しています。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "Business Wire(맥셀 발표) / Batteries News",
+            "date": "2026-11-28",
+            "url": "https://batteriesnews.com/maxells-all-solid-state-battery-adopted-for-yokogawas-plc-programmable-logic-controller-for-process-automation/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소형 산업용 전지 용도라서 현재 분리막 사업에 직접 이점은 거의 없습니다.",
+              "en": "This is a small industrial-battery use, so there is little direct benefit for the separator business today.",
+              "ja": "小型の産業用電池の用途であり、現時点でセパレータ事業への直接的なメリットはほとんどありません。"
+            },
+            "cons": {
+              "ko": "전고체 전지는 분리막이 필요 없는 구조가 될 수 있어 장기적 관찰 대상이지만, 이번 건은 소형 용도여서 대형 전지 수요에 미치는 영향은 거의 없어 보입니다.",
+              "en": "Solid-state designs may not need a separator, so they are worth watching over the long term. This small-scale case seems to have almost no effect on large-battery demand.",
+              "ja": "全固体電池はセパレータが不要な構造になり得るため長期的には注視が必要ですが、今回は小型用途であり、大型電池の需要への影響はほぼないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "queensland-ecobatt-recycling-grant-20251130",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "EcoBatt 재활용 공장",
+            "en": "EcoBatt recycling plant",
+            "ja": "EcoBattリサイクル工場"
+          },
+          "title": {
+            "ko": "호주 퀸즐랜드주, EcoBatt에 1,000만 달러 지원…주 최초 배터리 전용 재활용 시설",
+            "en": "Queensland gives EcoBatt a $10M grant for the state's first dedicated battery recycling plant",
+            "ja": "豪クイーンズランド州、EcoBattに1,000万ドル助成…州初の電池専用リサイクル施設"
+          },
+          "summary": {
+            "ko": "퀸즐랜드 주정부는 태양광 패널과 배터리 재활용 확대에 총 1,140만 달러를 지원하기로 했습니다. 이 중 EcoBatt은 브리즈번 동부 헤먼트에 모든 화학 조성의 배터리를 처리하는 재활용 시설을 짓기 위해 1,000만 달러(현지 통화 기준)를 확보했습니다. 주정부는 이 시설을 주 최초의 배터리 전용 재활용 시설로 소개했습니다.",
+            "en": "The Queensland government committed $11.4 million to expand solar panel and battery recycling. Of that, EcoBatt secured $10 million (local currency) to build a plant in Hemmant, east Brisbane, that will handle batteries of all chemistries. The state describes it as its first dedicated battery recycling facility.",
+            "ja": "クイーンズランド州政府は、太陽光パネルと電池のリサイクル拡大に計1,140万ドルを拠出するとしました。うちEcoBattは、ブリスベン東部ヘマントで全ての化学系の電池を扱うリサイクル施設を整備するため、1,000万ドル(現地通貨)を確保しました。州はこの施設を州初の電池専用リサイクル施設と位置づけています。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "pv magazine Australia",
+            "date": "2026-11-30",
+            "url": "https://pv-magazine-australia.com/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "폐배터리 회수 체계가 갖춰지면 장기적으로 배터리 시장 전반의 지속가능성 평가에 도움이 될 수 있습니다.",
+              "en": "A working collection system for used batteries could, over time, support the sustainability image of the whole battery market.",
+              "ja": "使用済み電池の回収体制が整えば、長期的には電池市場全体の持続可能性の評価に役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "재활용은 주로 금속 회수가 중심이어서 분리막 수요에 미치는 직접 영향은 거의 없어 보입니다.",
+              "en": "Recycling mostly focuses on recovering metals, so its direct effect on separator demand looks very small.",
+              "ja": "リサイクルは主に金属の回収が中心であり、セパレータ需要への直接的な影響はほとんどないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "jeju-used-ev-battery-farm-machines-20251130",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "제주 사용후 배터리",
+            "en": "Jeju used batteries",
+            "ja": "済州の使用済み電池"
+          },
+          "title": {
+            "ko": "제주, 전기차 사용후 배터리 재사용 농기계 100대 보급",
+            "en": "Jeju to roll out 100 farm machines built from used EV batteries",
+            "ja": "済州、EV使用済み電池を再利用した農機100台を普及"
+          },
+          "summary": {
+            "ko": "제주테크노파크는 전기차 사용후 배터리를 재사용해 만든 이동형 농기계 100대를 16개 마을에 보급한다고 30일 밝혔습니다. 자율형 이송로봇 등 5종이 대상이며, 시연회에서 안전성과 현장 활용 가능성을 점검했습니다. 이 사업은 2025~2027년 3년간 이어지며, 지난해에는 농기구와 ESS 등 100대가 보급됐습니다.",
+            "en": "Jeju Technopark said on Nov 30 that 100 mobile farm machines made from reused EV batteries will go to 16 villages. Five product types, including an autonomous transport robot, were shown, and safety and field use were checked at a demonstration. The project runs from 2025 to 2027, and 100 units, including farm tools and ESS, were supplied last year.",
+            "ja": "済州テクノパークは30日、EVの使用済み電池を再利用した移動型農機100台を16の村に普及すると発表しました。自律型搬送ロボットなど5種が対象で、実演会で安全性や現場での使い勝手を確認しました。事業は2025〜2027年の3年間で、昨年は農機具やESSなど100台が普及しました。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "네이트 뉴스(제주테크노파크 발표 보도)",
+            "date": "2026-11-30",
+            "url": "https://m.news.nate.com/view/20261130n12188"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "사용후 배터리의 재사용 시장이 커지면 셀의 수명 이후 활용처가 늘어 EV 배터리의 가치 인식이 높아질 수 있습니다.",
+              "en": "A bigger reuse market gives used cells a second life, which could raise the perceived value of EV batteries.",
+              "ja": "再利用市場が広がれば、使用済みセルの活用先が増え、EV電池の価値認識が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "재사용으로 신품 셀 수요가 일부 대체될 수 있지만 이 사업은 100대 규모의 시범 사업이라 분리막 수요에 미치는 영향은 매우 작아 보입니다.",
+              "en": "Reuse could replace some demand for new cells, but this is a pilot of 100 machines, so the effect on separator demand looks very small.",
+              "ja": "再利用が新品セルの需要を一部代替する可能性はありますが、100台規模の実証事業であり、セパレータ需要への影響は非常に小さいとみられます。"
+            }
+          }
+        },
+        {
+          "id": "yonsei-hydrogen-crack-detection-20251130",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "연세대 균열 진단",
+            "en": "Yonsei crack detection",
+            "ja": "延世大クラック診断"
+          },
+          "title": {
+            "ko": "연세대, 원통형 전지 균열을 새어 나오는 수소로 감지하는 진단법 제시",
+            "en": "Yonsei team proposes spotting cracks in cylindrical cells by leaking hydrogen",
+            "ja": "延世大、円筒形電池のクラックを漏れ出る水素で検知する診断法を提示"
+          },
+          "summary": {
+            "ko": "연세대 연구팀은 원통형 리튬이온 배터리 외장의 균열에서 새어 나오는 미량의 수소를 고감도 센서로 실시간 감지하는 방법을 제시했습니다. 균열이 있는 전지는 충·방전 전부터 수소가 검출됐고 방전 중 신호가 특히 강했으며, 정상 전지는 38번의 방전 구간 모두 검출 한계인 1ppm에 이르지 않았습니다. 연구 단계의 결과로, 기존 전압·온도 감시의 사각지대를 보완할 수 있다는 설명입니다.",
+            "en": "A Yonsei University team proposed a way to detect tiny amounts of hydrogen leaking from cracks in the casing of cylindrical lithium-ion cells, using a sensitive sensor in real time. Cracked cells showed hydrogen even before charging and discharging, with the strongest signal during discharge, while normal cells never reached the 1 ppm detection limit in all 38 discharge segments. This is a research result, and the team says it could cover blind spots of voltage and temperature monitoring.",
+            "ja": "延世大学の研究チームは、円筒形リチウムイオン電池の外装のクラックから漏れ出る微量の水素を、高感度センサーでリアルタイムに検知する方法を示しました。クラックのある電池は充放電の前から水素が検出され、放電中に信号が特に強くなりました。正常な電池は38回の放電区間すべてで検出限界の1ppmに達しませんでした。研究段階の成果で、電圧・温度の監視では見逃す部分を補えると説明されています。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "파이낸셜뉴스",
+            "date": "2026-11-30",
+            "url": "https://www.fnnews.com/news/202611292108379404"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "전지 안전 진단 기술에 대한 관심이 높아지면 안전성을 중시하는 분리막의 가치가 부각될 가능성이 있습니다.",
+              "en": "Growing interest in cell safety diagnostics may highlight the value of separators that emphasize safety.",
+              "ja": "電池の安全診断技術への関心が高まれば、安全性を重視するセパレータの価値が注目される可能性があります。"
+            },
+            "cons": {
+              "ko": "외장 균열을 찾는 진단 연구로 분리막 소재나 수요를 바꾸는 내용은 아니며, 실용화 시점도 불확실합니다.",
+              "en": "This diagnostic study is about casing cracks and does not change separator materials or demand, and its practical use is still uncertain.",
+              "ja": "外装クラックを見つける診断研究であり、セパレータの素材や需要を変える内容ではなく、実用化の時期も不確実です。"
+            }
+          }
+        }
+      ],
+      "edition": 27
+    },
+    {
       "date": "2026-11-29",
       "title": {
         "ko": "CATL·현대 교환식 배터리 제휴, GAC 수류탄 시험 팩, 성일하이텍 스페인 재활용 허가",
