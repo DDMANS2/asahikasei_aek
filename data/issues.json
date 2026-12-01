@@ -1,6 +1,277 @@
 {
   "issues": [
     {
+      "date": "2026-12-02",
+      "title": {
+        "ko": "팩토리얼 전고체 공동개발 계약, 삼성SDI 소듐 배터리 수명 18배, 극동전지 고체 소재 투자",
+        "en": "Factorial's solid-state development deal, Samsung SDI's sodium battery lifespan gain, Far East Battery's solid-state materials investment",
+        "ja": "ファクトリアルの全固体共同開発契約、サムスンSDIのナトリウム電池寿命18倍、遠東電池の固体材料投資"
+      },
+      "summary": {
+        "ko": "미국 팩토리얼이 글로벌 10위권 완성차 업체와 전고체 배터리 공동개발 계약을 맺었다고 발표했습니다. 삼성SDI의 소듐 배터리 연구 성과, 중국 고체 소재 투자, 영국·EU 배터리 원산지 규정 논의도 함께 전합니다.",
+        "en": "US-based Factorial announced a joint development agreement on solid-state batteries with a top-10 global automaker. Today's issue also covers Samsung SDI's sodium battery research, a Chinese solid-state materials investment, and the debate over EU-UK battery origin rules.",
+        "ja": "米ファクトリアルが、世界トップ10の自動車メーカーと全固体電池の共同開発契約を結んだと発表しました。サムスンSDIのナトリウム電池研究、中国の固体材料投資、EU・英国の電池原産地規則をめぐる議論も取り上げます。"
+      },
+      "highlights": {
+        "ko": [
+          "팩토리얼이 유럽·미국 등에서 전고체 배터리 '솔스티스'의 공동개발 계약을 체결했다고 밝혔습니다(회사 측 발표).",
+          "삼성SDI가 독자 코팅 기술로 무음극 소듐 메탈 배터리의 수명을 약 18배 늘렸다고 보도됐습니다.",
+          "ACEA는 2027년 1월 시행 예정인 영국·EU 배터리 원산지 규정에 대해 조속한 합의를 촉구했습니다."
+        ],
+        "en": [
+          "Factorial said it signed a joint development agreement for its Solstice solid-state battery (company announcement).",
+          "Samsung SDI reportedly extended the lifespan of an anode-free sodium metal battery by about 18 times using its own coating technology.",
+          "ACEA urged the EU and UK to settle stricter battery origin rules that are due to start in January 2027."
+        ],
+        "ja": [
+          "ファクトリアルが全固体電池「Solstice」の共同開発契約を結んだと発表しました（会社発表）。",
+          "サムスンSDIが独自のコーティング技術で、アノードフリーのナトリウムメタル電池の寿命を約18倍に延ばしたと報じられました。",
+          "ACEAは、2027年1月に始まる予定の英EU間の電池原産地規則について、早期の合意を求めました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "무음극(Anode-free) 전지",
+          "en": "Anode-free battery",
+          "ja": "アノードフリー電池"
+        },
+        "desc": {
+          "ko": "처음 조립할 때 음극 소재를 넣지 않고, 충전할 때 금속판 위에 리튬이나 소듐 같은 금속이 쌓이게 하는 방식의 전지입니다. 부품이 줄어 에너지 밀도를 높이기 좋지만, 금속이 고르게 쌓이지 않으면 수명이 짧아지는 것이 어려운 점입니다.",
+          "en": "This is a battery built without a ready-made anode material. Instead, metal such as lithium or sodium builds up on a metal plate while the battery charges. It can pack in more energy because there are fewer parts, but the battery wears out quickly if the metal does not build up evenly.",
+          "ja": "組み立ての段階では負極材を入れず、充電時にリチウムやナトリウムなどの金属を金属板の上に析出させる方式の電池です。部品が減るためエネルギー密度を高めやすい一方、金属が均一に析出しないと寿命が短くなるのが課題です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "factorial-solid-state-jda-20261202",
+          "category": "nextgen",
+          "format": "main",
+          "subject": {
+            "ko": "팩토리얼 에너지",
+            "en": "Factorial Energy",
+            "ja": "ファクトリアル"
+          },
+          "title": {
+            "ko": "팩토리얼, 글로벌 10위권 완성차 업체와 전고체 배터리 공동개발 계약",
+            "en": "Factorial signs solid-state battery joint development deal with a top-10 automaker",
+            "ja": "ファクトリアル、世界トップ10の自動車メーカーと全固体電池の共同開発契約"
+          },
+          "summary": {
+            "ko": "미국 팩토리얼(나스닥: FAC)은 12월 1일 글로벌 상위 10대 완성차 업체와 전고체 배터리 플랫폼 '솔스티스'의 공동개발 계약을 체결했다고 발표했습니다(회사 측 발표). 이 계약은 향후 차량용 상용화 가능성을 높이기 위한 개발 프로그램이며, 완성차 업체의 이름은 공개되지 않았습니다. 솔스티스는 황화물계 전고체 전지로, 회사는 최대 450Wh/kg의 에너지 밀도 가능성을 제시했습니다.",
+            "en": "On December 1, US-based Factorial (Nasdaq: FAC) announced a joint development agreement with a top-10 global automaker for its Solstice all-solid-state battery platform (company announcement). The deal sets up a development program aimed at possible future use in cars, but the automaker was not named. Solstice is a sulfide-based solid-state cell, and the company says it could reach an energy density of up to 450 Wh/kg.",
+            "ja": "米ファクトリアル（ナスダック：FAC）は12月1日、世界トップ10の自動車メーカーと、全固体電池プラットフォーム「Solstice」の共同開発契約を結んだと発表しました（会社発表）。将来の車載用の商用化をめざす開発プログラムで、自動車メーカー名は公表されていません。Solsticeは硫化物系の全固体電池で、同社は最大450Wh/kgのエネルギー密度の可能性を示しています。"
+          },
+          "background": {
+            "ko": "전고체 전지는 액체 전해질 대신 고체 전해질을 쓰는 차세대 전지로, 안전성과 에너지 밀도를 높일 수 있다고 기대됩니다. 다만 이번 발표는 '상용화 가능성'을 향한 개발 단계의 계약이며, 양산 시점이나 금액은 확인되지 않았습니다. 업계에서는 2027년 전후 시제품 검증과 2030년 전후 본격 양산을 목표로 하는 움직임이 이어지고 있습니다.",
+            "en": "Solid-state batteries use a solid electrolyte instead of a liquid one, and they are expected to improve safety and energy density. However, this announcement is a development-stage agreement aimed at possible commercialization, and no mass-production date or deal value was confirmed. Across the industry, many players are aiming for prototype validation around 2027 and larger-scale production around 2030.",
+            "ja": "全固体電池は液体の電解質の代わりに固体電解質を使う次世代電池で、安全性とエネルギー密度の向上が期待されています。ただし今回の発表は商用化の可能性に向けた開発段階の契約で、量産時期や金額は確認できていません。業界では2027年前後の試作検証、2030年前後の本格量産をめざす動きが続いています。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Factorial Inc. (GlobeNewswire 公式プレスリリース)",
+            "date": "2026-12-01",
+            "url": "https://www.globenewswire.com/news-release/2026/12/01/3412793/0/en/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology.html"
+          },
+          "related": [
+            {
+              "name": "Argylium: Why Sulfide Electrolytes Matter (Batteries News)",
+              "url": "https://batteriesnews.com/argylium-building-europes-next-generation-battery-value-chain-why-sulfide-electrolytes-matter-solid-state-batteries-for-enhanced-performances"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "계약은 개발 단계이고 양산 시점이 확인되지 않아, 당분간 액체 전해질을 쓰는 리튬이온 전지와 분리막 수요가 유지될 수 있습니다. 전고체 개발이 이어지는 동안에는 기존 전지의 안전성·성능 개선이 중요해져 Hipore·Celgard의 내열성·안전성 기술이 부각될 여지도 있습니다.",
+              "en": "The deal is at the development stage and no mass-production date is confirmed, so demand for liquid-electrolyte lithium-ion cells and separators may continue for some time. While solid-state work goes on, safety and performance gains in existing cells stay important, which could keep attention on the heat resistance and safety strengths of Hipore and Celgard.",
+              "ja": "契約は開発段階で量産時期も確認できないため、当面は液体電解質を使うリチウムイオン電池とセパレータの需要が続く可能性があります。全固体の開発が進む間も既存電池の安全性・性能向上が重要で、HiporeやCelgardの耐熱性・安全性の強みが注目される余地もあります。"
+            },
+            "cons": {
+              "ko": "완전 전고체 전지가 실용화되면 액체 전해질과 함께 쓰는 분리막의 필요성이 줄어들 수 있어 중장기적으로 수요 감소 요인이 될 수 있습니다. 대형 완성차 업체가 전고체 개발에 참여하는 흐름은 전환 속도에 대한 우려를 키울 수 있습니다.",
+              "en": "If all-solid-state cells reach practical use, the need for separators that work with liquid electrolytes could shrink, which may weigh on demand in the medium to long term. Large automakers joining solid-state development could also raise concerns about how fast the shift happens.",
+              "ja": "全固体電池が実用化すれば、液体電解質と組み合わせて使うセパレータの必要性が小さくなる可能性があり、中長期の需要減の要因になり得ます。大手自動車メーカーが全固体の開発に加わる流れは、転換の速さへの懸念を強めるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "samsungsdi-sodium-anode-free-20261202",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "삼성SDI 소듐 배터리",
+            "en": "Samsung SDI sodium battery",
+            "ja": "サムスンSDI ナトリウム電池"
+          },
+          "title": {
+            "ko": "삼성SDI, 무음극 소듐 메탈 배터리 수명 약 18배 늘렸다",
+            "en": "Samsung SDI reportedly extends anode-free sodium battery life about 18 times",
+            "ja": "サムスンSDI、アノードフリーのナトリウム電池の寿命を約18倍に"
+          },
+          "summary": {
+            "ko": "파이낸셜뉴스는 삼성SDI 연구진이 음극 금속판에 불소계 실란 자기조립단분자막을 초박막으로 코팅해, 소듐이 고르게 쌓이도록 했다고 보도했습니다. 이 기술을 적용한 배터리는 일반 금속판을 쓴 배터리보다 수명이 약 18배 길었다고 합니다. 외부 기관 없이 삼성SDI 연구소 인력만으로 수행한 첫 소듐 배터리 논문이라는 점도 전했으며, 실험실 단계의 연구 성과입니다.",
+            "en": "Financial News reported that Samsung SDI researchers applied an ultra-thin fluorine-based silane coating to the anode metal plate so that sodium deposits evenly. Cells using the coating reportedly lasted about 18 times longer than cells with a plain metal plate. The article also says it is the first sodium battery paper done by Samsung SDI's own researchers without outside partners, and this is a lab-stage result.",
+            "ja": "財経紙のファイナンシャルニュースは、サムスンSDIの研究チームが負極の金属板にフッ素系シランの超薄膜をコーティングし、ナトリウムが均一に析出するようにしたと報じました。この技術を使った電池は、通常の金属板の電池に比べ寿命が約18倍長かったとのことです。外部機関と組まず同社研究所の人員だけで行った初のナトリウム電池の論文でもあるとされ、実験室段階の成果です。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [
+            "anode"
+          ],
+          "source": {
+            "name": "파이낸셜뉴스",
+            "date": "2026-12-01",
+            "url": "https://www.fnnews.com/news/202612010851290875"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소듐 배터리도 양극·음극을 분리하는 분리막이 필요한 구조이므로, 리튬 외 전지로 시장이 넓어질 경우 분리막 수요 기반이 될 수 있습니다. 다만 이번 기사만으로는 분리막에 대한 직접적 언급이 없습니다.",
+              "en": "Sodium batteries also need a separator between the electrodes, so if the market widens beyond lithium, it could become another base of separator demand. That said, the article does not mention separators directly.",
+              "ja": "ナトリウム電池も正極と負極を隔てるセパレータが必要な構造のため、リチウム以外へ市場が広がれば需要の裾野になる可能性があります。ただし、この記事にセパレータへの直接の言及はありません。"
+            },
+            "cons": {
+              "ko": "현재는 연구 논문 단계라 사업에 미치는 영향은 제한적이고 상용화 시점도 불확실합니다. 무음극 구조가 실용화되면 전지 설계가 바뀌어 분리막에 요구되는 특성이 달라질 가능성이 있습니다.",
+              "en": "This is still a research paper, so the near-term effect on business is limited and the commercialization timing is unclear. If anode-free designs become practical, cell designs could change and the separator requirements may change too.",
+              "ja": "現時点では研究論文の段階で、事業への影響は限定的で商用化の時期も不透明です。アノードフリー構造が実用化すれば電池設計が変わり、セパレータに求められる特性も変わる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "far-east-ruiqi-solid-state-materials-20261202",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "극동전지·루이치신에너지",
+            "en": "Far East Battery / Ruiqi",
+            "ja": "遠東電池・瑞琪新能源"
+          },
+          "title": {
+            "ko": "중국 극동전지, 고체 전해질·고체 분리막 소재 스타트업 루이치에 투자 추진",
+            "en": "China's Far East Battery plans investment in solid-state materials startup Ruiqi",
+            "ja": "中国の遠東電池、固体電解質・固体セパレータの新興企業・瑞琪に出資へ"
+          },
+          "summary": {
+            "ko": "SMM에 따르면 중국 극동전지는 산시성 루이치신에너지와 전략 협력 협약을 맺고, 지분 투자를 추진한다고 합니다. 양측은 고체 전지 핵심 소재를 공동 개발·산업화할 계획입니다. 루이치는 고체 전해질, 계면 개질 소재, 고체 기능성 분리막을 다루는 스타트업으로 소개됐으며, 지분 투자는 '계획' 단계입니다.",
+            "en": "According to SMM, China's Far East Battery signed a strategic cooperation agreement with Shaanxi Ruiqi New Energy and plans to take an equity stake. The two sides intend to develop and industrialize core solid-state battery materials together. Ruiqi is described as a startup working on solid electrolytes, interface modification materials and solid functional separators, and the investment is still a plan.",
+            "ja": "SMMによると、中国の遠東電池は陝西瑞琪新能源と戦略的協力協定を結び、出資を計画しているとのことです。両社は全固体電池の中核材料を共同で開発・産業化する方針です。瑞琪は固体電解質、界面改質材料、固体機能性セパレータを手がける新興企業と紹介されており、出資は「計画」の段階です。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte",
+            "separator"
+          ],
+          "source": {
+            "name": "SMM (Shanghai Metals Market)",
+            "date": "2026-12-01",
+            "url": "https://news.metal.com/newscontent/2AMBCL73DIQ2NPHR32IVBFKBX5OBUGJI4CSC6DY-solid-state-far-east-battery-to-invest-in-ruiqi-new-energy-deepening-solid-state-battery-material-layout"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "고체 전지에도 기능성 분리막 층이 거론된다는 점은, 기존 분리막의 코팅·다공질 기술이 새로운 용도로 응용될 여지가 있음을 시사합니다. 다만 이는 가능성 수준입니다.",
+              "en": "The fact that a functional separator layer is being discussed for solid-state cells suggests existing coating and porous-film know-how could find new uses, although this is only a possibility.",
+              "ja": "固体電池でも機能性セパレータ層が取り上げられていることは、既存のコーティングや多孔質膜の技術が新しい用途に応用される余地を示唆します。ただし可能性の段階です。"
+            },
+            "cons": {
+              "ko": "중국 기업이 고체 전해질과 고체용 분리막 소재를 함께 육성하면 중국 내 대체 소재 공급망이 빨라질 수 있습니다. 이는 장기적으로 기존 습식·건식 분리막과 경쟁하는 요인이 될 수 있습니다.",
+              "en": "If Chinese firms build solid electrolytes and solid-state separator materials together, a domestic alternative supply chain could form faster, which may compete with conventional wet and dry separators over the long term.",
+              "ja": "中国企業が固体電解質と固体用セパレータ材料を併せて育成すれば、中国国内で代替材料のサプライチェーンが早く整う可能性があります。長期的には従来の湿式・乾式セパレータと競合する要因になり得ます。"
+            }
+          }
+        },
+        {
+          "id": "acea-eu-uk-battery-origin-rules-20261202",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "EU·영국 배터리 원산지 규정",
+            "en": "EU-UK battery origin rules",
+            "ja": "EU・英国の電池原産地規則"
+          },
+          "title": {
+            "ko": "ACEA, 2027년 1월 시행 예정 영·EU 배터리 원산지 규정 조속한 해결 촉구",
+            "en": "ACEA urges EU and UK to resolve battery origin rules before January 2027",
+            "ja": "ACEA、2027年1月適用予定の英EU電池原産地規則の早期解決を要請"
+          },
+          "summary": {
+            "ko": "유럽자동차제조업협회(ACEA)는 12월 1일 보도자료에서, EU-영국 무역협력협정에 따라 2027년 1월 1일부터 적용될 더 엄격한 배터리 원산지 규정에 대해 EU와 영국이 확정적 합의를 이뤄야 한다고 촉구했습니다. 협회는 규정이 그대로 시행되면 EU의 전동화 차량 대영국 수출의 82%가 요건을 충족하지 못한다고 밝혔습니다(협회 측 추정). 또 영국의 10% 자동차 관세로 2027년에만 유럽 제조사가 15억 유로의 비용을 부담할 수 있다고 경고했습니다.",
+            "en": "In a December 1 press release, the European Automobile Manufacturers' Association (ACEA) urged the EU and UK to agree a definitive solution on tighter battery rules of origin under the EU-UK trade agreement, due to apply from January 1, 2027. The association says that if the rules take effect as planned, 82% of EU electrified vehicle exports to the UK would not meet them (the association's estimate). It also warned that a 10% UK vehicle tariff could cost European carmakers €1.5 billion in 2027 alone.",
+            "ja": "欧州自動車工業会（ACEA）は12月1日のプレスリリースで、EU・英国間の貿易協力協定に基づき2027年1月1日から適用される、より厳しい電池の原産地規則について、EUと英国が最終的な解決策で合意するよう求めました。規則が予定どおり適用されれば、EUから英国への電動車輸出の82%が要件を満たさなくなるとしています（同団体の推計）。また、英国の10％の自動車関税により、欧州メーカーは2027年だけで15億ユーロの負担になり得ると警告しました。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "ACEA (EuropaWire 게재 보도자료)",
+            "date": "2026-12-01",
+            "url": "https://news.europawire.eu/acea-urges-eu-and-uk-to-resolve-battery-origin-rules-before-electric-vehicle-tariffs-take-effect/2026/12/01/14/22/12/190774/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "원산지 요건이 엄격해지면 역내 또는 인접 지역에서 만든 배터리·부품의 중요성이 커져, 현지 조달 체제를 갖춘 소재 업체에 기회가 될 수 있습니다.",
+              "en": "Tighter origin requirements would raise the value of batteries and parts made inside the region, which could be an opportunity for materials suppliers with local supply set-ups.",
+              "ja": "原産地要件が厳しくなれば、域内で作られた電池・部品の重要性が高まり、現地調達体制を持つ材料メーカーにとって機会になる可能性があります。"
+            },
+            "cons": {
+              "ko": "합의가 늦어져 유럽 전기차의 영국 수출이 줄면 유럽 내 전지 수요가 약해질 수 있습니다. 또 원산지 증명 등 공급망 관리 부담이 늘 가능성이 있습니다.",
+              "en": "If no deal is reached and European EV exports to the UK fall, battery demand in Europe could weaken. Suppliers may also face a heavier burden to prove origin across the supply chain.",
+              "ja": "合意が遅れて欧州製EVの対英輸出が減れば、欧州の電池需要が弱まる可能性があります。また、原産地の証明などサプライチェーン管理の負担が増えるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "korea-big3-ev-sales-recovery-20261202",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "배터리 3사 판매 회복",
+            "en": "Korean big three recovery",
+            "ja": "韓国電池大手3社の販売回復"
+          },
+          "title": {
+            "ko": "유럽·미국 전기차 판매 반등…배터리 3사, 4분기 판매 회복 기대",
+            "en": "EV sales rebound in Europe and US; Korea's big three battery makers eye a Q4 recovery",
+            "ja": "欧米でEV販売が反発、韓国電池大手3社は第4四半期の回復に期待"
+          },
+          "summary": {
+            "ko": "한국경제는 유럽 전기차 판매가 32% 늘며 회복을 이끌고, 미국도 10월에 올해 처음 증가세로 돌아섰다고 전했습니다. 이어 LG에너지솔루션은 고전압 미드니켈 출하가 늘고, 삼성SDI는 볼륨 모델 공급이 늘 것으로 전망하며, SK온은 주요 고객사 물량이 늘어 4분기 판매가 일부 회복될 것으로 본다고 소개했습니다. 이는 회사 전망을 전한 보도로, 실제 실적은 확정되지 않았습니다.",
+            "en": "The Korea Economic Daily reported that EV sales in Europe grew 32%, leading the recovery, and that US sales turned positive in October for the first time this year. It says LG Energy Solution is shipping more high-voltage mid-nickel batteries, Samsung SDI expects higher volume-model supply, and SK On expects Q4 sales to partly recover as key customers raise volumes. These are company outlooks relayed by the press, not confirmed results.",
+            "ja": "韓国経済新聞は、欧州のEV販売が32％増えて回復を主導し、米国も10月に今年初めて増加に転じたと伝えました。LGエナジーソリューションは高電圧ミッドニッケルの出荷が増え、サムスンSDIは量販モデル向けの供給拡大を見込み、SK onは主要顧客の物量増で第4四半期の販売が一部回復すると見ている、と紹介しています。会社の見通しを伝える報道で、実績は確定していません。"
+          },
+          "companies": [
+            "lges",
+            "samsungsdi",
+            "skon"
+          ],
+          "materials": [],
+          "source": {
+            "name": "한국경제",
+            "date": "2026-11-30",
+            "url": "https://hankyung.com/article/2026113081561"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "고객사인 셀 제조사의 판매가 회복되면 전기차용 분리막 출하 증가로 이어질 가능성이 있습니다. 하이니켈 등 고전압 셀은 분리막에 내열·안전 성능이 요구되어 고성능 제품에 유리할 수 있습니다.",
+              "en": "If cell makers, who are separator customers, see sales recover, shipments of EV separators could rise. High-voltage cells such as mid- and high-nickel types demand strong heat resistance and safety, which may suit high-performance separators.",
+              "ja": "顧客であるセルメーカーの販売が回復すれば、EV向けセパレータの出荷増につながる可能性があります。ハイニッケルなど高電圧セルは耐熱・安全性能が求められるため、高性能セパレータに追い風となり得ます。"
+            },
+            "cons": {
+              "ko": "기사의 내용은 회사 전망 위주이고 회복 속도는 불확실합니다. 수요가 회복되어도 분리막 시장의 가격 경쟁은 이어질 수 있습니다.",
+              "en": "The article mostly relays company outlooks, and the pace of recovery is uncertain. Even with demand recovering, price competition in the separator market could continue.",
+              "ja": "記事は会社の見通しが中心で、回復の速さは不確実です。需要が戻ってもセパレータ市場の価格競争は続く可能性があります。"
+            }
+          }
+        }
+      ],
+      "edition": 29
+    },
+    {
       "date": "2026-12-01",
       "title": {
         "ko": "LG엔솔 중국 ESS용 LFP 거점 설립, CATL 독일 시험 거점화, 이탈리아 16GWh 저장 입찰",
