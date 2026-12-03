@@ -1,6 +1,363 @@
 {
   "issues": [
     {
+      "date": "2026-12-04",
+      "title": {
+        "ko": "삼성SDI 美 LFP ESS 첫 출하, 실리콘 음극용 코팅 분리막 개발, UN 폐배터리 경고",
+        "en": "Samsung SDI ships first US-made LFP ESS, silicon-anode separator project, UN warns on battery waste",
+        "ja": "サムスンSDIが米国でLFP蓄電システム初出荷、シリコン負極向けセパレータ開発、国連が電池廃棄に警鐘"
+      },
+      "summary": {
+        "ko": "삼성SDI가 미국 인디애나 합작공장에서 LFP 기반 ESS 'SBB 2.0'의 양산 물량을 처음 출하했고, 국내 업체들은 실리콘 음극용 무기물 코팅 분리막 공동 개발에 나섰습니다. 한편 UN 보고서는 2030년 전 세계 배터리 폐기량이 2010년의 2.3배가 될 것이라며 재활용 확대를 촉구했습니다.",
+        "en": "Samsung SDI shipped its first mass-produced LFP-based ESS units from its Indiana joint venture, and Korean and Australian firms agreed to co-develop an inorganic-coated separator for silicon anodes. A UN report also projected that global battery waste will reach 2.3 times the 2010 level by 2030 and called for more recycling.",
+        "ja": "サムスンSDIが米インディアナ州の合弁工場で、LFP電池を使う蓄電システム「SBB 2.0」の量産品を初出荷しました。韓国・豪州企業はシリコン系負極向けの無機物コーティングセパレータを共同開発することで合意し、国連の報告書は2030年の電池廃棄量が2010年の2.3倍になるとしてリサイクル拡大を訴えました。"
+      },
+      "highlights": {
+        "ko": [
+          "삼성SDI가 스텔란티스 합작법인 스타플러스에너지에서 LFP ESS 'SBB 2.0' 양산품을 첫 출하했습니다(회사 측 발표).",
+          "한국메탈실리콘 등 3사가 실리콘 음극 전지용 무기물 코팅 분리막을 공동 개발하기로 MOU를 맺었습니다(개발 착수 단계).",
+          "UN 훈련조사연구소(UNITAR)는 전 세계 전지 폐기량이 2010년 970만 톤에서 2030년 2,200만 톤으로 늘 것으로 전망했습니다."
+        ],
+        "en": [
+          "Samsung SDI shipped its first mass-produced LFP ESS 'SBB 2.0' units from its Stellantis joint venture StarPlus Energy (company announcement).",
+          "Korea Metal Silicon and two partners signed an MOU to co-develop an inorganic-coated separator for silicon-anode cells (early development stage).",
+          "UN training and research institute UNITAR projects global battery waste will grow from 9.7 million tonnes in 2010 to 22 million tonnes in 2030."
+        ],
+        "ja": [
+          "サムスンSDIが、ステランティスとの合弁StarPlus EnergyでLFP蓄電システム「SBB 2.0」の量産品を初出荷しました（同社発表）。",
+          "韓国メタルシリコンなど3社が、シリコン負極電池向けの無機物コーティングセパレータを共同開発するMOUを結びました（開発着手段階）。",
+          "国連訓練調査研修所（UNITAR）は、世界の電池廃棄量が2010年の970万トンから2030年に2,200万トンへ増えると予測しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP（リン酸鉄リチウム）電池"
+        },
+        "desc": {
+          "ko": "양극에 니켈·코발트 대신 인산철을 쓰는 리튬이온 배터리로, 일반적으로 가격이 낮고 화재 안전성이 높다고 평가받습니다. 최근 ESS(대형 전력저장장치)를 중심으로 채택이 늘고 있습니다.",
+          "en": "An LFP battery is a lithium-ion battery that uses iron phosphate in the cathode instead of nickel and cobalt. It is generally seen as cheaper and safer against fire, and it is increasingly used in energy storage systems (ESS).",
+          "ja": "LFP電池は、正極にニッケルやコバルトの代わりにリン酸鉄を使うリチウムイオン電池です。一般にコストが低く発火に対する安全性が高いとされ、近年は大型の蓄電システム（ESS）での採用が増えています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "samsungsdi-sbb2-lfp-indiana-20261204",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "삼성SDI SBB 2.0",
+            "en": "Samsung SDI SBB 2.0",
+            "ja": "サムスンSDI SBB 2.0"
+          },
+          "title": {
+            "ko": "삼성SDI, 美 인디애나에서 LFP 기반 ESS 'SBB 2.0' 양산 물량 첫 출하",
+            "en": "Samsung SDI ships first mass-produced LFP-based ESS 'SBB 2.0' from Indiana",
+            "ja": "サムスンSDI、米インディアナでLFP蓄電システム「SBB 2.0」の量産品を初出荷"
+          },
+          "summary": {
+            "ko": "삼성SDI는 12월 2일(현지 시각) 미국 인디애나주 코코모의 스텔란티스 합작법인 스타플러스에너지(SPE)에서 SBB 2.0 출하식을 열었다고 3일 밝혔습니다. SBB 2.0은 삼성SDI가 일체형 ESS 모델에 LFP를 처음 적용한 제품으로, 10월부터 SPE에서 생산한 273Ah 각형 LFP 셀을 씁니다. 보도에 따르면 지난달 주피터파워와 16GWh 규모 LFP 공급 계약도 맺었습니다.",
+            "en": "Samsung SDI said on Dec. 3 that it held a shipping ceremony on Dec. 2 (local time) at StarPlus Energy, its joint venture with Stellantis in Kokomo, Indiana. SBB 2.0 is the first integrated ESS model from the company to use LFP, built with 273Ah prismatic LFP cells produced at the plant since October. Reports say the company also signed a 16GWh LFP supply deal with Jupiter Power last month.",
+            "ja": "サムスンSDIは、12月2日（現地時間）に米インディアナ州ココモにあるステランティスとの合弁会社StarPlus Energy（SPE）で、SBB 2.0の出荷式を行ったと3日に発表しました。SBB 2.0は同社の一体型蓄電システムで初めてLFPを採用した製品で、10月からSPEで生産している273Ahの角形LFPセルを搭載します。報道によると、先月にはジュピター・パワーと16GWh規模のLFP供給契約も結んでいます。"
+          },
+          "background": {
+            "ko": "ESS는 전기차 수요가 주춤한 가운데 배터리 업계의 새 성장 축으로 꼽힙니다. 미국에서는 중국산 배터리에 대한 관세와 규제가 이어지고 있어 현지 생산 LFP 공급 체제를 갖추는 것이 경쟁 요소로 거론됩니다. 삼성SDI는 이번 양산으로 미국 내에서 NCA(삼원계)와 LFP 두 방식의 ESS용 배터리를 모두 공급할 수 있게 됐습니다(회사 측 설명).",
+            "en": "ESS is seen as a new growth driver for battery makers while EV demand has been uneven. In the US, tariffs and rules on Chinese-made batteries continue, so local LFP supply is often cited as a competitive factor. With this start, Samsung SDI can supply both NCA and LFP ESS batteries from US sites (company explanation).",
+            "ja": "電気自動車の需要が伸び悩むなか、ESSは電池メーカーの新たな成長分野と見られています。米国では中国製電池への関税や規制が続いており、現地生産のLFP供給体制が競争力の要素として挙げられています。今回の量産開始で、サムスンSDIは米国内でNCA系とLFP系の両方のESS用電池を供給できる体制になりました（同社の説明）。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [],
+          "source": {
+            "name": "더밸류뉴스",
+            "date": "2026-12-03",
+            "url": "https://www.thevaluenews.co.kr/news/204006"
+          },
+          "related": [
+            {
+              "name": "삼성SDI 뉴스룸(회사 소식)",
+              "url": "https://www.samsungsdi.co.kr/sdi-now/sdi-news/4781.html"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "북미 현지에서 ESS용 LFP 셀 생산이 본격화되면 셀당 분리막 수요가 늘 수 있고, 현지 조달 요건을 충족하는 분리막 공급처의 가치도 높아질 수 있습니다.",
+              "en": "Local LFP cell production for ESS in North America may raise separator demand, and suppliers that can meet local-sourcing needs could gain value.",
+              "ja": "北米でESS向けLFPセルの現地生産が本格化すれば、セパレータ需要が増える可能性があり、現地調達の要件を満たせる供給元の価値も高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "삼성SDI의 분리막 조달처는 기사에 나오지 않아 아사히카세이에 직접 이어질지는 불확실하며, LFP·ESS 시장은 가격 경쟁이 치열해 분리막 단가에 압력이 될 수 있습니다.",
+              "en": "The article does not say who supplies the separators, so it is unclear whether Asahi Kasei benefits directly, and fierce price competition in LFP/ESS could pressure separator prices.",
+              "ja": "記事ではセパレータの調達先は示されておらず、旭化成に直接つながるかは不明です。また、LFP・ESS市場は価格競争が激しく、セパレータの単価に圧力がかかる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "kms-silicon-coated-separator-mou-20261204",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "실리콘 코팅 분리막",
+            "en": "Silicon-coated separator",
+            "ja": "シリコンコーティングセパレータ"
+          },
+          "title": {
+            "ko": "한국메탈실리콘·안테오테크·제라브리드, 실리콘 음극용 무기물 코팅 분리막 공동 개발",
+            "en": "Korea Metal Silicon, Anteotech and Zerabrid to co-develop inorganic-coated separator for silicon anodes",
+            "ja": "韓国メタルシリコン・Anteotech・Zerabrid、シリコン負極向け無機物コーティングセパレータを共同開発へ"
+          },
+          "summary": {
+            "ko": "한국메탈실리콘은 호주 안테오테크, 국내 제라브리드와 MOU를 맺고 실리콘계 음극재 전지에 맞는 무기물 코팅 분리막을 개발하기로 했다고 2일 밝혔습니다. 한국메탈실리콘의 실리콘 분말과 안테오테크의 특수 결합제를 쓰고, 제라브리드가 고분자 필름에 코팅하는 방식입니다. 아직 개발 협력 단계이며 제품화 시점은 공개되지 않았습니다.",
+            "en": "On Dec. 2, Korea Metal Silicon said it signed an MOU with Australia's Anteotech and Korea's Zerabrid to develop an inorganic-coated separator suited to silicon-anode cells. The plan uses Korea Metal Silicon's silicon powder and Anteotech's special binder, with Zerabrid coating it onto a polymer film. This is still a development partnership, and no commercialization date was disclosed.",
+            "ja": "韓国メタルシリコンは2日、豪Anteotech、韓国Zerabridとの間でMOUを結び、シリコン系負極の電池に適した無機物コーティングセパレータを開発すると発表しました。韓国メタルシリコンのシリコン粉末とAnteotechの特殊バインダーを使い、Zerabridが高分子フィルムにコーティングする方式です。まだ開発協力の段階で、製品化の時期は示されていません。"
+          },
+          "companies": [],
+          "materials": [
+            "separator",
+            "anode"
+          ],
+          "source": {
+            "name": "서플(Supple)",
+            "date": "2026-12-02",
+            "url": "https://supple.kr/news/cmx5wnk7veqhkqv7iiz36ph4m"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "실리콘 음극 확대에 맞춰 내열·수축 억제용 코팅 분리막의 수요가 커진다는 업계 인식을 보여 주며, 코팅 기술을 가진 분리막 업체에 기회가 될 수 있습니다.",
+              "en": "It reflects the industry view that coated separators for heat resistance and shrinkage control will be needed as silicon anodes spread, which could be an opportunity for separator makers with coating technology.",
+              "ja": "シリコン負極の拡大に伴い、耐熱性・収縮抑制のためのコーティングセパレータが求められるという業界の見方を示しており、コーティング技術を持つセパレータメーカーには機会になる可能性があります。"
+            },
+            "cons": {
+              "ko": "소재 업체가 분리막 코팅 분야로 진출하려는 움직임이라 신규 경쟁자가 늘 수 있고, 아직 MOU 단계여서 실제 성능과 사업화 여부는 불확실합니다.",
+              "en": "Materials companies are moving into separator coating, which may add new competitors, and since this is only an MOU, real performance and commercialization remain uncertain.",
+              "ja": "素材メーカーがセパレータのコーティング分野に参入する動きで、新たな競合が増える可能性があります。MOU段階のため、実際の性能や事業化は不透明です。"
+            }
+          }
+        },
+        {
+          "id": "unitar-battery-waste-report-20261204",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "UN 배터리 폐기 보고서",
+            "en": "UN battery waste report",
+            "ja": "国連 電池廃棄報告書"
+          },
+          "title": {
+            "ko": "UN 보고서 \"2030년 전지 폐기량 2,200만 톤, 2010년의 2.3배\"…재활용 촉구",
+            "en": "UN report: battery waste to reach 22 million tonnes by 2030, 2.3 times the 2010 level",
+            "ja": "国連報告書「電池廃棄量は2030年に2,200万トン、2010年の2.3倍」リサイクルを訴え"
+          },
+          "summary": {
+            "ko": "UN 훈련조사연구소(UNITAR)가 3일 발표한 보고서에 따르면 전 세계 전지 폐기량은 2010년 970만 톤에서 2030년 2,200만 톤으로 2.3배가 될 전망입니다. 전기차 보급 확대로 전지 사용량이 늘고 있기 때문이며, 보고서는 리사이클 체계 정비를 촉구했습니다. 미국 매체 기즈모도도 재활용이 배터리 급증 속도를 따라가지 못한다고 전했습니다.",
+            "en": "A report released Dec. 3 by UNITAR says global battery waste will rise 2.3 times, from 9.7 million tonnes in 2010 to 22 million tonnes in 2030. Growing EV adoption is driving higher battery use, and the report urges stronger recycling systems. US outlet Gizmodo also reported that recycling is not keeping pace with the battery boom.",
+            "ja": "国連訓練調査研修所（UNITAR）が3日に発表した報告書によると、世界の電池廃棄量は2010年の970万トンから2030年には2,200万トンと2.3倍になる見通しです。EVの普及で電池の使用量が増えているためで、報告書はリサイクル体制の整備を訴えています。米メディアのGizmodoも、電池の急増にリサイクルが追いついていないと伝えました。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "山形新聞",
+            "date": "2026-12-03",
+            "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Science_Environment_Health&no=2026120301000602"
+          },
+          "related": [
+            {
+              "name": "Gizmodo",
+              "url": "https://gizmodo.com/the-world-is-fumbling-a-great-pyramids-worth-of-battery-waste-each-year-2000848069"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "회수·재활용 규제가 강화되면 사용 후 배터리 데이터와 소재 순환이 중시되어 장기적으로 환경 대응형 소재 공급망의 가치가 높아질 수 있습니다.",
+              "en": "Tighter collection and recycling rules could, over time, raise the value of environmentally responsible material supply chains.",
+              "ja": "回収・リサイクル規制が強まれば、長期的には環境配慮型の素材サプライチェーンの価値が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막은 현재 재활용 공정에서 회수 가치가 낮은 소재라 직접적인 사업 영향은 크지 않을 것으로 보이며, 대응 비용이 늘 가능성은 있습니다.",
+              "en": "Separators have little recovery value in current recycling, so the direct business effect looks limited, though compliance costs could rise.",
+              "ja": "セパレータは現在のリサイクル工程では回収価値が低い素材のため、直接の事業影響は限定的とみられますが、対応コストが増える可能性はあります。"
+            }
+          }
+        },
+        {
+          "id": "schaeffler-solid-state-module-20261204",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "셰플러 전고체 모듈",
+            "en": "Schaeffler solid-state module",
+            "ja": "シェフラー 全固体電池モジュール"
+          },
+          "title": {
+            "ko": "셰플러, 도쿄서 차량용 전고체 전지 모듈 공개…황화물계·45kWh",
+            "en": "Schaeffler shows automotive solid-state battery module in Tokyo: sulfide-based, 45kWh",
+            "ja": "シェフラー、東京で車載全固体電池モジュールを公開　硫化物系・45kWh"
+          },
+          "summary": {
+            "ko": "독일 부품업체 셰플러는 12월 2~3일 도쿄에서 열린 행사에서 개발 중인 차량용 전고체 전지 모듈을 선보였습니다. 셀은 황화물계 전해질을 쓰고 용량은 45kWh이며, 소형 전기차라면 모듈 2개를 실을 수 있는 크기라고 합니다. 이 회사는 2019년부터 전고체 전지를 개발해 왔으며, 전시품은 개발 중인 것으로 양산 일정은 확인되지 않았습니다.",
+            "en": "German supplier Schaeffler displayed an automotive solid-state battery module under development at an event in Tokyo on Dec. 2–3. The cell uses a sulfide-based electrolyte and has 45kWh capacity, and two modules would fit in a small EV, according to the report. The company has worked on solid-state batteries since 2019, and the exhibit is a prototype with no confirmed production schedule.",
+            "ja": "ドイツの部品大手シェフラーは、12月2〜3日に東京で開いたイベントで、開発中の車載全固体電池モジュールを披露しました。セルは硫化物系の電解質を使い、容量は45kWhで、小型EVなら2個搭載できる大きさとのことです。同社は2019年から全固体電池の開発を進めており、展示品は開発中のもので量産時期は確認できていません。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "MONOist(ITmedia)",
+            "date": "2026-12-03",
+            "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news047.html"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 전지는 아직 개발·시연 단계여서 당분간 액체 전해질 기반 리튬이온 전지와 분리막의 수요 기반은 유지될 가능성이 큽니다.",
+              "en": "Solid-state cells are still at the development and demo stage, so demand for liquid-electrolyte lithium-ion cells and their separators is likely to remain for some time.",
+              "ja": "全固体電池はまだ開発・実演の段階で、当面は液系リチウムイオン電池とそのセパレータの需要基盤が維持される可能性が高いと考えられます。"
+            },
+            "cons": {
+              "ko": "전고체에서는 고체 전해질층이 분리막 역할을 대신할 수 있어 장기적으로 분리막 수요가 줄 가능성이 있으며, 부품업체까지 가세하면서 개발 경쟁이 빨라질 수 있습니다.",
+              "en": "In solid-state cells the solid electrolyte layer can take over the separator's role, which could reduce separator demand in the long run, and more players joining may speed up development.",
+              "ja": "全固体電池では固体電解質層がセパレータの役割を担えるため、長期的にはセパレータ需要が減る可能性があります。部品メーカーの参入で開発競争が加速する可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "catl-vision-aero-evtol-20261204",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL·비전에어로",
+            "en": "CATL and Vision Aero",
+            "ja": "CATL・Vision Aero"
+          },
+          "title": {
+            "ko": "CATL, 중국 eVTOL 업체 비전에어로와 전략 협력…독점 배터리 파트너",
+            "en": "CATL signs strategic deal with eVTOL maker Vision Aero as exclusive battery partner",
+            "ja": "CATL、eVTOLメーカーVision Aeroと戦略提携　独占的な電池パートナーに"
+          },
+          "summary": {
+            "ko": "CATL은 12월 3일 중국 eVTOL(전기 수직이착륙기) 제조사 비전에어로와 전략 협력 서명식을 열었습니다. 보도에 따르면 CATL은 비전에어로의 여객·화물용 eVTOL에 항공용 동력 배터리를 공급하는 독점 파트너가 됩니다. SNE리서치 발표로는 1~10월 CATL의 전기차 배터리 탑재량은 438.7GWh, 점유율은 38.4%로 세계 1위였습니다.",
+            "en": "CATL held a strategic cooperation signing ceremony with Chinese eVTOL (electric vertical takeoff and landing) maker Vision Aero on Dec. 3. According to the report, CATL becomes the exclusive partner supplying aviation power batteries for Vision Aero's passenger and cargo eVTOLs. SNE Research data released Dec. 2 put CATL first globally for January–October, with 438.7GWh of EV battery installations and a 38.4% share.",
+            "ja": "CATLは12月3日、中国のeVTOL（電動垂直離着陸機）メーカーVision Aeroと戦略提携の調印式を行いました。報道によると、CATLはVision Aeroの旅客・貨物用eVTOLに航空用動力電池を供給する独占パートナーになります。SNEリサーチが2日に公表したデータでは、1〜10月のCATLのEV電池搭載量は438.7GWh、シェアは38.4%で世界首位でした。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CnEVPost",
+            "date": "2026-12-03",
+            "url": "https://cnevpost.com/2026/12/03/catl-vision-aero-evtol-battery-deal/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "CATL의 점유율 확대와 항공 등 신규 용도 개척은 세계 배터리 수요를 키워 분리막 시장 전체에 우호적일 수 있으며, 고안전·고성능 분리막 수요도 늘 수 있습니다.",
+              "en": "CATL's growing share and push into new uses like aviation can lift overall battery demand, which may help the separator market and raise demand for high-safety, high-performance separators.",
+              "ja": "CATLのシェア拡大や航空など新用途の開拓は世界の電池需要を押し上げ、セパレータ市場全体に追い風となる可能性があり、高安全・高性能セパレータの需要も増えるかもしれません。"
+            },
+            "cons": {
+              "ko": "점유율이 중국 업체에 집중될수록 현지 분리막 업체 중심의 공급망이 강화되어 가격 경쟁이 심해질 수 있고, 이 기사에는 분리막 조달 관련 내용이 없습니다.",
+              "en": "As share concentrates in Chinese makers, supply chains centered on local separator makers may strengthen and price competition may intensify; the article says nothing about separator sourcing.",
+              "ja": "シェアが中国メーカーに集中するほど、現地セパレータメーカー中心のサプライチェーンが強まり価格競争が激しくなる可能性があります。この記事にセパレータ調達に関する記載はありません。"
+            }
+          }
+        },
+        {
+          "id": "lges-lithium-sulfur-us-patent-20261204",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "LG엔솔 리튬-황 특허",
+            "en": "LGES lithium-sulfur patent",
+            "ja": "LGES リチウム硫黄特許"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 리튬-황 전지 수명 연장 미국 특허 등록",
+            "en": "LG Energy Solution gets US patent for longer-life lithium-sulfur battery",
+            "ja": "LGエナジーソリューション、リチウム硫黄電池の長寿命化で米国特許を登録"
+          },
+          "summary": {
+            "ko": "미국 특허청 공보에 따르면 LG에너지솔루션은 12월 1일 황-탄소 복합 양극과 리튬 음극을 쓰는 리튬-황 전지 특허(US 12,819,213 B2)를 등록했습니다. 양극에서 나온 황을 리튬 음극 표면 보호막(SEI)에 포함시켜 수지상 결정(덴드라이트) 성장을 억제하고 수명을 늘리는 방식이라고 합니다. 특허 등록일 뿐 제품 출시나 양산 계획이 확정된 것은 아니며, 상용화가 빨라질 것이라는 부분은 매체의 전망입니다.",
+            "en": "According to the US Patent Office gazette, LG Energy Solution was granted patent US 12,819,213 B2 on Dec. 1 for a lithium-sulfur battery with a sulfur-carbon cathode and lithium anode. The method lets sulfur from the cathode become part of the protective SEI layer on the lithium anode, which is said to curb dendrite growth and extend life. This is a patent grant only, not a confirmed product or mass-production plan; the faster-commercialization view is the media's outlook.",
+            "ja": "米特許庁の公報によると、LGエナジーソリューションは12月1日、硫黄・炭素複合正極とリチウム負極を使うリチウム硫黄電池の特許（US 12,819,213 B2）を登録しました。正極から出た硫黄をリチウム負極表面の保護膜（SEI）に取り込ませ、デンドライト（樹枝状結晶）の成長を抑えて寿命を延ばす仕組みとされています。あくまで特許の登録であり、製品化や量産計画が確定したわけではなく、商用化が早まるという点は報道側の見通しです。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [
+            "anode"
+          ],
+          "source": {
+            "name": "한국신용신문",
+            "date": "2026-12-02",
+            "url": "https://creditnews.kr/news/articleView.html?idxno=33224"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "리튬-황 전지도 양극·음극 사이를 가르는 분리막이 필요하며, 리튬 금속 음극의 덴드라이트 억제는 분리막의 안전성·기계적 강도 요구를 높일 수 있습니다.",
+              "en": "Lithium-sulfur cells still need a separator between electrodes, and dendrite control on lithium metal could raise demands on separator safety and mechanical strength.",
+              "ja": "リチウム硫黄電池でも正負極を隔てるセパレータは必要で、リチウム金属負極のデンドライト抑制は、セパレータの安全性や機械的強度への要求を高める可能性があります。"
+            },
+            "cons": {
+              "ko": "특허 단계이며 항공·UAM 등 한정된 용도가 거론되어 단기 분리막 수요에는 영향이 작고, 리튬-황 전용 분리막 요건을 충족해야 하는 신규 과제가 생길 수 있습니다.",
+              "en": "It is at the patent stage with niche uses like aviation and UAM mentioned, so near-term separator demand is little affected, and new lithium-sulfur-specific separator requirements may arise.",
+              "ja": "特許段階で、航空やUAMなど限られた用途が想定されており、短期的なセパレータ需要への影響は小さい一方、リチウム硫黄特有のセパレータ要件への対応という新たな課題が生じる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "us-dow-military-battery-standards-soi-20261204",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "美 군용 배터리 표준 협약",
+            "en": "US military battery standards pact",
+            "ja": "米軍用電池の標準化合意"
+          },
+          "title": {
+            "ko": "미 국방부, 동맹 7개국과 군용 배터리 공통 표준 추진 의향서 서명",
+            "en": "US defense department signs intent statement with seven allies on common military battery standards",
+            "ja": "米国防総省、同盟国7か国と軍用電池の共通規格を目指す意向表明書に署名"
+          },
+          "summary": {
+            "ko": "미 국방부(현 행정부에서 '전쟁부'라는 별칭 사용)는 12월 2일 동맹·파트너 7개국과 첨단 군용 배터리의 공통 표준을 추진하는 의향서(SOI)에 서명했다고 발표했습니다. 이 문서는 법적 구속력이 없는 의향서입니다. 구체적인 표준 내용과 일정은 제가 확인한 범위에서는 알 수 없었습니다.",
+            "en": "The US defense department, which uses the name Department of War under the current administration, announced on Dec. 2 that it signed a Statement of Intent with seven allied and partner nations to pursue common standards for advanced military batteries. The document is non-binding. I could not confirm the specific standards or timeline from the material I reviewed.",
+            "ja": "米国防総省（現政権では「戦争省」の名称も使用）は12月2日、同盟・パートナー7か国と先進的な軍用電池の共通規格を目指す意向表明書（SOI）に署名したと発表しました。法的拘束力のない文書です。具体的な規格の内容やスケジュールは、確認できた範囲では分かりませんでした。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Battery Technology (batterytechonline.com)",
+            "date": "2026-12-03",
+            "url": "https://www.batterytechonline.com/battery-news/the-pentagon-s-new-battery-standards-pact-with-7-allies-explained"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "동맹국 간 표준화가 진행되면 비중국 공급망 부품에 대한 관심이 높아질 가능성이 있습니다.",
+              "en": "Standardization among allies could raise interest in non-Chinese supply chain components.",
+              "ja": "同盟国間で標準化が進めば、中国以外のサプライチェーンの部材への関心が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "구속력이 없는 의향서이고 군용 수요 규모와 분리막 요건이 불분명해, 분리막 사업에 미치는 영향은 현재로서는 제한적일 것으로 보입니다.",
+              "en": "It is a non-binding statement and the size of military demand and separator requirements are unclear, so the impact on the separator business looks limited for now.",
+              "ja": "拘束力のない意向表明書であり、軍用需要の規模やセパレータへの要件も不明なため、セパレータ事業への影響は現時点では限定的とみられます。"
+            }
+          }
+        }
+      ],
+      "edition": 31
+    },
+    {
       "date": "2026-12-03",
       "title": {
         "ko": "BNEF, 배터리 팩 가격 5% 상승 발표, 파나소닉 에너지의 EVE 특허 제소, 한국 전기차 경쟁력 강화방안",
