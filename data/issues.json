@@ -1,6 +1,304 @@
 {
   "issues": [
     {
+      "date": "2026-12-05",
+      "title": {
+        "ko": "모건스탠리 CATL ESS 가격경쟁 경고, CATL 교환식 배터리 100만 대 목표, 필리핀 ESS 규정",
+        "en": "Morgan Stanley warns of CATL ESS price push, CATL eyes 1 million swap-ready EVs, Philippines sets storage rules",
+        "ja": "モルガン・スタンレーがCATLの蓄電池値下げを警戒、CATLは交換式電池100万台を目標、フィリピンが蓄電ルール整備"
+      },
+      "summary": {
+        "ko": "모건스탠리는 CATL이 내년 ESS 시장에서 더 공격적인 가격 전략을 쓸 수 있다고 보고 목표주가를 낮췄습니다. 한편 CATL의 교환식 배터리 확대, 필리핀의 ESS 규정 정비, EU의 재활용 전처리 연구 등 ESS와 재활용 관련 소식이 이어졌습니다.",
+        "en": "Morgan Stanley cut its CATL price targets, saying the company may price more aggressively in next year's energy storage market. Other news covered CATL's battery-swap expansion, new storage rules in the Philippines and an EU-highlighted recycling study.",
+        "ja": "モルガン・スタンレーは、CATLが来年の蓄電システム市場でより攻めた価格戦略を取る可能性があるとして目標株価を引き下げました。そのほか、CATLの交換式電池の拡大、フィリピンの蓄電ルール整備、EUが紹介したリサイクル研究などの話題がありました。"
+      },
+      "highlights": {
+        "ko": [
+          "모건스탠리가 CATL의 내년 ESS 가격 공세 가능성을 이유로 H주 목표가를 HK$345로 낮췄습니다(증권사 의견).",
+          "CATL과 BAIC는 CATL 교환식 배터리를 쓸 수 있는 차량을 100만 대로 늘리는 것을 목표로 합니다.",
+          "필리핀이 ESS 인허가·계통연결·운영 규정을 처음으로 종합 정비했고, EU는 폐배터리 전처리 방식 비교 연구를 소개했습니다."
+        ],
+        "en": [
+          "Morgan Stanley lowered its CATL H-share target to HK$345, citing possible aggressive ESS pricing next year (a brokerage view).",
+          "CATL and BAIC aim to make 1 million vehicles compatible with CATL's battery-swap network.",
+          "The Philippines issued its first comprehensive energy storage rules, and the EU highlighted a study comparing pretreatment methods for battery recycling."
+        ],
+        "ja": [
+          "モルガン・スタンレーは、来年のESS価格攻勢の可能性を理由にCATLのH株目標株価をHK$345へ引き下げました（証券会社の見方）。",
+          "CATLとBAICは、CATLの交換式電池を使える車両を100万台に増やすことを目指しています。",
+          "フィリピンが蓄電の許認可・系統接続・運用に関する包括的な規則を初めて整備し、EUはリサイクルの前処理方式を比べた研究を紹介しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "ESS(에너지저장장치)",
+          "en": "ESS (Energy Storage System)",
+          "ja": "ESS（蓄電システム）"
+        },
+        "desc": {
+          "ko": "ESS는 전기가 남을 때 배터리에 저장했다가 필요할 때 꺼내 쓰는 대형 저장 설비입니다. 태양광·풍력 같은 재생에너지의 출력 변동을 완화하고 전력망을 안정시키는 데 쓰입니다.",
+          "en": "An ESS is a large facility that stores spare electricity in batteries and releases it when needed. It helps smooth out solar and wind power swings and keeps the grid stable.",
+          "ja": "ESSは、電気が余ったときに電池へためておき、必要なときに取り出して使う大型の蓄電設備です。太陽光や風力など再生可能エネルギーの出力変動をならし、電力網を安定させるために使われます。"
+        }
+      },
+      "stories": [
+        {
+          "id": "morgan-stanley-catl-ess-pricing-20261205",
+          "category": "biz",
+          "format": "main",
+          "subject": {
+            "ko": "CATL ESS 가격 전략",
+            "en": "CATL ESS pricing",
+            "ja": "CATLのESS価格戦略"
+          },
+          "title": {
+            "ko": "모건스탠리, CATL 목표주가 하향…내년 ESS 시장 '가격 공세' 가능성 지적",
+            "en": "Morgan Stanley cuts CATL target price, flags possible aggressive ESS pricing next year",
+            "ja": "モルガン・スタンレー、CATLの目標株価を引き下げ…来年のESS市場で「価格攻勢」の可能性を指摘"
+          },
+          "summary": {
+            "ko": "모건스탠리는 보고서에서 CATL이 내년 ESS 시장에서 경쟁자를 밀어내려 더 공격적인 가격을 쓸 수 있다고 봤습니다. H주 목표가를 HK$390에서 HK$345로 내렸고(투자의견 동일비중 유지), 2026~2028년 이익 전망도 낮췄다고 보도됐습니다. 이는 증권사의 전망이며 CATL이 가격 인하를 발표한 것은 아닙니다.",
+            "en": "In a report, Morgan Stanley said CATL may use more aggressive pricing in the 2027 energy storage market to push out rivals. It cut its H-share target from HK$390 to HK$345 (keeping Equal-weight) and lowered 2026–2028 earnings forecasts, as reported. This is a brokerage forecast, not a price cut announced by CATL.",
+            "ja": "モルガン・スタンレーはリポートで、CATLが来年のESS市場で競合を押しのけるため、より攻めた価格を使う可能性があるとみています。H株の目標株価をHK$390からHK$345に下げ（投資判断は据え置き）、2026〜2028年の利益予想も引き下げたと報じられました。これは証券会社の予測であり、CATLが値下げを発表したわけではありません。"
+          },
+          "background": {
+            "ko": "ESS는 AI 데이터센터와 재생에너지 확대로 배터리 수요가 늘어나는 분야입니다. 동시에 중국 업체 간 경쟁이 심해 가격이 수요 증가 속도를 따라 오르기 어렵다는 시각이 있습니다. 오늘 보도된 내용은 그런 가격 경쟁 우려가 업계 1위 CATL을 둘러싸고도 나오고 있음을 보여줍니다.",
+            "en": "ESS is a growing battery market, helped by AI data centres and renewable energy. At the same time, competition among Chinese makers is intense, and some analysts worry prices cannot rise as fast as demand. Today's report shows that this pricing concern now involves the industry leader, CATL.",
+            "ja": "ESSは、AIデータセンターや再生可能エネルギーの拡大で電池需要が伸びている分野です。一方で中国メーカー同士の競争が激しく、価格が需要の伸びほど上がりにくいという見方があります。今回の報道は、その価格競争への懸念が業界首位のCATLにも及んでいることを示しています。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "SMM (Shanghai Metals Market)",
+            "date": "2026-12-05",
+            "url": "https://news.metal.com/newscontent/7PDDHG3VGRMPFQTY6DF2FBUJ4S5JMEHENF6APYY-morgan-stanley-cuts-catl-h-share-target-price-to-hk345-bearish-on-next-years-energy-storage-price-for-volume-strategy"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS 시장이 계속 커지고 있다는 전제는 ESS용 셀 증가와 함께 분리막 수요에도 이어질 수 있습니다.",
+              "en": "The view still assumes a growing ESS market, which could mean continued separator demand alongside more ESS cells.",
+              "ja": "ESS市場の拡大が前提となっているため、ESS用セルの増加とともにセパレーター需要も続く可能性があります。"
+            },
+            "cons": {
+              "ko": "셀 가격 경쟁이 심해지면 셀 업체의 소재 원가 인하 압력이 분리막 가격에도 이어질 수 있습니다. 다만 이는 증권사 전망에 따른 가능성이며 확정된 것은 아닙니다.",
+              "en": "Tougher cell price competition could push cell makers to press suppliers, including separator makers, for lower prices. This is only a possibility based on a brokerage view.",
+              "ja": "セル価格の競争が激しくなれば、セルメーカーから材料のコスト削減要請がセパレーター価格にも及ぶ可能性があります。ただし証券会社の見方に基づく可能性にすぎません。"
+            }
+          }
+        },
+        {
+          "id": "catl-baic-choco-swap-million-20261205",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 초코스왑",
+            "en": "CATL Choco-Swap",
+            "ja": "CATLのChoco-Swap"
+          },
+          "title": {
+            "ko": "CATL·BAIC, 교환식 배터리 호환 차량 100만 대 목표…화물 노선부터 확대",
+            "en": "CATL and BAIC target 1 million swap-compatible vehicles, expanding along freight routes",
+            "ja": "CATLとBAIC、交換式電池対応車100万台を目標…貨物ルートから拡大"
+          },
+          "summary": {
+            "ko": "벤징가 보도에 따르면 CATL과 BAIC는 CATL의 교환소를 이용할 수 있는 차량을 100만 대로 늘리고자 합니다. BAIC는 지난 10월 여러 브랜드 차종을 CATL의 초코스왑 배터리에 맞추기로 했고, CATL은 화물 노선을 따라 교환소를 늘리고 있습니다. 100만 대는 목표이며 달성된 수치가 아닙니다.",
+            "en": "Benzinga reports that CATL and BAIC want 1 million vehicles to be able to use CATL's swap stations. BAIC agreed in October to adapt models from several brands to CATL's Choco-Swap batteries, and CATL is adding stations along freight routes. The 1 million figure is a goal, not a result.",
+            "ja": "ベンジンガの報道によると、CATLとBAICはCATLの交換ステーションを使える車両を100万台に増やしたい考えです。BAICは10月に複数ブランドの車種をCATLのChoco-Swap電池に合わせることで合意し、CATLは貨物ルート沿いにステーションを増やしています。100万台は目標であり、達成済みの数字ではありません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Benzinga",
+            "date": "2026-12-04",
+            "url": "https://www.benzinga.com/markets/tech/26/12/63899417/this-trucker-cut-a-90-minute-ev-charge-to-5-minutes-chinas-catl-wants-1-million-evs-to-follow"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "교환식 배터리는 규격화된 팩을 대량으로 돌려 쓰므로, 보급이 늘면 해당 팩에 들어가는 셀과 분리막 수요가 늘 수 있습니다.",
+              "en": "Swap batteries use standardized packs in volume, so wider adoption could increase demand for the cells and separators inside them.",
+              "ja": "交換式電池は規格化されたパックを大量に使い回すため、普及が進めば、そこに使われるセルやセパレーターの需要が増える可能性があります。"
+            },
+            "cons": {
+              "ko": "교환 방식은 CATL 중심의 폐쇄적 생태계라서 CATL 공급망 밖의 소재 업체에는 기회가 제한될 수 있습니다.",
+              "en": "Swapping is centred on CATL's own ecosystem, so opportunities for suppliers outside CATL's supply chain may be limited.",
+              "ja": "交換方式はCATL中心の閉じたエコシステムであるため、CATLのサプライチェーン外の材料メーカーには機会が限られる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "philippines-energy-storage-rules-20261205",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "필리핀 ESS 규정",
+            "en": "Philippines storage rules",
+            "ja": "フィリピンの蓄電ルール"
+          },
+          "title": {
+            "ko": "필리핀 규제당국, 에너지저장 '종합 규정' 마련…2030년 65GWh 목표",
+            "en": "Philippine regulator sets comprehensive energy storage rules, targets 65GWh by 2030",
+            "ja": "フィリピン規制当局、エネルギー貯蔵の「包括的ルール」を整備…2030年に65GWhを目標"
+          },
+          "summary": {
+            "ko": "에너지스토리지뉴스에 따르면 필리핀이 전력 산업의 에너지저장에 관한 첫 종합 규정을 갖췄습니다. 인허가, 계통 연결, 대가 지급, 운영을 다루며, 기사 제목은 2030년까지 65GWh 도입을 목표로 한다고 전합니다. 이 정보는 해당 매체 첫 화면의 기사 소개를 바탕으로 한 것입니다.",
+            "en": "Energy-Storage.News reports that the Philippines now has its first comprehensive rules for energy storage in the power sector. They cover licensing, grid connection, remuneration and operation, and the headline cites a target of 65GWh by 2030. This is based on the article blurb on the outlet's front page.",
+            "ja": "Energy-Storage.Newsによると、フィリピンは電力分野のエネルギー貯蔵について初の包括的ルールを整えました。許認可、系統接続、対価の支払い、運用を扱い、見出しでは2030年までに65GWhの導入を目標とすると伝えています。この情報は同サイトのトップページにある記事紹介に基づいています。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Energy-Storage.News",
+            "date": "2026-12-04",
+            "url": "https://www.energy-storage.news/"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "동남아에서 ESS 제도가 정비되면 장기적으로 ESS용 셀 수요가 늘고, 분리막 수요에도 간접적으로 도움이 될 수 있습니다.",
+              "en": "Clearer ESS rules in Southeast Asia could lift ESS cell demand over time and indirectly support separator demand.",
+              "ja": "東南アジアでESS制度が整えば、長期的にESS用セルの需要が増え、セパレーター需要にも間接的に追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "규정 마련만으로 설치가 바로 늘지는 않으며, 이 시장의 셀 공급은 가격 경쟁력이 높은 중국계 업체가 주도할 수 있습니다.",
+              "en": "Rules alone do not guarantee installations, and cell supply here may be led by price-competitive Chinese makers.",
+              "ja": "ルールの整備だけで設置が直ちに増えるわけではなく、この市場のセル供給は価格競争力のある中国系メーカーが主導する可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "eu-lib-recycling-pretreatment-20261205",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "EU 재활용 전처리 연구",
+            "en": "EU recycling study",
+            "ja": "EUのリサイクル研究"
+          },
+          "title": {
+            "ko": "EU 환경총국, 폐리튬이온전지 '전처리' 방식이 회수율을 좌우한다는 연구 소개",
+            "en": "EU environment directorate highlights study: pretreatment decides recycling recovery",
+            "ja": "EU環境総局、使用済みリチウムイオン電池の「前処理」が回収率を左右するとの研究を紹介"
+          },
+          "summary": {
+            "ko": "EU 환경총국의 뉴스 알림이 3가지 전처리 방식을 화학종별로 모의 비교한 연구를 소개했습니다. 처리량·에너지 사용·배출을 계산한 결과, 전처리 단계가 핵심 소재 회수 효율과 환경 영향을 크게 좌우했고 화학적 방식이 회수를 늘릴 수 있다고 합니다. EU는 2030년까지 리튬계 배터리 소재 70% 재활용 효율을 목표로 합니다.",
+            "en": "A news alert from the EU's environment directorate introduced a study that simulated three pretreatment methods across battery chemistries. It found that the pretreatment stage strongly affects both material recovery and environmental impact, and that chemical approaches could raise recovery. The EU aims for a 70% recycling efficiency rate for lithium-based battery materials by 2030.",
+            "ja": "EU環境総局のニュースアラートが、3種類の前処理方式を電池の種類別にシミュレーションした研究を紹介しました。処理量・エネルギー使用・排出を計算した結果、前処理の段階が材料の回収効率と環境負荷を大きく左右し、化学的な方式で回収が増える可能性があるとしています。EUは2030年までにリチウム系電池材料で70%のリサイクル効率を目標としています。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "European Commission, DG Environment",
+            "date": "2026-12-02",
+            "url": "https://environment.ec.europa.eu/news/pretreatment-methods-pivotal-maximise-impact-lithium-ion-battery-recycling-2026-12-02_en"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "재활용 규제가 정교해지면 분리막 같은 부품도 회수·처리하기 쉬운 설계가 중요해질 수 있습니다.",
+              "en": "As recycling rules get more refined, designs that make parts such as separators easier to handle in recovery may matter more.",
+              "ja": "リサイクルの規制が精緻になれば、セパレーターなどの部材も回収・処理しやすい設計が重要になる可能性があります。"
+            },
+            "cons": {
+              "ko": "이 연구는 주로 금속 회수 효율을 다루며, 분리막 사업에 직접적인 영향은 거의 없습니다.",
+              "en": "The study mainly concerns metal recovery efficiency, so its direct effect on the separator business looks small.",
+              "ja": "この研究は主に金属の回収効率を扱っており、セパレーター事業への直接的な影響は小さいとみられます。"
+            }
+          }
+        },
+        {
+          "id": "mplus-solid-state-equipment-orders-20261205",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "엠플러스 전고체 장비",
+            "en": "mPLUS solid-state equipment",
+            "ja": "エムプラスの全固体装置"
+          },
+          "title": {
+            "ko": "엠플러스, 전고체 배터리 양산 장비 수주 부각…리서치사 분석",
+            "en": "Research note: mPLUS wins solid-state battery production equipment orders",
+            "ja": "リサーチ会社の分析：エムプラス、全固体電池の量産装置を受注"
+          },
+          "summary": {
+            "ko": "리서치사 밸류파인더는 4일 보고서에서 엠플러스가 11월 글로벌 배터리 기업으로부터 약 200억 원대 전고체 배터리 조립·전극 라인 장비를 수주했다고 분석했습니다. 유럽 방산용 배터리 고객 관련 수주는 약 250억 원까지 늘 것으로 '전망'했으며, 이는 확정이 아닙니다. 고객사 이름은 공개되지 않았습니다.",
+            "en": "In a report on the 4th, research firm ValueFinder said mPLUS won about KRW 20 billion in solid-state battery assembly and electrode line equipment orders from a global battery maker in November. It forecasts related orders from a European defence-battery customer could reach about KRW 25 billion, which is not confirmed. The customer names were not disclosed.",
+            "ja": "リサーチ会社バリューファインダーは4日のリポートで、エムプラスが11月にグローバル電池メーカーから約200億ウォン規模の全固体電池の組立・電極ラインの装置を受注したと分析しました。欧州の防衛用電池顧客に関する受注は約250億ウォンまで拡大すると「予想」していますが、確定ではありません。顧客名は公表されていません。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "이투데이",
+            "date": "2026-12-04",
+            "url": "https://www.etoday.co.kr/news/view/2656754"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 양산 장비 발주가 늘어도 당분간은 액체 전해질 기반 리튬이온 전지가 시장 대부분을 차지할 것으로 보여, 분리막 수요가 바로 줄어든다고 보기는 어렵습니다.",
+              "en": "Even with more solid-state equipment orders, liquid-electrolyte lithium-ion cells are likely to remain most of the market for now, so separator demand is unlikely to drop soon.",
+              "ja": "全固体の量産装置の発注が増えても、当面は液体電解質のリチウムイオン電池が市場の大半を占めるとみられ、セパレーター需要がすぐ減るとは考えにくいです。"
+            },
+            "cons": {
+              "ko": "전고체 양산 준비가 구체화되면 장기적으로 분리막 필요성이 줄거나 고체 전해질층으로 대체될 가능성이 있습니다. 건식 전극 장비 개발 등 제조 방식 변화도 소재 요구 조건에 영향을 줄 수 있습니다.",
+              "en": "As solid-state mass-production plans firm up, separators could become less necessary or be replaced by solid electrolyte layers in the long run. Changes in manufacturing, such as dry-electrode equipment, could also alter material requirements.",
+              "ja": "全固体の量産準備が具体化すれば、長期的にはセパレーターが不要になったり固体電解質層に置き換わったりする可能性があります。乾式電極装置など製造方法の変化も、材料への要求条件に影響する可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "thailand-hithium-storage-investment-20261205",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "태국 총리·하이시움",
+            "en": "Thai PM and Hithium",
+            "ja": "タイ首相とHithium"
+          },
+          "title": {
+            "ko": "태국 총리, 중국 하이시움 방문해 ESS 투자 요청…확정된 투자는 아직 없음",
+            "en": "Thai PM visits China's Hithium to invite storage investment; no firm commitment yet",
+            "ja": "タイ首相が中国Hithiumを訪問し蓄電分野への投資を要請…確定した投資はまだなし"
+          },
+          "summary": {
+            "ko": "태국 매체에 따르면 아누틴 총리가 중국 샤먼의 하이시움(Hithium) 에너지저장 기업을 찾아 태국 에너지저장 분야 투자를 요청했습니다. 하이시움은 LFP 배터리와 ESS를 만드는 회사로, 장주기 저장 기술도 개발 중이라고 합니다. 기술 협력 가능성은 논의됐지만 구체적인 투자 약속이나 금액은 공개되지 않았습니다.",
+            "en": "Thai media report that Prime Minister Anutin visited Hithium, an energy storage company in Xiamen, China, to invite investment in Thailand's storage sector. Hithium makes LFP batteries and ESS and is also developing long-duration storage. Technology cooperation was discussed, but no formal investment commitment or amount has been disclosed.",
+            "ja": "タイのメディアによると、アヌティン首相は中国・アモイの蓄電企業Hithiumを訪れ、タイの蓄電分野への投資を呼びかけました。HithiumはLFP電池とESSを手がけ、長時間蓄電技術も開発中とのことです。技術協力の可能性は話し合われましたが、正式な投資の約束や金額は公表されていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Thai Enquirer",
+            "date": "2026-12-04",
+            "url": "https://www.thaienquirer.com/76743/thai-enquirer-news-summary-december-4-2026/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "동남아에 LFP·ESS 생산이나 도입이 늘면 지역 내 배터리 수요 기반이 커질 수 있습니다.",
+              "en": "More LFP and ESS production or deployment in Southeast Asia could broaden regional battery demand.",
+              "ja": "東南アジアでLFP・ESSの生産や導入が増えれば、域内の電池需要の基盤が広がる可能性があります。"
+            },
+            "cons": {
+              "ko": "투자가 실현되더라도 중국계 셀 업체가 중국 내 공급망의 분리막을 쓸 가능성이 높아 외부 분리막 업체의 기회는 제한적일 수 있습니다. 현재는 방문 단계의 소식입니다.",
+              "en": "Even if investment happens, Chinese cell makers may rely on their home supply chain for separators, which could limit chances for outside suppliers. For now this is only a visit-stage report.",
+              "ja": "投資が実現しても、中国系セルメーカーは自国のサプライチェーンのセパレーターを使う可能性が高く、外部のセパレーターメーカーの機会は限られるかもしれません。現時点では訪問段階の話です。"
+            }
+          }
+        }
+      ],
+      "edition": 32
+    },
+    {
       "date": "2026-12-04",
       "title": {
         "ko": "삼성SDI 美 LFP ESS 첫 출하, 실리콘 음극용 코팅 분리막 개발, UN 폐배터리 경고",
