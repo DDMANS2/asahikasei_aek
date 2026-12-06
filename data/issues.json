@@ -1,6 +1,257 @@
 {
   "issues": [
     {
+      "date": "2026-12-06",
+      "title": {
+        "ko": "비중국 EV 배터리 점유율 중국계 확대, GM 소듐이온 샘플 평가, 브라질 ESS 경매",
+        "en": "Chinese makers gain outside China, GM tests sodium-ion samples, Brazil's storage auction",
+        "ja": "中国外EV電池で中国勢が拡大、GMがナトリウムイオン試作品を評価、ブラジル蓄電池入札"
+      },
+      "summary": {
+        "ko": "SNE리서치 집계에서 중국 외 시장 전기차 배터리 사용량은 1~10월 28.4% 늘었지만, 한국 3사 점유율은 11.8%포인트 하락했습니다. 한편 GM이 소듐이온 전지 샘플 평가에 나섰고, 브라질은 첫 대규모 배터리 저장 경매를 마쳤습니다.",
+        "en": "SNE Research data shows EV battery use outside China grew 28.4% in January–October, while the three Korean makers' share fell 11.8 points. Meanwhile GM is evaluating sodium-ion cell samples, and Brazil has wrapped up its first large battery-storage auctions.",
+        "ja": "SNEリサーチの集計では、1〜10月の中国外EV電池使用量は28.4%増えた一方、韓国3社のシェアは11.8ポイント低下しました。またGMがナトリウムイオン電池の試作品の評価を始め、ブラジルは初の大型蓄電池入札を終えました。"
+      },
+      "highlights": {
+        "ko": [
+          "중국 외 시장 EV 배터리 사용량은 1~10월 488.3GWh로 28.4% 증가했고, CATL이 160.5GWh로 선두입니다(SNE리서치).",
+          "GM이 한국 PNT의 60Ah 소듐이온 전지 샘플을 받아 평가 중이라고 보도됐습니다. 양산·채택은 확정되지 않았습니다.",
+          "브라질 첫 배터리 저장 경매 2라운드는 현지 생산 요건 없이 진행돼 824MW가 낙찰됐고, 상업 운전은 2028년 8월 시작 예정입니다."
+        ],
+        "en": [
+          "EV battery use outside China reached 488.3 GWh in January–October, up 28.4%, with CATL leading at 160.5 GWh (SNE Research).",
+          "GM is reported to be evaluating 60Ah sodium-ion cell samples from Korea's PNT. No mass production or adoption has been confirmed.",
+          "Brazil's second storage auction round had no local-content rule and awarded 824 MW; commercial operation is scheduled to start in August 2028."
+        ],
+        "ja": [
+          "中国外のEV電池使用量は1〜10月に488.3GWhで28.4%増、CATLが160.5GWhで首位です（SNEリサーチ）。",
+          "GMが韓国PNTの60Ahナトリウムイオン電池サンプルを評価中と報じられました。量産や採用は確定していません。",
+          "ブラジル初の蓄電池入札の第2ラウンドは国内調達要件なしで824MWが落札され、商業運転は2028年8月開始予定です。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP(リン酸鉄リチウム)電池"
+        },
+        "desc": {
+          "ko": "양극재에 니켈·코발트 대신 철과 인산염을 쓰는 리튬이온 전지로, 상대적으로 값이 싸고 안정성이 높은 편입니다. 중국 업체가 강점을 가진 방식이며 전기차와 ESS에서 비중이 커지고 있습니다.",
+          "en": "An LFP battery is a lithium-ion cell whose cathode uses iron and phosphate instead of nickel and cobalt. It tends to be cheaper and more stable, Chinese makers are strong in it, and its share is growing in EVs and energy storage.",
+          "ja": "LFP電池は、正極にニッケルやコバルトの代わりに鉄とリン酸塩を使うリチウムイオン電池です。比較的安価で安定性が高い傾向があり、中国メーカーが強く、EVや蓄電システムでの比率が高まっています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "sne-non-china-ev-battery-share-20251204",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "비중국 EV 배터리 시장",
+            "en": "EV batteries outside China",
+            "ja": "中国外のEV電池市場"
+          },
+          "title": {
+            "ko": "중국 외 EV 배터리 사용량 28% 증가…한국 3사 점유율은 25.5%로 하락",
+            "en": "EV battery use outside China up 28%, but Korean trio's share falls to 25.5%",
+            "ja": "中国外のEV電池使用量は28%増、韓国3社のシェアは25.5%に低下"
+          },
+          "summary": {
+            "ko": "시장조사업체 SNE리서치는 1~10월 중국 외 시장의 EV 배터리 사용량이 488.3GWh로 전년 동기보다 28.4% 늘었다고 4일 발표했습니다. LG에너지솔루션·삼성SDI·SK온의 합산 사용량은 124.7GWh로 12.2% 줄었고 점유율은 25.5%(-11.8%포인트)였습니다. CATL은 160.5GWh로 44.6% 늘어 1위였고, SK온은 5위, 삼성SDI는 7위로 집계됐습니다.",
+            "en": "Research firm SNE Research said on Dec. 4 that EV battery use outside China hit 488.3 GWh in January–October, up 28.4% from a year earlier. LG Energy Solution, Samsung SDI and SK On together used 124.7 GWh, down 12.2%, for a 25.5% share (down 11.8 points). CATL ranked first with 160.5 GWh, up 44.6%, while SK On placed fifth and Samsung SDI seventh.",
+            "ja": "調査会社SNEリサーチは4日、1〜10月の中国外EV電池使用量が488.3GWhで前年同期比28.4%増だったと発表しました。LGエナジーソリューション、サムスンSDI、SKオンの合計は124.7GWhで12.2%減、シェアは25.5%（11.8ポイント低下）でした。CATLは160.5GWh（44.6%増）で1位、SKオンは5位、サムスンSDIは7位でした。"
+          },
+          "background": {
+            "ko": "SNE리서치는 매달 전기차에 실제 탑재된 배터리 양을 집계해 업체별 순위를 발표합니다. 이번 집계에는 순수전기차뿐 아니라 플러그인하이브리드와 하이브리드도 포함됩니다. SNE리서치는 중국 외 시장에서 LFP 비중이 커지며 중국 업체 점유율 상승이 이어지고 있고, 지역별 공급망 규정과 수요처 다변화가 앞으로의 변수라고 설명했습니다.",
+            "en": "SNE Research tracks how much battery capacity is actually installed in EVs each month and ranks makers. This tally includes plug-in hybrids and hybrids as well as pure EVs. The firm says Chinese makers keep gaining outside China as the LFP share grows, and that regional supply-chain rules and wider customer bases will be key variables.",
+            "ja": "SNEリサーチは、EVに実際に搭載された電池容量を毎月集計し、メーカー別の順位を公表しています。今回の集計にはEVだけでなくプラグインハイブリッドとハイブリッドも含まれます。同社は、中国外でLFPの比率が高まり中国メーカーのシェア上昇が続いており、地域別のサプライチェーン規制や需要先の多様化が今後のカギになると説明しています。"
+          },
+          "companies": [
+            "lges",
+            "samsungsdi",
+            "skon",
+            "catl",
+            "byd",
+            "gotion"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "ZDNet Korea (SNE리서치 집계 보도)",
+            "date": "2026-12-04",
+            "url": "https://zdnet.co.kr/view/?no=20261204100709"
+          },
+          "related": [
+            {
+              "name": "비즈니스포스트: K배터리 1~10월 중국 제외 점유율 25.5%",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453708"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중국 외 시장의 EV 배터리 사용량이 약 28% 늘어 셀 수요가 커지고 있어 분리막 수요에도 유리한 환경입니다. 10월 단월 사용량도 43.2% 늘어 성장세가 이어지고 있습니다.",
+              "en": "Battery use outside China grew about 28%, so cell demand is rising, which is a supportive backdrop for separator demand. The October-only figure was also up 43.2%, showing growth continuing.",
+              "ja": "中国外のEV電池使用量が約28%増え、セル需要が拡大しているため、セパレータ需要にも追い風となる環境です。10月単月も43.2%増で、成長が続いています。"
+            },
+            "cons": {
+              "ko": "성장분을 중국계 셀 업체와 LFP가 가져가는 구도가 강해져, 한국 셀 업체 비중이 큰 고객 구성이라면 물량 면에서 불리할 수 있습니다. 중국계 업체가 중국 외에서도 확대되면 분리막 가격 경쟁 압력이 커질 가능성도 있습니다.",
+              "en": "Chinese cell makers and LFP are capturing most of the growth, which could hurt volumes if a customer mix leans toward Korean cell makers. Chinese expansion outside China may also raise price pressure on separators.",
+              "ja": "成長分を中国系セルメーカーとLFPが取り込む構図が強まっており、韓国セルメーカーの比率が高い顧客構成であれば数量面で不利になる可能性があります。中国系の海外展開が進めば、セパレータの価格競争圧力が高まる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "gm-pnt-sodium-ion-samples-20261203",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "GM·PNT 소듐이온 전지",
+            "en": "GM and PNT sodium-ion",
+            "ja": "GM・PNTのナトリウムイオン電池"
+          },
+          "title": {
+            "ko": "GM, 한국 PNT의 소듐이온 전지 샘플 받아 평가 중",
+            "en": "GM reportedly evaluating sodium-ion cell samples from Korea's PNT",
+            "ja": "GM、韓国PNTのナトリウムイオン電池サンプルを評価中と報道"
+          },
+          "summary": {
+            "ko": "전문매체 디일렉은 3일 PNT가 최근 GM에 소듐이온 전지 샘플을 공급했다고 보도했습니다. 샘플은 PNT 자회사 PNT머티리얼즈가 개발한 60Ah급 셀로, GM이 차세대 전지 후보로 검토하는 단계입니다. 아직 평가 단계이며 양산이나 공급 계약이 확정된 것은 아닙니다.",
+            "en": "Trade outlet The Elec reported on Dec. 3 that PNT recently supplied sodium-ion cell samples to GM. The samples are 60Ah cells developed by PNT subsidiary PNT Materials, and GM is looking at the technology as a candidate for next-generation batteries. This is still an evaluation stage; no mass production or supply contract has been confirmed.",
+            "ja": "専門メディアのThe Elecは3日、PNTが最近GMにナトリウムイオン電池のサンプルを供給したと報じました。サンプルはPNTの子会社PNTマテリアルズが開発した60Ah級セルで、GMが次世代電池の候補として検討している段階です。まだ評価段階で、量産や供給契約は確定していません。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "The Elec",
+            "date": "2026-12-03",
+            "url": "https://thelec.net/news/articleView.html?idxno=16153"
+          },
+          "related": [
+            {
+              "name": "Notebookcheck: General Motors starts sodium-ion battery procurement",
+              "url": "https://www.notebookcheck.net/General-Motors-starts-sodium-ion-battery-procurement.1467075.0.html"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "소듐이온 전지도 일반적으로 양극과 음극 사이에 분리막이 필요해, 새로운 전지 방식이 퍼지면 분리막 수요처가 넓어질 가능성이 있습니다. PNT는 LFP 생산 설비를 상당 부분 활용할 수 있다고 밝혀 기존 설비 기반의 전개도 가능해 보입니다.",
+              "en": "Sodium-ion cells generally still need a separator between the electrodes, so wider use of the technology could broaden the separator market. PNT says it can reuse much of its LFP manufacturing process, which suggests a path built on existing equipment.",
+              "ja": "ナトリウムイオン電池も一般に正極と負極の間にセパレータが必要なため、普及すればセパレータの用途が広がる可能性があります。PNTはLFPの生産設備の多くを転用できるとしており、既存設備を生かした展開も考えられます。"
+            },
+            "cons": {
+              "ko": "아직 샘플 평가 단계라 사업 규모는 불확실하며, 소듐이온에 맞는 분리막 사양과 가격 요구가 달라질 수 있습니다. 일부 ESS·저가 용도에서 리튬이온 수요를 일부 대체할 가능성도 있습니다.",
+              "en": "It is only at sample evaluation, so the business scale is uncertain, and separator specs and price targets for sodium-ion may differ. It could also take over some low-cost or storage uses from lithium-ion.",
+              "ja": "まだサンプル評価の段階で事業規模は不透明であり、ナトリウムイオン向けのセパレータ仕様や価格要求が異なる可能性があります。一部のESSや低価格用途でリチウムイオン需要を代替する可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "brazil-bess-auction-20261204",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "브라질 배터리 저장 경매",
+            "en": "Brazil storage auction",
+            "ja": "ブラジル蓄電池入札"
+          },
+          "title": {
+            "ko": "브라질 첫 배터리 저장 경매 마무리…2라운드는 현지 생산 요건 없이 824MW 낙찰",
+            "en": "Brazil finishes first battery-storage auction; round 2 had no local-content rule and awarded 824 MW",
+            "ja": "ブラジル初の蓄電池入札が終了、第2ラウンドは国内調達要件なしで824MW落札"
+          },
+          "summary": {
+            "ko": "브라질은 4일 배터리 에너지저장시스템(BESS) 경매 2라운드를 진행해 7개 주 24개 프로젝트, 824MW를 낙찰했습니다. 2일 1라운드와 합치면 보도에 따라 약 3~3.7GW, 투자 예상액 200억 헤알 이상 규모입니다. 계약은 15년이며 4시간 방전 조건으로 2028년 8월 상업 운전이 예정돼 있습니다(보도 기준).",
+            "en": "Brazil held round 2 of its battery energy storage (BESS) auction on Dec. 4, awarding 824 MW across 24 projects in seven states. Combined with round 1 on Dec. 2, reports put the total at roughly 3–3.7 GW and more than R$20 billion in expected investment. Contracts run 15 years with four-hour delivery, and commercial operation is scheduled for August 2028, according to the reports.",
+            "ja": "ブラジルは4日、蓄電システム（BESS）入札の第2ラウンドを実施し、7州24案件、824MWが落札されました。2日の第1ラウンドと合わせると、報道により約3〜3.7GW、予想投資額は200億レアル超の規模です。契約は15年で4時間放電が条件、商業運転は2028年8月開始予定です（報道ベース）。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "BNamericas",
+            "date": "2026-12-04",
+            "url": "https://www.bnamericas.com/en/features/brazils-bess-auction-totals-r20bn-across-two-rounds-as-market-eyes-further-procurement-in-2027"
+          },
+          "related": [
+            {
+              "name": "Bloomberg: Brazil Kicks Off Battery Boom With $3.6 Billion in Auctions",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/brazil-s-battery-storage-push-draws-3-6-billion-in-auctions"
+            },
+            {
+              "name": "Particle: Brazil Concludes Two-Phase Battery Auctions",
+              "url": "https://particle.news/story/brazil-concludes-twophase-battery-auctions-securing-369-gw-of-grid-storage"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "대규모 ESS 프로젝트는 배터리 셀 수요를 만들고 결국 분리막 수요로 이어질 수 있는 새 시장입니다. 다만 상업 운전이 2028년이라 물량 반영은 몇 년 뒤가 될 전망입니다.",
+              "en": "Large storage projects create cell demand and can eventually translate into separator demand in a new market. However, operations start in 2028, so volumes would show up only years from now.",
+              "ja": "大規模ESSプロジェクトはセル需要を生み、やがてセパレータ需要につながり得る新市場です。ただし商業運転は2028年のため、数量への反映は数年先になる見込みです。"
+            },
+            "cons": {
+              "ko": "2라운드에서 현지 생산 요건이 빠지고 평균 약 53% 할인 낙찰이 나와, 저가 수입 설비 중심의 가격 경쟁이 강해질 수 있습니다. 어떤 셀·소재 업체가 공급할지는 기사에 나와 있지 않아 영향은 불확실합니다.",
+              "en": "With the local-content rule dropped in round 2 and winning bids about 53% below ceiling prices on average, price competition favoring cheaper imported equipment may intensify. The reports do not say which cell or material suppliers will be used, so the effect is uncertain.",
+              "ja": "第2ラウンドで国内調達要件が外れ、平均約53%の割引で落札されたことで、安価な輸入設備を軸にした価格競争が強まる可能性があります。どのセル・材料メーカーが供給するかは報じられておらず、影響は不透明です。"
+            }
+          }
+        },
+        {
+          "id": "sne-global-ev-battery-lfp-share-20261202",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "글로벌 EV 배터리 순위",
+            "en": "Global EV battery ranking",
+            "ja": "世界EV電池ランキング"
+          },
+          "title": {
+            "ko": "세계 EV 배터리 1~10월 1,142GWh…중국 점유율 73.6%, LFP 비중 58.8%",
+            "en": "Global EV battery use at 1,142 GWh in Jan–Oct: China 73.6% share, LFP 58.8%",
+            "ja": "世界EV電池は1〜10月に1,142GWh、中国シェア73.6%、LFP比率58.8%"
+          },
+          "summary": {
+            "ko": "SNE리서치는 1~10월 세계 EV 배터리 사용량이 1,142.4GWh로 21.4% 늘었다고 2일 밝혔습니다. 상위 10곳 중 중국 기업이 7곳이고 점유율은 73.6%이며, CATL은 438.7GWh로 38.4%였습니다. LFP 탑재 비중은 58.8%, 차량당 평균 탑재 용량은 35.9kWh에서 40.2kWh로 늘었습니다. 이 소식은 발표일이 2일로, 최근 48시간보다 조금 앞선 보충 자료입니다.",
+            "en": "SNE Research said on Dec. 2 that global EV battery use in January–October was 1,142.4 GWh, up 21.4%. Chinese firms hold seven of the top ten spots with a 73.6% share, and CATL had 438.7 GWh, or 38.4%. The LFP share reached 58.8%, and average capacity per vehicle rose from 35.9 kWh to 40.2 kWh. This was released on Dec. 2, slightly before the 48-hour window, and is included as supporting context.",
+            "ja": "SNEリサーチは2日、1〜10月の世界EV電池使用量が1,142.4GWhで21.4%増だったと発表しました。上位10社のうち中国企業が7社でシェアは73.6%、CATLは438.7GWh（38.4%）でした。LFPの搭載比率は58.8%、1台あたり平均搭載容量は35.9kWhから40.2kWhに増えました。発表日は2日で直近48時間よりやや前のため、補足情報として掲載します。"
+          },
+          "companies": [
+            "lges",
+            "skon",
+            "catl",
+            "byd",
+            "gotion"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "비즈니스포스트 (SNE리서치 집계 보도)",
+            "date": "2026-12-02",
+            "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453485"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "시장 전체가 21% 성장하고 차량당 탑재 용량도 늘어, 전지 한 대당 필요한 분리막 면적도 커질 가능성이 있습니다.",
+              "en": "The overall market grew 21% and capacity per vehicle is rising, which may increase the separator area needed per vehicle.",
+              "ja": "市場全体が21%成長し、1台あたりの搭載容量も増えているため、1台あたりに必要なセパレータ面積が増える可能性があります。"
+            },
+            "cons": {
+              "ko": "중국계 업체와 LFP 중심의 저가 경쟁이 시장을 이끌고 있어, 분리막에도 가격 인하 압력이 이어질 수 있습니다. 고객사별 점유율 변화가 판매 구성에 영향을 줄 가능성도 있습니다.",
+              "en": "Low-cost competition led by Chinese makers and LFP is driving the market, so price pressure on separators may continue. Shifts in customers' market shares could also affect sales mix.",
+              "ja": "中国系メーカーとLFPを軸にした低価格競争が市場を主導しており、セパレータにも値下げ圧力が続く可能性があります。顧客ごとのシェア変動が販売構成に影響する可能性もあります。"
+            }
+          }
+        }
+      ],
+      "edition": 33
+    },
+    {
       "date": "2026-12-05",
       "title": {
         "ko": "모건스탠리 CATL ESS 가격경쟁 경고, CATL 교환식 배터리 100만 대 목표, 필리핀 ESS 규정",
