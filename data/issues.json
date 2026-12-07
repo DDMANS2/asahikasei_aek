@@ -1,6 +1,235 @@
 {
   "issues": [
     {
+      "date": "2026-12-08",
+      "title": {
+        "ko": "LG에너지솔루션 사이버 공격 후 부분 재가동, BMW 직접 재활용 수상, 베이징 전고체·소듐이온 육성",
+        "en": "LG Energy Solution partly restarts after cyberattack, BMW wins award for direct recycling, Beijing backs solid-state and sodium-ion",
+        "ja": "LGエナジーソリューションがサイバー攻撃後に一部再稼働、BMWの直接リサイクルが受賞、北京が全固体・ナトリウムイオンを後押し"
+      },
+      "summary": {
+        "ko": "사이버 공격으로 전 세계 15개 공장이 멈췄던 LG에너지솔루션이 12월 7일 7개 공장의 생산을 재개했습니다. BMW의 배터리 직접 재활용 공정 수상, 베이징시의 차세대 전지 육성 계획, 서울대 연구팀의 고체전해질 연구도 함께 전합니다. 일부 소식은 최근 48시간보다 조금 앞선 발표입니다.",
+        "en": "LG Energy Solution restarted 7 of its 15 plants on December 7 after a cyberattack had halted all of them worldwide. The issue also covers BMW's award for its direct battery recycling process, Beijing's plan to back next-generation batteries, and a solid electrolyte study from Seoul National University. Some items were announced slightly before the 48-hour window.",
+        "ja": "サイバー攻撃で世界15拠点が止まっていたLGエナジーソリューションは、12月7日に7拠点で生産を再開しました。BMWの電池直接リサイクル工程の受賞、北京市の次世代電池支援計画、ソウル大学チームの固体電解質研究もお伝えします。一部は直近48時間よりやや前の発表です。"
+      },
+      "highlights": {
+        "ko": [
+          "LG에너지솔루션이 12월 7일 15개 공장 중 7곳의 생산을 재개했고, 나머지 8곳은 안전 점검 후 단계적으로 재개할 예정입니다.",
+          "BMW가 배터리 셀 소재 직접 재활용 공정으로 독일 지속가능성상을 받았습니다.",
+          "베이징시는 12월 2일 계획에서 전고체·소듐이온·플로 전지를 연구 우선 분야로 지정했고, 서울대 연구팀은 고체전해질로 전고체 전지 수명을 늘리는 연구를 발표했습니다."
+        ],
+        "en": [
+          "LG Energy Solution restarted 7 of its 15 plants on December 7. The other 8 are due to return in stages after safety checks.",
+          "BMW won the German Sustainability Award for its direct recycling process for battery cell materials.",
+          "Beijing's December 2 plan named solid-state, sodium-ion and flow batteries as research priorities, and a Seoul National University team announced a solid electrolyte study for longer-lasting solid-state cells."
+        ],
+        "ja": [
+          "LGエナジーソリューションは12月7日、15拠点のうち7拠点で生産を再開しました。残る8拠点は安全確認の後、段階的に再開する予定です。",
+          "BMWが電池セル材料の直接リサイクル工程でドイツ・サステナビリティ賞を受賞しました。",
+          "北京市は12月2日の計画で全固体・ナトリウムイオン・フロー電池を研究の重点に指定しました。ソウル大学チームは、固体電解質で全固体電池の寿命を延ばす研究を発表しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "직접 재활용(Direct Recycling)",
+          "en": "Direct recycling",
+          "ja": "直接リサイクル"
+        },
+        "desc": {
+          "ko": "폐배터리의 전극 소재를 금속 단위로 녹여 분해하지 않고, 소재의 구조를 최대한 살린 채 회수해 다시 쓰는 방식입니다. 일반적으로 에너지 사용을 줄일 수 있는 방식으로 연구되고 있습니다.",
+          "en": "This method recovers electrode materials from used batteries and reuses them while keeping their structure largely intact, instead of breaking them down into metals. It is generally studied as a way to use less energy.",
+          "ja": "使用済み電池の電極材料を金属まで分解せず、構造をできるだけ保ったまま回収して再利用する方法です。一般にエネルギー使用を抑えられる方法として研究されています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "lges-cyberattack-partial-restart-20261208",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 사이버 공격 후 15개 공장 중 7곳 생산 재개",
+            "en": "LG Energy Solution restarts 7 of 15 plants after cyberattack",
+            "ja": "LGエナジーソリューション、サイバー攻撃後に15拠点のうち7拠点で生産再開"
+          },
+          "summary": {
+            "ko": "LG에너지솔루션은 12월 6일 새벽 외부 사이버 공격을 확인하고 네트워크를 선제 차단해 전 세계 생산을 멈췄습니다. 12월 7일 오후까지 15개 공장 중 7곳이 점검을 마치고 생산을 재개했으며, 나머지는 안전 점검 후 단계적으로 재개할 예정입니다. 보도에 따르면 재가동한 7곳은 모두 미국(미시간·애리조나·테네시·오하이오·조지아) 공장입니다. 회사는 공시에서 영향받은 사업장이 연 매출의 약 32.4%를 차지한다고 밝혔다고 전해졌습니다. 어떤 데이터가 유출됐는지는 아직 알려지지 않았습니다.",
+            "en": "LG Energy Solution detected an external cyberattack in the early hours of December 6 and shut down its network as a precaution, which halted production worldwide. By the afternoon of December 7, 7 of the 15 plants had finished checks and restarted, and the rest are to follow in stages after safety checks. Media reports say all seven restarted plants are in the US (Michigan, Arizona, Tennessee, Ohio and Georgia). The company reportedly said the affected sites account for about 32.4% of its annual revenue. What data may have been exposed has not been disclosed.",
+            "ja": "LGエナジーソリューションは12月6日未明に外部からのサイバー攻撃を確認し、ネットワークを予防的に遮断して世界の生産を止めました。12月7日午後までに15拠点のうち7拠点が点検を終えて生産を再開し、残りは安全確認の後に段階的に再開する予定です。報道によると、再開した7拠点はすべて米国(ミシガン、アリゾナ、テネシー、オハイオ、ジョージア)にあります。会社は、影響を受けた拠点が年間売上高の約32.4%を占めると説明したと伝えられています。どのデータが流出したかは明らかになっていません。"
+          },
+          "background": {
+            "ko": "LG에너지솔루션은 한국의 최대 배터리 제조사로 테슬라와 GM 등을 고객사로 두고 있습니다. 이번 사건은 12월 6일 처음 알려졌고, 이번 보도는 그 후속 진전(부분 재가동)입니다. 재개한 공장이 7곳이라는 사실과 완전 정상화는 별개이며, 나머지 공장의 재개 시점과 납품 지연 여부는 앞으로 확인이 필요합니다.",
+            "en": "LG Energy Solution is South Korea's largest battery maker, and its customers reportedly include Tesla and GM. The incident first came to light on December 6, and this is the follow-up with a partial restart. Seven plants running again is not the same as full recovery, so the restart dates for the other plants and any delivery delays still need to be confirmed.",
+            "ja": "LGエナジーソリューションは韓国最大の電池メーカーで、テスラやGMなどが顧客と報じられています。この件は12月6日に明らかになり、今回は一部再稼働という続報です。7拠点が動き出したことと完全復旧は別で、残る拠点の再開時期や納入遅延の有無は今後の確認が必要です。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "TechCrunch",
+            "date": "2026-12-07",
+            "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+          },
+          "related": [
+            {
+              "name": "Al Jazeera: South Korea's LG battery plants hit by cyberattack",
+              "url": "https://aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
+            },
+            {
+              "name": "ESS News: LG Energy Solution partially resumes battery production",
+              "url": "https://ess-news.com/2026/12/07/lg-energy-solution-partially-resumes-battery-production-after-cyberattack"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "일부 공장이 하루 만에 재개돼 장기적인 셀 수요와 분리막 수요에는 큰 영향이 없을 수 있습니다.",
+              "en": "With some plants back within a day, the effect on long-term cell demand, and so on separator demand, may be limited.",
+              "ja": "一部拠点が1日で再開したため、中長期の電池需要、ひいてはセパレータ需要への影響は限定的かもしれません。"
+            },
+            "cons": {
+              "ko": "셀 공장 가동이 멈추면 분리막을 포함한 소재 수요 시점이 일시적으로 밀릴 수 있고, 나머지 공장의 재개가 늦어지면 영향이 커질 수 있습니다. 사이버 위험이 공급망 전반으로 퍼질 가능성도 점검할 필요가 있습니다.",
+              "en": "When cell plants stop, the timing of material orders, including separators, may be pushed back for a while, and a delayed restart of the other plants could widen the effect. It is also worth checking whether cyber risk could spread across the supply chain.",
+              "ja": "セル工場が止まるとセパレータを含む材料の需要時期が一時的にずれる可能性があり、残る拠点の再開が遅れれば影響が広がるかもしれません。サイバーリスクがサプライチェーン全体に及ぶ可能性も確認が必要です。"
+            }
+          }
+        },
+        {
+          "id": "bmw-direct-recycling-award-20261208",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "BMW 직접 재활용",
+            "en": "BMW direct recycling",
+            "ja": "BMW 直接リサイクル"
+          },
+          "title": {
+            "ko": "BMW, 배터리 직접 재활용 공정으로 독일 지속가능성상 수상",
+            "en": "BMW wins German Sustainability Award for direct battery recycling",
+            "ja": "BMW、電池の直接リサイクル工程でドイツ・サステナビリティ賞を受賞"
+          },
+          "summary": {
+            "ko": "BMW 그룹이 배터리 셀 소재를 직접 재활용하는 공정으로 독일 지속가능성상 '제품: 자원' 부문을 받았다고 12월 7일 전문 매체가 전했습니다. BMW 측 발표에 따른 내용이며, 소재 회수율이나 상용화 규모 같은 세부 수치는 제가 확인한 목록 화면에는 나와 있지 않았습니다.",
+            "en": "A trade outlet reported on December 7 that BMW Group won the German Sustainability Award in the \"Products: Resources\" category for a process that recycles battery cell materials directly. This is based on BMW's own announcement. Details such as recovery rates or commercial scale were not visible in the news listing I could check.",
+            "ja": "BMWグループが電池セル材料を直接リサイクルする工程で、ドイツ・サステナビリティ賞の「製品:資源」部門を受賞したと、12月7日に専門メディアが伝えました。BMW側の発表に基づく内容で、回収率や商用規模などの詳細は、確認できた一覧画面には載っていませんでした。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "Battery-News.de(뉴스 목록 페이지)",
+            "date": "2026-12-07",
+            "url": "https://battery-news.de/en/home/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "재활용 기술 발전은 배터리 업계 전체의 자원 순환 요구에 대응하는 흐름이어서, 간접적으로 업계의 지속 가능성에 도움이 될 수 있습니다.",
+              "en": "Progress in recycling fits the wider industry push for resource circulation and could indirectly support the sector's sustainability.",
+              "ja": "リサイクル技術の進展は業界全体の資源循環への要請に沿う動きで、間接的に産業の持続可能性を支える可能性があります。"
+            },
+            "cons": {
+              "ko": "직접 재활용은 주로 전극 소재 회수가 초점이어서 분리막 사업에 직접적인 영향은 거의 없을 것으로 보입니다.",
+              "en": "Direct recycling mainly focuses on electrode materials, so the direct effect on the separator business looks small.",
+              "ja": "直接リサイクルは主に電極材料の回収が焦点で、セパレータ事業への直接的な影響はほぼないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "beijing-next-gen-battery-plan-20261208",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "베이징시 산업 계획",
+            "en": "Beijing industry plan",
+            "ja": "北京市の産業計画"
+          },
+          "title": {
+            "ko": "베이징시, 전고체·소듐이온·플로 전지를 연구 우선 분야로 지정",
+            "en": "Beijing names solid-state, sodium-ion and flow batteries as research priorities",
+            "ja": "北京市、全固体・ナトリウムイオン・フロー電池を研究の重点分野に指定"
+          },
+          "summary": {
+            "ko": "베이징시는 12월 2일 '녹색·저탄소 산업 발전 실행계획(2026~2030)'을 발표해 전고체·소듐이온·플로 전지를 연구 우선 분야로 지정했다고 전해졌습니다. 고급 에너지저장 제조 거점 구축과 핵심 부품 생산 능력 확대도 포함됩니다. 중국이 2025년 전 세계 전고체 전지 생산능력의 약 80%를 차지했다는 수치는 증권사 리포트를 인용한 것으로, 공식 확인 수치는 아닙니다. 이번 소식은 12월 2일 발표로, 최근 48시간보다는 다소 앞선 내용입니다.",
+            "en": "Beijing issued its Green and Low-Carbon Industry Development Implementation Plan (2026-2030) on December 2, naming solid-state, sodium-ion and flow batteries as research priorities, according to a report. It also calls for high-end energy storage manufacturing bases and faster growth in key component capacity. The claim that China held about 80% of global solid-state capacity in 2025 comes from brokerage research notes and is not an officially confirmed figure. This plan dates from December 2, a little before the 48-hour window.",
+            "ja": "北京市は12月2日に「グリーン・低炭素産業発展実施計画(2026~2030年)」を公表し、全固体・ナトリウムイオン・フロー電池を研究の重点に指定したと報じられています。高度な蓄電製造拠点の整備や主要部品の生産能力拡大も盛り込まれています。2025年に中国が世界の全固体電池生産能力の約80%を占めたという数字は証券会社のリサーチに基づくもので、公式に確認された数値ではありません。今回の計画は12月2日の発表で、直近48時間よりやや前の内容です。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "BigGo Finance",
+            "date": "2026-12-04",
+            "url": "https://finance.biggo.com/news/5ce42147-7695-4611-9aa7-7df621028e7c"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "소듐이온 전지 등 액체 전해질 기반 전지도 일반적으로 분리막을 쓰기 때문에, 중국의 차세대 전지 육성은 새로운 분리막 수요가 생길 여지가 있습니다.",
+              "en": "Sodium-ion and other liquid-electrolyte batteries generally use separators too, so China's push for new battery types could open room for new separator demand.",
+              "ja": "ナトリウムイオン電池など液体電解質系の電池も一般にセパレータを使うため、中国の次世代電池支援は新たなセパレータ需要の余地につながる可能性があります。"
+            },
+            "cons": {
+              "ko": "전고체 전지가 상용화되면 분리막의 역할이 줄어들 수 있고, 중국 내 생산 능력 확대는 현지 분리막 업체와의 경쟁을 키울 수 있습니다.",
+              "en": "If solid-state batteries reach the market, the role of separators could shrink, and growing capacity in China could intensify competition with local separator makers.",
+              "ja": "全固体電池が実用化されればセパレータの役割が小さくなる可能性があり、中国での生産能力拡大は現地セパレータメーカーとの競争を強めるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "snu-solid-electrolyte-20261208",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "서울대 고체전해질",
+            "en": "SNU solid electrolyte",
+            "ja": "ソウル大 固体電解質"
+          },
+          "title": {
+            "ko": "서울대·푸저우대 연구팀, 전고체 전지 수명 늘리는 고체전해질 개발",
+            "en": "Seoul National University team develops solid electrolyte to extend solid-state battery life",
+            "ja": "ソウル大・福州大チーム、全固体電池の寿命を延ばす固体電解質を開発"
+          },
+          "summary": {
+            "ko": "서울대와 중국 푸저우대 공동 연구팀이 전고체 전지용 새 고체전해질을 개발했고, 결과가 12월 3일 학술지 사이언스에 실렸습니다. 서울대 공대는 12월 4일 이를 알렸습니다. 연구팀은 80℃에서 20분 가열한 뒤 식혀 얇은 막에 스며들게 해 치밀하게 만드는 방법을 썼다고 합니다. 다만 실험실 단계 결과이며, 실제 전지 제품에서 어떻게 이어질지는 원문에 나와 있지 않습니다.",
+            "en": "A joint team from Seoul National University and China's Fuzhou University developed a new solid electrolyte for all-solid-state batteries, with results published in Science on December 3. The university's engineering college announced it on December 4. The team reportedly heated the material at 80°C for 20 minutes, cooled it, and let it soak into a thin film to make it dense. This is a lab-stage result, and the source does not say how it would carry over to commercial batteries.",
+            "ja": "ソウル大学と中国・福州大学の共同チームが全固体電池向けの新しい固体電解質を開発し、結果が12月3日に学術誌Scienceに掲載されました。ソウル大学工学部は12月4日に発表しました。80℃で20分加熱して冷ました後、薄い膜にしみ込ませて緻密にする手法を使ったとのことです。ただし実験室段階の成果で、実際の電池製品にどうつながるかは元の記事には書かれていません。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Wisevoter",
+            "date": "2026-12-04",
+            "url": "https://wisevoter.com/world/2026/12/04/new-solid-electrolyte-all-solid-state-battery-life"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "실험실 단계의 연구여서 당장 상용 시장을 바꿀 가능성은 낮고, 액체 전해질 기반 리튬이온 전지가 당분간 주력으로 남을 수 있습니다.",
+              "en": "As this is lab-stage research, it is unlikely to change commercial markets soon, and liquid-electrolyte lithium-ion batteries may stay mainstream for some time.",
+              "ja": "実験室段階の研究のため、すぐに商用市場を変える可能性は低く、液体電解質系リチウムイオン電池が当面は主力のままかもしれません。"
+            },
+            "cons": {
+              "ko": "고체전해질 기술이 발전해 전고체 전지가 실용화되면 장기적으로 분리막이 필요 없어지거나 역할이 달라질 수 있습니다.",
+              "en": "If solid electrolyte technology advances and all-solid-state batteries become practical, separators could become unnecessary or change role in the long run.",
+              "ja": "固体電解質技術が進んで全固体電池が実用化すれば、長期的にはセパレータが不要になる、あるいは役割が変わる可能性があります。"
+            }
+          }
+        }
+      ],
+      "edition": 35
+    },
+    {
       "date": "2026-12-07",
       "title": {
         "ko": "LG에너지솔루션 사이버 공격으로 전 세계 생산 중단, CATL 10GWh 유럽 ESS 계약, EU·영국 배터리 원산지 규정 유예 제안",
