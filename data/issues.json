@@ -1,6 +1,225 @@
 {
   "issues": [
     {
+      "date": "2026-12-07",
+      "title": {
+        "ko": "LG에너지솔루션 사이버 공격으로 전 세계 생산 중단, CATL 10GWh 유럽 ESS 계약, EU·영국 배터리 원산지 규정 유예 제안",
+        "en": "LG Energy Solution halts global output after cyberattack, CATL signs 10-GWh European storage deal, EU proposes delay to UK battery origin rules",
+        "ja": "LGエナジーソリューション、サイバー攻撃で世界生産を停止／CATLが欧州で10GWhの蓄電契約／EUが英国との電池原産地規則の猶予を提案"
+      },
+      "summary": {
+        "ko": "LG에너지솔루션이 외부 사이버 공격을 이유로 국내외 모든 생산시설의 가동을 멈췄고, 재가동 일정은 아직 정해지지 않았습니다. 이와 함께 CATL의 유럽 ESS 계약, EU 집행위의 영·EU 배터리 원산지 규정 유예 제안, 국내 LFP 생산 준비 소식을 정리했습니다.",
+        "en": "LG Energy Solution has stopped all its plants in Korea and abroad because of an outside cyberattack, and it has not set a restart date. Today's issue also covers a CATL storage deal in Europe, an EU proposal to delay the UK–EU battery origin rules, and plans for LFP production in Korea.",
+        "ja": "LGエナジーソリューションは外部からのサイバー攻撃を受け、国内外の全生産拠点を停止しました。再稼働の日程は未定です。あわせて、CATLの欧州蓄電契約、EUによる英EU電池原産地規則の猶予提案、韓国国内のLFP生産準備を取り上げます。"
+      },
+      "highlights": {
+        "ko": [
+          "LG에너지솔루션이 사이버 공격 대응으로 전 세계 생산을 멈췄고, 단계적 재개 시점은 미정입니다.",
+          "CATL이 유럽 리턴그룹과 10GWh 규모 ESS 전략 협력 계약을 맺었지만 기술·금액·납품 일정은 공개되지 않았습니다.",
+          "EU 집행위가 2027년 1월 시행 예정인 영·EU 배터리 원산지 규정의 유예를 제안했으며, 아직 확정되지 않았습니다."
+        ],
+        "en": [
+          "LG Energy Solution stopped production worldwide to respond to a cyberattack. Restarts will be phased, with no date yet.",
+          "CATL signed a 10-GWh strategic storage agreement with Return Group in Europe, but it did not disclose the technology, value or delivery schedule.",
+          "The European Commission proposed delaying the UK–EU battery origin rules due in January 2027. The delay is not yet decided."
+        ],
+        "ja": [
+          "LGエナジーソリューションはサイバー攻撃への対応で世界の生産を止めました。再開は段階的で、時期は未定です。",
+          "CATLは欧州のReturn Groupと10GWh規模の蓄電分野の戦略協力契約を結びましたが、技術・金額・納入時期は公表されていません。",
+          "欧州委員会は2027年1月に始まる予定の英EU電池原産地規則の猶予を提案しました。まだ確定していません。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP(リン酸鉄リチウム)電池"
+        },
+        "desc": {
+          "ko": "LFP는 양극재에 니켈·코발트 대신 철과 인산염을 쓰는 리튬이온 전지입니다. 에너지 밀도는 낮은 편이지만 가격이 싸고 안정성이 높아 에너지저장장치(ESS)에 많이 쓰입니다.",
+          "en": "LFP is a lithium-ion battery whose cathode uses iron and phosphate instead of nickel and cobalt. It stores less energy for its size, but it is cheaper and more stable, so it is widely used in energy storage systems (ESS).",
+          "ja": "LFPは、正極材にニッケルやコバルトの代わりに鉄とリン酸塩を使うリチウムイオン電池です。エネルギー密度は低めですが、価格が安く安全性も高いため、蓄電システム(ESS)でよく使われます。"
+        }
+      },
+      "stories": [
+        {
+          "id": "lges-cyberattack-global-halt-20261207",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 사이버 공격에 국내외 전 생산시설 가동 중단",
+            "en": "LG Energy Solution halts all plants worldwide after cyberattack",
+            "ja": "LGエナジーソリューション、サイバー攻撃で国内外の全生産拠点を停止"
+          },
+          "summary": {
+            "ko": "보도에 따르면 LG에너지솔루션은 일요일 새벽 외부 사이버 공격을 감지하고, 피해 확산을 막기 위해 네트워크를 선제적으로 차단했습니다. 그 결과 국내외 모든 생산시설이 멈췄고, 보안·안전 점검이 끝나는 곳부터 단계적으로 재개할 계획이며 구체적인 일정은 정해지지 않았습니다. 거래소 공시를 인용한 보도로는 가동 중단 대상 시설의 관련 매출액이 약 7조6,600억원(2025년 연결 매출의 32.4%)인데, 회사는 이것이 연간 매출일 뿐 손실 추정액이 아니라고 밝혔습니다.",
+            "en": "According to the report, LG Energy Solution detected an outside cyberattack early on Sunday and cut its networks as a precaution. This stopped all its plants in Korea and abroad. It plans to restart them in phases once each site passes security and safety checks, and no date is set. Media citing a stock exchange filing say the revenue tied to the affected plants is about 7.66 trillion won (32.4% of 2025 consolidated sales), but the company says this is annual revenue, not an estimate of losses.",
+            "ja": "報道によると、LGエナジーソリューションは日曜未明に外部からのサイバー攻撃を検知し、被害拡大を防ぐためネットワークを先回りして遮断しました。その結果、国内外の全生産拠点が止まりました。各拠点の安全確認が済み次第、段階的に再開する方針ですが、具体的な日程は決まっていません。取引所の開示を引用した報道では、停止対象の拠点に関わる売上高は約7兆6,600億ウォン(2025年連結売上の32.4%)ですが、会社は年間売上高であり損失の見積りではないと説明しています。"
+          },
+          "background": {
+            "ko": "LG에너지솔루션은 세계 주요 배터리 셀 제조사로, 전기차용·ESS용 셀을 여러 나라의 공장에서 만듭니다. 기사에 따르면 11월 말에는 직원 계정 관리 시스템에 무단 접근이 있어 일부 직원 이메일 주소가 노출된 별도 사고도 보고됐고, 회사는 두 사건의 관련성을 조사 중이지만 아직 확인되지 않았습니다. 이번 일은 공장 가동이 멈추면 고객사 납품과 공급망 전체에 파급될 수 있다는 점을 보여 줍니다.",
+            "en": "LG Energy Solution is one of the world's major battery cell makers, producing EV and storage cells at plants in several countries. The article says a separate incident was reported in late November, when unauthorized access to an employee account system exposed some staff email addresses. The company is checking whether the two are linked, but no link has been confirmed. The case shows how a plant stoppage can ripple through customer deliveries and the wider supply chain.",
+            "ja": "LGエナジーソリューションは世界有数の電池セルメーカーで、複数の国の工場でEV用・蓄電用セルを生産しています。記事によると、11月末には従業員アカウント管理システムへの不正アクセスで一部従業員のメールアドレスが流出した別の事案も報告され、会社は両者の関連を調べていますが、現時点では確認されていません。今回の件は、工場が止まると顧客への納入やサプライチェーン全体に影響が及びうることを示しています。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Investing.com Korea (보도 기사, 회사 측 설명 인용)",
+            "date": "2026-12-07",
+            "url": "https://kr.investing.com/news/stock-market-news/article-2200788"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중단은 보안 점검을 위한 예방 조치로 단계적 재개가 예정돼 있어, 길지 않다면 셀 수요 자체가 줄어드는 것은 아닐 수 있습니다. 소재 공급사에게는 고객사의 보안 대응 수준을 점검하는 계기가 될 수 있습니다.",
+              "en": "The stop is described as a precaution for security checks, with phased restarts planned, so if it is short it may not reduce underlying cell demand. It may also prompt material suppliers to review their own security links with customers.",
+              "ja": "停止はセキュリティ確認のための予防措置とされ、段階的な再開が予定されています。短期であればセル需要そのものは減らない可能性があります。素材メーカーにとっても、顧客とのセキュリティ連携を見直すきっかけになりえます。"
+            },
+            "cons": {
+              "ko": "LG에너지솔루션 향 분리막 납품이 있다면, 가동 중단이 길어질 경우 주문 조정이나 출하 지연으로 이어질 수 있습니다. 또한 공급망 전반이 사이버 공격의 표적이 될 수 있다는 위험이 부각됩니다.",
+              "en": "If separators are shipped to LG Energy Solution, a long stoppage could lead to order changes or shipment delays. It also highlights that the whole supply chain can become a cyberattack target.",
+              "ja": "LGエナジーソリューション向けにセパレータを納入している場合、停止が長引くと発注調整や出荷の遅れにつながる可能性があります。サプライチェーン全体がサイバー攻撃の標的になりうるというリスクも浮き彫りになります。"
+            }
+          }
+        },
+        {
+          "id": "catl-return-group-10gwh-ess-20261204",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL·리턴그룹",
+            "en": "CATL & Return Group",
+            "ja": "CATL・Return Group"
+          },
+          "title": {
+            "ko": "CATL, 유럽 리턴그룹과 10GWh ESS 전략 협력 계약",
+            "en": "CATL signs 10-GWh energy storage agreement with Return Group in Europe",
+            "ja": "CATL、欧州のReturn Groupと10GWhの蓄電戦略協力契約"
+          },
+          "summary": {
+            "ko": "CnEVPost 보도에 따르면 CATL이 유럽 에너지저장 시장 확대를 위해 리턴그룹과 10GWh 규모의 전략 협력 계약을 맺었습니다. CATL은 성명에서 구체적인 전지 기술, 납품 일정, 금액을 밝히지 않았습니다. 지난 7월에는 유럽 에너지 솔루션 업체 알펜과 양해각서(MOU)를 맺었고, 가정용 ESS 시장으로도 확장 중이라고 합니다.",
+            "en": "CnEVPost reports that CATL signed a 10-GWh strategic cooperation agreement with Return Group to expand in Europe's energy storage market. In its statement, CATL did not disclose the battery technology, delivery schedule or value. The report adds that CATL signed an MOU with the European integrator Alfen in July and is also moving into home storage.",
+            "ja": "CnEVPostによると、CATLは欧州の蓄電市場での拡大に向け、Return Groupと10GWh規模の戦略協力契約を結びました。CATLは声明で、具体的な電池技術・納入時期・金額を明らかにしていません。7月には欧州の蓄電ソリューション企業Alfenと覚書(MOU)を交わしており、家庭用蓄電市場にも広げているとのことです。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CnEVPost",
+            "date": "2026-12-04",
+            "url": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "유럽 ESS 수요가 커지면 셀 생산이 늘고 분리막 수요도 함께 늘 수 있습니다. 다만 이번 계약의 구체 내용은 공개되지 않아 효과는 불확실합니다.",
+              "en": "Growing European storage demand may lift cell output and, with it, separator demand. The deal's details are not public, so the effect is uncertain.",
+              "ja": "欧州の蓄電需要が増えればセル生産が伸び、セパレータ需要も増える可能性があります。ただし契約の詳細は非公表のため、効果は不確実です。"
+            },
+            "cons": {
+              "ko": "CATL은 자체 조달망이 강해 외부 분리막 업체에는 가격 압박이 될 수 있습니다. 어떤 분리막이 쓰일지도 알려지지 않았습니다.",
+              "en": "CATL has a strong supply network of its own, which could add price pressure on outside separator makers. It is also unknown which separators will be used.",
+              "ja": "CATLは自前の調達網が強く、外部のセパレータメーカーには価格面の圧力となる可能性があります。どのセパレータが使われるかも分かっていません。"
+            }
+          }
+        },
+        {
+          "id": "eu-uk-battery-origin-rules-delay-20261204",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "EU·영국 원산지 규정",
+            "en": "EU–UK origin rules",
+            "ja": "英EU原産地規則"
+          },
+          "title": {
+            "ko": "EU 집행위, 영·EU 전기차·배터리 원산지 규정 유예 제안",
+            "en": "European Commission proposes delay to EU–UK EV and battery origin rules",
+            "ja": "欧州委員会、英EUのEV・電池原産地規則の猶予を提案"
+          },
+          "summary": {
+            "ko": "Wisevoter 보도에 따르면 유럽 집행위원회가 영·EU 무역협력협정의 전기차·배터리 원산지 규정 시행을 미루자고 제안했습니다. 현행 일정대로면 기준을 못 맞춘 제품에는 2027년 1월 1일부터 10% 관세가 붙습니다. 이는 어디까지나 제안이며 채택 여부는 확정되지 않았습니다. 보도는 유예가 없으면 유럽 내 배터리 부품 프로젝트 9건이 위험해질 수 있고 기존 공장 가동률은 평균 약 40%라고 전했습니다.",
+            "en": "Wisevoter reports that the European Commission has proposed postponing the origin rules for EVs and batteries under the EU–UK Trade and Cooperation Agreement. On the current timetable, products that miss the rules face a 10% tariff from 1 January 2027. This is only a proposal, and adoption is not confirmed. The report says nine battery component projects in Europe could be at risk, and existing plants average about 40% utilization.",
+            "ja": "Wisevoterによると、欧州委員会は英EU貿易協力協定にあるEV・電池の原産地規則の適用を先送りするよう提案しました。現行の日程では、基準を満たさない製品に2027年1月1日から10%の関税がかかります。あくまで提案であり、採択されるかは確定していません。報道は、欧州の電池部材プロジェクト9件が危うくなりうること、既存工場の稼働率は平均約40%であることも伝えています。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Wisevoter (보도 기사)",
+            "date": "2026-12-04",
+            "url": "https://wisevoter.com/world/2026/12/05/eu-proposes-delay-ev-battery-trade-rules"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "유예가 채택되면 관세 부담이 당장 줄어 유럽 완성차·셀 업체의 부담이 완화되고, 유럽 현지 공급 확대 계획이 급히 바뀌지 않을 수 있습니다.",
+              "en": "If adopted, the delay would ease near-term tariff pressure on European carmakers and cell makers, and plans to expand local supply might not need to change suddenly.",
+              "ja": "猶予が採択されれば、関税負担が当面和らぎ、欧州の自動車・セルメーカーの負担が軽くなります。欧州での現地供給拡大の計画も急には変わらない可能性があります。"
+            },
+            "cons": {
+              "ko": "규정이 계속 미뤄지면 현지 조달 투자의 우선순위가 흐려져 유럽 내 분리막 수요 확대가 늦어질 수 있습니다. 가동률 약 40%라는 보도도 수요 회복이 더딜 가능성을 시사합니다.",
+              "en": "If the rules keep slipping, the push for local sourcing may weaken and European separator demand may grow more slowly. The reported 40% utilization also hints that demand may recover slowly.",
+              "ja": "規則の先送りが続くと、現地調達への投資の優先度が下がり、欧州でのセパレータ需要の拡大が遅れる可能性があります。稼働率約40%という報道も、需要回復が緩やかになる可能性を示しています。"
+            }
+          }
+        },
+        {
+          "id": "korea-lfp-ess-lines-lges-skon-20261207",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "국내 LFP 생산",
+            "en": "LFP output in Korea",
+            "ja": "韓国国内のLFP生産"
+          },
+          "title": {
+            "ko": "LG엔솔 오창·SK온 서산, 내년 ESS용 LFP 국내 생산 시작 전망",
+            "en": "LGES Ochang and SK On Seosan expected to start Korean LFP storage output next year",
+            "ja": "LGES五倉・SK On瑞山、来年ESS用LFPの国内生産を開始へ"
+          },
+          "summary": {
+            "ko": "파이낸셜뉴스는 배터리 업계 관계자들의 말을 인용해, LG에너지솔루션이 내년 오창 에너지플랜트에서 ESS용 LFP 생산라인을 가동하고 초기 규모는 연 1GWh라고 전했습니다. SK온 서산에서 만든 배터리는 2월 제2차 ESS 중앙계약시장에서 선정된 전남 3개 사업지에 들어간다고 보도했습니다. 업계 소식통을 인용한 보도이며 회사의 공식 발표는 아닙니다.",
+            "en": "Citing industry sources, Financial News reports that LG Energy Solution will start an LFP line for storage systems at its Ochang Energy Plant next year, with an initial scale of 1 GWh a year. It adds that batteries made at SK On's Seosan site will go to three Jeonnam projects chosen in the second ESS central contract market in February. This is based on industry sources, not an official company announcement.",
+            "ja": "ファイナンシャルニュースは業界関係者の話として、LGエナジーソリューションが来年、五倉エネルギープラントでESS用LFPの生産ラインを稼働させ、初期規模は年1GWhと伝えました。SK On瑞山で作られる電池は、2月の第2次ESS中央契約市場で選ばれた全羅南道の3事業地に使われるとも報じています。業界筋を引用した報道で、会社の公式発表ではありません。"
+          },
+          "companies": [
+            "lges",
+            "skon"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "파이낸셜뉴스 (보도 기사)",
+            "date": "2026-12-07",
+            "url": "https://www.fnnews.com/news/202612070631041828"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "LFP 셀도 분리막이 필요하므로, 국내 ESS용 생산이 시작되면 분리막 수요가 새로 생길 수 있습니다. 국내 ESS 수요가 이어지면 안정적인 수요처가 될 수 있습니다.",
+              "en": "LFP cells also need separators, so the start of Korean storage output may create new separator demand. Continued domestic storage demand could become a steady outlet.",
+              "ja": "LFPセルにもセパレータが必要なため、国内ESS向け生産が始まれば新たなセパレータ需要が生まれる可能性があります。国内ESS需要が続けば、安定した需要先になりえます。"
+            },
+            "cons": {
+              "ko": "초기 규모가 연 1GWh로 작아 단기 물량 효과는 제한적일 수 있습니다. LFP·ESS 용도는 가격 경쟁이 치열해 분리막에도 원가 압박이 커질 수 있습니다.",
+              "en": "The initial scale of 1 GWh a year is small, so the short-term volume effect may be limited. LFP storage is a price-driven market, which could raise cost pressure on separators.",
+              "ja": "初期規模が年1GWhと小さく、短期的な数量効果は限定的かもしれません。LFP・ESS用途は価格競争が激しく、セパレータにもコスト圧力が強まる可能性があります。"
+            }
+          }
+        }
+      ],
+      "edition": 34
+    },
+    {
       "date": "2026-12-06",
       "title": {
         "ko": "비중국 EV 배터리 점유율 중국계 확대, GM 소듐이온 샘플 평가, 브라질 ESS 경매",
