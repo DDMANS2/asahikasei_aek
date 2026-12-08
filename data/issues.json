@@ -1,6 +1,255 @@
 {
   "issues": [
     {
+      "date": "2026-12-09",
+      "title": {
+        "ko": "LG에너지솔루션 15개 공장 중 13곳 재가동, 2차전지주 반등, 국회 배터리 지원 논의",
+        "en": "LG Energy Solution restarts 13 of 15 plants, battery stocks rebound, Korean lawmakers discuss support",
+        "ja": "LGエナジー13工場が再稼働、電池関連株が反発、韓国国会で支援策を議論"
+      },
+      "summary": {
+        "ko": "사이버 공격으로 멈췄던 LG에너지솔루션 공장 15곳 중 13곳이 8일 오전 기준으로 생산을 재개했고, 나머지도 9일 오전까지 재개될 전망입니다. 같은 날 국내 2차전지주가 급등했고, 국회 포럼과 충북도에서는 배터리 산업 지원 방안이 논의됐습니다.",
+        "en": "As of the morning of Dec. 8, 13 of LG Energy Solution's 15 plants halted by a cyberattack were producing again. The rest are expected back by the morning of Dec. 9. Korean battery stocks jumped the same day, and a National Assembly forum and Chungbuk province discussed support for the industry.",
+        "ja": "サイバー攻撃で停止していたLGエナジーソリューションの15工場のうち、8日朝時点で13工場が生産を再開しました。残りも9日午前までに再開する見通しです。同日、韓国の電池関連株が急伸し、国会フォーラムや忠清北道では産業支援策が議論されました。"
+      },
+      "highlights": {
+        "ko": [
+          "LG에너지솔루션이 회사 측 발표 기준으로 15곳 중 13곳의 생산을 재개했고, 전체 정상화는 9일 오전으로 전망됩니다(예정).",
+          "8일 국내 2차전지주가 일제히 올랐고, 증권사는 2027년 실적 저점 통과와 북미 ESS 성장을 전망했습니다(증권사 의견).",
+          "국회 이차전지 포럼과 충북도가 소재·셀 기업 지원과 전고체 상용화 육성 방향을 논의했습니다(확정된 정책은 아님)."
+        ],
+        "en": [
+          "LG Energy Solution said 13 of its 15 plants are producing again, with full normalization expected by the morning of Dec. 9 (an expectation, not yet confirmed).",
+          "Korean battery stocks rose broadly on Dec. 8, and brokerages said earnings may bottom out and North American ESS may grow in 2027 (analyst views).",
+          "A National Assembly battery forum and Chungbuk province discussed support for materials and cell makers and for solid-state commercialization (no policy decided yet)."
+        ],
+        "ja": [
+          "LGエナジーソリューションは、15工場のうち13工場で生産を再開したと説明しました。全面正常化は9日午前の見通しです（予定であり未確定）。",
+          "8日、韓国の電池関連株が軒並み上昇しました。証券会社は2027年の業績底打ちと北米ESSの成長を予想しています（証券会社の見解）。",
+          "国会の二次電池フォーラムと忠清北道が、素材・セル企業への支援や全固体電池の商用化育成を議論しました（政策として決定されたわけではありません）。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "ESS(에너지저장장치)",
+          "en": "ESS (Energy Storage System)",
+          "ja": "ESS（エネルギー貯蔵システム）"
+        },
+        "desc": {
+          "ko": "ESS는 전기가 남을 때 배터리에 저장해 두었다가 필요할 때 꺼내 쓰는 대형 저장 시스템입니다. 전기차 수요가 주춤한 가운데 배터리 업계가 새로운 수요처로 주목하고 있습니다.",
+          "en": "An ESS is a large battery system that stores extra electricity and releases it when needed. As EV demand slows, battery makers see it as a new source of demand.",
+          "ja": "ESSは、電気が余ったときにバッテリーに蓄え、必要なときに取り出して使う大型の蓄電システムです。EV需要が伸び悩むなか、電池業界が新たな需要先として注目しています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "lges-plants-restart-20261208",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 사이버 공격으로 멈춘 15개 공장 중 13곳 재가동…9일 정상화 전망",
+            "en": "LG Energy Solution restarts 13 of 15 plants halted by cyberattack; full recovery expected Dec. 9",
+            "ja": "LGエナジー、サイバー攻撃で停止の15工場中13工場が再稼働…9日に正常化の見通し"
+          },
+          "summary": {
+            "ko": "LG에너지솔루션은 8일 오전 8시 기준으로 세계 15개 생산시설 중 13곳이 시스템을 복구하고 생산을 재개했다고 밝혔습니다. 현대차와의 인도네시아 합작공장은 8일 오전 중, 중국 난징 2공장은 이르면 9일 오전 재개될 것으로 예상됩니다(예정). 회사 측 자체 조사에서는 핵심 기술·정보 유출이나 생산시설 제어권 상실은 확인되지 않았다고 합니다. 정부 기관과 경찰도 원인과 피해 범위를 조사 중입니다.",
+            "en": "LG Energy Solution said that as of 8 a.m. on Dec. 8, 13 of its 15 plants worldwide had restored their systems and restarted production. The Indonesia joint venture with Hyundai was expected back that morning and the Nanjing 2 plant as early as the morning of Dec. 9 (expected, not confirmed). The company's own check has found no leak of core technology or loss of control over production equipment. Government agencies and police are still investigating the cause and scope.",
+            "ja": "LGエナジーソリューションは、8日午前8時時点で世界15カ所の生産拠点のうち13カ所がシステムを復旧し、生産を再開したと説明しました。現代自動車とのインドネシア合弁工場は8日午前中、中国・南京第2工場は早ければ9日午前に再開する見込みです（予定）。同社の調査では、中核技術・情報の流出や生産設備の制御権喪失は確認されていないとのことです。政府機関と警察が原因と被害範囲を調べています。"
+          },
+          "background": {
+            "ko": "LG에너지솔루션은 세계 주요 배터리 셀 제조사 중 하나로, 이번 사이버 공격으로 국내외 생산이 한꺼번에 멈췄습니다. 앞서 7곳 재개가 전해진 데 이어 이번에 13곳까지 복구가 진행됐습니다. 공장이 완전히 정상화되더라도 생산 중단 기간의 실적 영향은 아직 변수로 남아 있습니다.",
+            "en": "LG Energy Solution is one of the world's major battery cell makers, and the cyberattack stopped its production in Korea and abroad at the same time. Earlier reports said seven plants had restarted, and recovery has now reached 13. Even after full normalization, the impact of the lost production time on earnings remains uncertain.",
+            "ja": "LGエナジーソリューションは世界有数の電池セルメーカーで、今回のサイバー攻撃により国内外の生産が一斉に止まりました。先に7工場の再開が伝えられ、今回は13工場まで復旧が進みました。全面的に正常化しても、停止期間が業績に与える影響は不透明なままです。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "산경투데이",
+            "date": "2026-12-08",
+            "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=64672"
+          },
+          "related": [
+            {
+              "name": "Bloomberg Japan: LGエナジー、全15電池工場を9日午前までに再稼働へ",
+              "url": "https://www.bloomberg.com/jp/news/articles/2026-12-08/TPPE14KJH6V700?srnd=jp-homepage"
+            },
+            {
+              "name": "이투데이: LG엔솔, 글로벌 공장 15곳 중 13곳 재가동",
+              "url": "https://www.etoday.co.kr/news/view/2658167"
+            },
+            {
+              "name": "PPSS: 글로벌 생산시설 86.7% 복구",
+              "url": "https://www.ppss.kr/news/articleView.html?idxno=325417"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "대형 셀 제조사의 생산이 정상화 단계에 들어가면 셀 생산량에 연동되는 분리막 등 소재 수요도 다시 평소 수준으로 돌아올 수 있습니다.",
+              "en": "As a major cell maker returns to normal output, demand for materials such as separators, which moves with cell production, could also return to usual levels.",
+              "ja": "大手セルメーカーの生産が正常化に向かえば、セル生産量に連動するセパレータなど素材の需要も通常水準に戻る可能性があります。"
+            },
+            "cons": {
+              "ko": "고객사의 생산 중단은 일시적으로 소재 사용량과 발주 시점에 영향을 줄 수 있습니다. 또 이번 사례는 배터리 공급망 전반의 사이버 보안 리스크를 보여 줍니다.",
+              "en": "A customer's production halt can temporarily affect material usage and the timing of orders. The case also shows cybersecurity risk across the battery supply chain.",
+              "ja": "顧客の生産停止は、素材の使用量や発注時期に一時的な影響を与える可能性があります。また、電池サプライチェーン全体のサイバーセキュリティリスクを示す事例でもあります。"
+            }
+          }
+        },
+        {
+          "id": "kr-battery-stocks-ess-outlook-20261208",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "2차전지주·ESS 전망",
+            "en": "Battery stocks, ESS outlook",
+            "ja": "電池関連株とESS見通し"
+          },
+          "title": {
+            "ko": "8일 2차전지주 동반 급등…증권가 \"2027년 실적 저점 통과, 북미 ESS가 변수\"",
+            "en": "Korean battery stocks surge on Dec. 8; brokers see earnings bottoming in 2027 with North American ESS in focus",
+            "ja": "8日、韓国の電池関連株が急騰…証券会社は「2027年に業績底打ち、北米ESSがカギ」"
+          },
+          "summary": {
+            "ko": "8일 국내 증시에서 LG에너지솔루션과 에코프로비엠 등 2차전지 종목이 일제히 올랐고, 보도에 따르면 LG에너지솔루션은 7%대, 에코프로비엠은 8%대 상승했습니다. 키움증권은 2027년 2차전지 업종 투자의견을 '중립'에서 '비중확대'로 올렸고, 북미 ESS가 업종 이익의 큰 부분을 차지할 것으로 내다봤습니다. 이는 증권사의 전망이며 확정된 실적이 아닙니다. 리튬 가격 하락세는 부담 요인으로 지적됐습니다.",
+            "en": "Battery stocks including LG Energy Solution and Ecopro BM rose together on the Korean market on Dec. 8. According to the report, LGES gained in the 7% range and Ecopro BM in the 8% range. Kiwoom Securities raised its 2027 view on the battery sector from neutral to overweight, saying North American ESS may account for a large share of sector profit. These are broker forecasts, not confirmed results, and falling lithium prices were flagged as a concern.",
+            "ja": "8日の韓国株式市場でLGエナジーソリューションやエコプロBMなどの電池関連銘柄が軒並み上昇し、報道によるとLGESは7%台、エコプロBMは8%台の上げとなりました。キウム証券は2027年の電池セクター評価を「中立」から「ビジネス拡大（オーバーウェイト）」に引き上げ、北米ESSが業界利益の大きな部分を占めると見ています。これは証券会社の予想であり確定した業績ではなく、リチウム価格の下落は懸念材料として指摘されました。"
+          },
+          "companies": [
+            "lges",
+            "ecoprobm"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "글로벌이코노믹",
+            "date": "2026-12-08",
+            "url": "https://www.g-enews.com/article/Economy/2026/12/202612081327054013923c501012_1"
+          },
+          "related": [
+            {
+              "name": "한국경제: 2차전지 개미들 술렁",
+              "url": "https://www.hankyung.com/article/2026120862956"
+            },
+            {
+              "name": "뉴스핌: 이차전지 레버리지 ETF 16% 급등",
+              "url": "https://www.newspim.com/news/view/20261208001006"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "증권가가 주목하는 북미 ESS 확대가 현실화하면 셀 생산이 늘어 분리막 수요에도 도움이 될 수 있습니다. 보도에 인용된 대중국 ESS 배터리 관세 인상 등은 비중국 공급망에 유리하게 작용할 가능성이 있습니다.",
+              "en": "If the North American ESS growth that brokers highlight materializes, more cell output could lift separator demand. Tariff hikes on Chinese ESS batteries cited in the report may also favor non-Chinese supply chains.",
+              "ja": "証券会社が注目する北米ESSの拡大が実現すれば、セル生産が増え、セパレータ需要の追い風になる可能性があります。報道で触れられた中国製ESS電池への関税引き上げは、中国以外のサプライチェーンに有利に働く可能性もあります。"
+            },
+            "cons": {
+              "ko": "주가 반등과 전망은 기대감에 기반한 것으로, 실제 수주·가동률 회복은 시간이 걸릴 수 있습니다. ESS는 LFP 중심이어서 중국계 분리막 업체와의 가격 경쟁이 심해질 수 있습니다.",
+              "en": "The rebound and forecasts rest on expectations, and actual order and utilization recovery may take time. ESS is largely LFP-based, so price competition with Chinese separator makers could intensify.",
+              "ja": "株価の反発と見通しは期待に基づくもので、実際の受注・稼働率の回復には時間がかかる可能性があります。ESSはLFP中心のため、中国系セパレータメーカーとの価格競争が激しくなる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "kr-assembly-battery-forum-20261208",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "국회 이차전지 포럼",
+            "en": "Assembly battery forum",
+            "ja": "国会二次電池フォーラム"
+          },
+          "title": {
+            "ko": "국회 이차전지 포럼, 적자 배터리·소재 기업 지원 방안 토론…직접환급·정책금융 거론",
+            "en": "Korean National Assembly battery forum debates support for loss-making battery and materials firms, including direct refunds and policy loans",
+            "ja": "韓国国会の二次電池フォーラム、赤字の電池・素材企業への支援策を議論…直接還付・政策金融が浮上"
+          },
+          "summary": {
+            "ko": "국회 이차전지 포럼은 8일 국회의원회관에서 '배터리산업 실효적 지원방안' 토론회를 열었습니다. 보도 제목에 따르면 적자 상태의 배터리·소재 기업을 대상으로 한 직접환급과 정책금융이 필요하다는 의견이 나왔습니다. 박성민 공동대표의원은 공장이 안정적으로 가동돼야 협력업체의 일감과 일자리를 지킬 수 있다고 말했습니다. 토론회에서 나온 제안으로, 확정된 정책은 아닙니다.",
+            "en": "The National Assembly's secondary battery forum held a debate on practical support measures for the battery industry at the Assembly members' building on Dec. 8. According to the headline, speakers said direct refunds and policy financing are needed for loss-making battery and materials companies. Co-chair Park Sung-min said stable plant operations are needed to protect suppliers' work and jobs. These are proposals from the event, not decided policy.",
+            "ja": "国会の二次電池フォーラムは8日、国会議員会館で「電池産業の実効的な支援策」をテーマに討論会を開きました。報道の見出しによると、赤字の電池・素材企業を対象とした直接還付や政策金融が必要だとの意見が出ました。朴聖民共同代表議員は、工場が安定して稼働してこそ協力会社の仕事や雇用を守れると述べました。これは討論会での提案であり、確定した政策ではありません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "뉴스웍스",
+            "date": "2026-12-08",
+            "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905987"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소재 기업 지원이 실제로 도입되면 한국 내 고객사와 소재 공급망의 투자 여력이 안정되는 데 도움이 될 수 있습니다.",
+              "en": "If support for materials firms is actually introduced, it could help stabilize investment capacity among Korean customers and the materials supply chain.",
+              "ja": "素材企業への支援が実際に導入されれば、韓国内の顧客企業や素材サプライチェーンの投資余力の安定に役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "아직 제안 단계이고 주로 국내 기업이 대상이어서 분리막 사업에 직접적인 영향은 제한적일 수 있으며, 국내 경쟁 소재사가 지원을 받을 가능성도 있습니다.",
+              "en": "It is still at the proposal stage and mainly targets domestic firms, so the direct effect on the separator business may be limited, and Korean rival material makers could be among the beneficiaries.",
+              "ja": "まだ提案段階で主に国内企業が対象のため、セパレータ事業への直接的な影響は限定的な可能性があり、韓国の競合素材メーカーが支援を受ける可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "chungbuk-cheongju-battery-cluster-20261208",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "충북 청주 특화단지",
+            "en": "Chungbuk battery cluster",
+            "ja": "忠清北道・清州クラスター"
+          },
+          "title": {
+            "ko": "충북도, 청주 이차전지 특화단지 성과보고회…ESS 수요처 확대·전고체 상용화 육성 추진",
+            "en": "Chungbuk province reviews Cheongju battery cluster results, plans to expand ESS demand and back solid-state commercialization",
+            "ja": "忠清北道、清州二次電池特化団地の成果報告会…ESS需要拡大と全固体電池の商用化育成を推進"
+          },
+          "summary": {
+            "ko": "충북도는 청주시·충북테크노파크와 함께 8일 청주 이차전지 특화단지 성과보고회를 열고 향후 육성 방향을 논의했다고 밝혔습니다. 전기차 시장 침체에 대응해 ESS 등 수요처를 넓히고, 전고체 배터리 상용화와 연구개발·인력 양성을 강화할 계획이라고 합니다(지자체 계획 단계).",
+            "en": "Chungbuk province, with Cheongju city and the Chungbuk Technopark, held a results briefing on the Cheongju battery cluster on Dec. 8 and discussed future directions. In response to the EV slump, it plans to widen demand to areas such as ESS and to strengthen solid-state battery commercialization, R&D and workforce training. These are provincial plans, not completed projects.",
+            "ja": "忠清北道は清州市・忠北テクノパークとともに8日、清州二次電池特化団地の成果報告会を開き、今後の育成方向を議論したと発表しました。EV市場の低迷を受けて、ESSなど需要先を広げ、全固体電池の商用化や研究開発・人材育成を強化する計画です（自治体の計画段階）。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "뉴스핌",
+            "date": "2026-12-08",
+            "url": "https://www.newspim.com/news/view/20261208000755"
+          },
+          "related": [
+            {
+              "name": "인사이드피플: 충북 청주 이차전지 특화단지 성과보고회 개최",
+              "url": "https://www.insidepeople.co.kr/news/article.html?no=825296"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS 등 수요처 확대 노력은 셀 생산 기반을 지탱해 분리막을 포함한 소재 수요에 간접적으로 도움이 될 수 있습니다.",
+              "en": "Efforts to widen demand such as ESS could support the cell production base and indirectly help demand for materials including separators.",
+              "ja": "ESSなど需要先を広げる取り組みはセル生産基盤を下支えし、セパレータを含む素材需要に間接的に寄与する可能性があります。"
+            },
+            "cons": {
+              "ko": "전고체 상용화 지원이 속도를 내면 장기적으로 액체 전해질용 분리막의 필요성이 줄어들 가능성이 있습니다. 다만 상용화 시점과 규모는 아직 불확실합니다.",
+              "en": "If support for solid-state commercialization speeds up, the need for separators used with liquid electrolytes could shrink in the long run. The timing and scale of commercialization remain uncertain.",
+              "ja": "全固体電池の商用化支援が加速すれば、長期的には液体電解質向けセパレータの必要性が減る可能性があります。ただし商用化の時期や規模はまだ不確実です。"
+            }
+          }
+        }
+      ],
+      "edition": 36
+    },
+    {
       "date": "2026-12-08",
       "title": {
         "ko": "LG에너지솔루션 사이버 공격 후 부분 재가동, BMW 직접 재활용 수상, 베이징 전고체·소듐이온 육성",
