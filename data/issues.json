@@ -1,6 +1,285 @@
 {
   "issues": [
     {
+      "date": "2026-12-11",
+      "title": {
+        "ko": "올해 1~10월 EV 분리막 적재량 27%↑·중국계 강세, EU 블랙매스 수출 금지 시행, CATL 소듐이온 ESS 양산",
+        "en": "EV separator volumes up 27% as Chinese suppliers dominate, EU black mass export ban starts, CATL begins sodium-ion ESS production",
+        "ja": "EV用セパレータ搭載量27%増で中国勢が優勢、EUブラックマス輸出禁止が発効、CATLがナトリウムイオン蓄電システムを量産開始"
+      },
+      "summary": {
+        "ko": "SNE리서치에 따르면 올해 1~10월 전기차용 분리막 적재량이 27% 늘었고, 중국 제외 시장은 48% 성장했습니다. EU는 9일부터 블랙매스의 비OECD 수출을 금지했고, CATL은 소듐이온 ESS의 양산 돌입을 밝혔습니다.",
+        "en": "SNE Research says EV separator volumes rose 27% in January–October, with the market outside China up 48%. The EU banned black mass exports to non-OECD countries from December 9, and CATL said its sodium-ion energy storage systems have entered batch production.",
+        "ja": "SNEリサーチによると、1〜10月のEV用セパレータ搭載量は27%増え、中国を除く市場は48%伸びました。EUは9日からブラックマスの非OECD向け輸出を禁止し、CATLはナトリウムイオン蓄電システムの量産入りを発表しました。"
+      },
+      "highlights": {
+        "ko": [
+          "SNE리서치: 1~10월 전기차 분리막 적재량 27% 증가, 3분기 점유율은 중국계 92.2%·일본계 5.6%·한국계 2.2%입니다.",
+          "EU가 12월 9일부터 폐배터리 재활용 중간물질 '블랙매스'의 비OECD 수출을 금지했습니다.",
+          "CATL은 소듐이온 ESS가 양산에 들어갔다고 밝혔고, 중국에서는 전고체 전지 안전 국가표준 제정 착수 회의가 열렸습니다."
+        ],
+        "en": [
+          "SNE Research: EV separator volumes rose 27% in January–October; in Q3 Chinese firms held 92.2%, Japanese 5.6% and Korean 2.2%.",
+          "From December 9, the EU bans exports of black mass, an intermediate product of battery recycling, to non-OECD countries.",
+          "CATL said its sodium-ion energy storage systems are in batch production, and China held a kickoff meeting for a national safety standard for solid-state batteries."
+        ],
+        "ja": [
+          "SNEリサーチ：1〜10月のEV用セパレータ搭載量は27%増。第3四半期のシェアは中国系92.2%、日系5.6%、韓国系2.2%です。",
+          "EUは12月9日から、リサイクルの中間物質「ブラックマス」の非OECD向け輸出を禁止しました。",
+          "CATLはナトリウムイオン蓄電システムが量産に入ったと発表し、中国では全固体電池の安全に関する国家標準の策定が始まりました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "블랙매스(Black mass)",
+          "en": "Black mass",
+          "ja": "ブラックマス"
+        },
+        "desc": {
+          "ko": "폐배터리를 잘게 부순 뒤 얻는 검은 가루 형태의 중간 물질로, 리튬·니켈·코발트 같은 금속이 들어 있습니다. 이 가루에서 금속을 뽑아내 다시 배터리 소재로 쓰기 때문에 재활용의 핵심 원료입니다.",
+          "en": "Black mass is a dark powder made by shredding used batteries. It contains metals such as lithium, nickel and cobalt, and recyclers extract these metals to make new battery materials.",
+          "ja": "ブラックマスは、使用済み電池を粉砕して得られる黒い粉状の中間物質で、リチウムやニッケル、コバルトなどの金属を含みます。ここから金属を取り出して電池材料として再利用するため、リサイクルの重要な原料です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "ev-separator-volume-jan-oct-20261211",
+          "category": "material",
+          "format": "main",
+          "subject": {
+            "ko": "전기차 분리막 시장",
+            "en": "EV separator market",
+            "ja": "EV用セパレータ市場"
+          },
+          "title": {
+            "ko": "1~10월 전기차 분리막 적재량 27% 증가…중국 제외 시장은 48% 성장",
+            "en": "EV separator volumes up 27% in Jan–Oct; market outside China grows 48%",
+            "ja": "1〜10月のEV用セパレータ搭載量は27%増、中国除く市場は48%成長"
+          },
+          "summary": {
+            "ko": "시장조사업체 SNE리서치는 10일, 올해 1~10월 전 세계 전기차 배터리 분리막 적재량이 약 187.9억㎡로 지난해 같은 기간보다 27% 늘었다고 밝혔습니다. 중국을 뺀 시장은 약 63.1억㎡로 48.4% 늘었고, 3분기 기준 국적별 점유율은 중국계 92.2%, 일본계 5.6%, 한국계 2.2%였습니다. 국내 매체는 SK아이이테크놀로지의 적재량이 줄고 점유율도 떨어졌다고 전했습니다.",
+            "en": "On December 10, market research firm SNE Research reported that global EV battery separator loading in January–October reached about 18.79 billion m², up 27% from a year earlier. The market outside China grew 48.4% to about 6.31 billion m². By nationality of supplier in Q3, Chinese firms held 92.2%, Japanese 5.6% and Korean 2.2%, and Korean media said SK IE Technology's volume and share both fell.",
+            "ja": "市場調査会社のSNEリサーチは10日、1〜10月の世界のEV用電池セパレータ搭載量が約187.9億㎡と、前年同期比27%増になったと発表しました。中国を除く市場は約63.1億㎡で48.4%増でした。第3四半期の国籍別シェアは中国系92.2%、日系5.6%、韓国系2.2%で、韓国メディアはSKアイイーテクノロジーの搭載量とシェアがともに低下したと伝えています。"
+          },
+          "background": {
+            "ko": "분리막은 양극과 음극이 직접 닿지 않게 막으면서 리튬이온만 통과시키는 얇은 막으로, 배터리 안전성과 출력에 영향을 줍니다. 보도에 따르면 차량 1대당 평균 배터리 용량이 35.9kWh에서 40.2kWh로 12.1% 커졌고, 고속충전과 셀 대형화에 맞춰 세라믹 등을 입힌 코팅 제품 사용도 늘고 있습니다. 이 수치는 전기차용 기준이며 ESS 등은 포함되지 않았습니다.",
+            "en": "A separator is a thin film that keeps the cathode and anode apart while letting lithium ions pass, so it affects battery safety and power. Reports say the average battery size per vehicle rose 12.1%, from 35.9 kWh to 40.2 kWh, and that coated separators (for example with ceramic) are spreading to handle fast charging and larger cells. The figures cover EVs only, not energy storage.",
+            "ja": "セパレータは正極と負極が直接触れないよう隔てつつリチウムイオンだけを通す薄い膜で、電池の安全性や出力に影響します。報道によると、1台あたりの平均電池容量は35.9kWhから40.2kWhへ12.1%増え、急速充電やセルの大型化に対応するため、セラミックなどを塗布したコーティング品の採用も広がっています。この数値はEV向けのみで、蓄電用などは含まれません。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "글로벌이코노믹 (SNE리서치 자료 인용)",
+            "date": "2026-12-10",
+            "url": "https://www.g-enews.com/article/Economy/2026/12/202612101116076585b90aa72290_1"
+          },
+          "related": [
+            {
+              "name": "ZDNet Korea: 전기차 분리막 시장 27% 성장…SKIET는 20% 감소",
+              "url": "https://zdnet.co.kr/view/?no=20261210093611"
+            },
+            {
+              "name": "연합뉴스(서플 전재): 1∼10월 배터리 분리막 적재량 27%↑",
+              "url": "https://supple.kr/news/cmxgwthcgzn9gffe8thfftacr"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전기차 분리막 수요가 전체 27%, 특히 중국 외 시장에서 48% 늘어 Hipore·Celgard의 해외(북미·유럽 등) 사업에 유리한 환경이 이어지고 있습니다. 차량당 배터리 용량 증가와 코팅 분리막 확산은 고기능 제품에 기회가 될 수 있습니다.",
+              "en": "Demand for EV separators grew 27% overall and 48% outside China, which supports the overseas (North America, Europe and elsewhere) business of Hipore and Celgard. Larger packs per vehicle and the spread of coated separators may open room for higher-performance products.",
+              "ja": "EV用セパレータ需要は全体で27%、中国除くと48%伸びており、Hipore・Celgardの海外（北米・欧州など）事業には追い風です。車両あたりの電池容量の増加やコーティング品の普及は、高機能品の機会になる可能性があります。"
+            },
+            "cons": {
+              "ko": "중국계 업체가 점유율 92.2%로 압도적이고 일부는 두 자릿수 이상 성장해 가격·규모 경쟁이 이어질 수 있습니다. 일본계 점유율은 5.6%에 그쳐 성장 속도를 따라가려면 증설과 고객 확보가 중요해질 수 있습니다.",
+              "en": "Chinese suppliers hold 92.2% and some are growing very fast, so price and scale competition may continue. Japanese suppliers hold only 5.6%, so capacity additions and customer wins may matter to keep pace.",
+              "ja": "中国系が92.2%を占め、一部は急成長しているため、価格・規模の競争が続く可能性があります。日系は5.6%にとどまり、成長に追いつくには増設や顧客確保が重要になるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "eu-black-mass-export-ban-20261211",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "EU 블랙매스 수출 금지",
+            "en": "EU black mass export ban",
+            "ja": "EUブラックマス輸出禁止"
+          },
+          "title": {
+            "ko": "EU, 12월 9일부터 블랙매스의 비OECD 국가 수출 금지",
+            "en": "EU bans black mass exports to non-OECD countries from Dec 9",
+            "ja": "EU、12月9日からブラックマスの非OECD向け輸出を禁止"
+          },
+          "summary": {
+            "ko": "유럽위원회 환경총국은 12월 9일부터 폐배터리 재활용 과정에서 나오는 블랙매스를 EU에서 비OECD 국가로 수출하는 것이 금지됐다고 밝혔습니다. 블랙매스와 배터리 제조 폐기물 등이 유해 폐기물로 재분류된 데 따른 조치로, 핵심 원자재를 역내에 두고 재활용 산업을 키우겠다는 취지입니다.",
+            "en": "The European Commission's environment directorate said that from December 9, exporting black mass from battery recycling out of the EU to non-OECD countries is prohibited. The step follows the reclassification of black mass and battery manufacturing waste as hazardous waste, and aims to keep critical raw materials in Europe and strengthen local recycling.",
+            "ja": "欧州委員会の環境総局は、12月9日からリサイクル工程で出るブラックマスをEUから非OECD諸国へ輸出することが禁止されたと発表しました。ブラックマスや電池製造廃棄物が有害廃棄物に再分類されたことに伴う措置で、重要原材料を域内にとどめ、リサイクル産業を育てる狙いです。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "European Commission (DG Environment)",
+            "date": "2026-12-09",
+            "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en"
+          },
+          "related": [
+            {
+              "name": "letsrecycle.com: EU black mass export ban comes into effect",
+              "url": "https://letsrecycle.com/news/eu-black-mass-export-ban-to-non-oecd-countries-comes-into-effect"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "EU 역내 재활용과 전지 공급망 강화 흐름은 장기적으로 현지 배터리 생산을 뒷받침할 수 있어 간접적으로 분리막 수요에 우호적일 수 있습니다.",
+              "en": "A stronger EU recycling and battery supply chain could, over the long term, support local cell production and indirectly help separator demand.",
+              "ja": "EU域内のリサイクルと電池サプライチェーン強化は、長期的に現地での電池生産を支え、間接的にセパレータ需要に追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막은 블랙매스의 주요 회수 대상이 아니어서 직접적인 영향은 거의 없을 것으로 보입니다.",
+              "en": "Separators are not a main material recovered from black mass, so the direct effect looks small.",
+              "ja": "セパレータはブラックマスから回収する主要材料ではないため、直接的な影響はほとんどないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "catl-sodium-ion-ess-production-20261211",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 소듐이온 ESS",
+            "en": "CATL sodium-ion ESS",
+            "ja": "CATLナトリウムイオンESS"
+          },
+          "title": {
+            "ko": "CATL, 소듐이온 ESS 양산 돌입…2027년 본격 보급 목표",
+            "en": "CATL says sodium-ion ESS in batch production, targets wider rollout in 2027",
+            "ja": "CATL、ナトリウムイオン蓄電システムの量産入りを発表、2027年に本格展開へ"
+          },
+          "summary": {
+            "ko": "중국 전문 매체에 따르면 CATL은 10일 소듐이온 에너지저장시스템이 최근 양산 단계에 들어갔다고 밝혔고, 2027년에도 대규모 상용 보급을 이어가겠다고 했습니다. 산둥성 지닝 공장에 소듐이온 ESS 160GWh 규모를 계획하고 있다는 내용도 전해졌지만 이는 계획 단계로, 확정된 생산량이 아닙니다.",
+            "en": "A Chinese EV news site reports that CATL said on December 10 that its sodium-ion energy storage systems recently entered batch production, and that it will keep pushing large-scale commercial deployment in 2027. The report also mentions a planned 160 GWh of sodium-ion ESS capacity at the Jining site in Shandong, but that is a plan, not confirmed output.",
+            "ja": "中国の専門メディアによると、CATLは10日、ナトリウムイオン蓄電システムが最近量産段階に入ったと発表し、2027年も大規模な商用展開を進める方針を示しました。山東省・済寧の工場に160GWh規模のナトリウムイオン蓄電設備を計画しているとも伝えられていますが、これは計画段階で、確定した生産量ではありません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "ChinaEVHome",
+            "date": "2026-12-10",
+            "url": "https://chinaevhome.com/2026/12/10/catl-ships-first-batch-of-sodium-ion-storage-systems-ahead-of-2027-scale-up"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS 시장에서 소듐이온 전지가 늘어도 전지에는 보통 분리막이 필요해, 전체 ESS용 전지 수요 확대는 분리막 수요를 키울 수 있습니다.",
+              "en": "Even if sodium-ion cells grow in ESS, such cells normally still need a separator, so overall growth in ESS battery demand could expand separator demand.",
+              "ja": "ESS市場でナトリウムイオン電池が増えても、通常は電池にセパレータが必要なため、ESS向け電池全体の需要拡大はセパレータ需要を押し上げる可能性があります。"
+            },
+            "cons": {
+              "ko": "소듐이온이 리튬이온(LFP 등)을 일부 대체하면 리튬이온용 분리막 물량이 줄 수 있고, 소듐이온용 분리막은 중국 업체 중심으로 가격 경쟁이 심해질 수 있습니다.",
+              "en": "If sodium-ion partly replaces lithium-ion (such as LFP), volumes of lithium-ion separators could shrink, and price competition may intensify, with Chinese suppliers in a strong position.",
+              "ja": "ナトリウムイオンがリチウムイオン（LFPなど）を一部代替すれば、リチウムイオン用セパレータの数量が減る可能性があり、中国勢を中心に価格競争が激しくなるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "china-solid-state-safety-standard-20261211",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "中 전고체 안전 국가표준",
+            "en": "China SSB safety standard",
+            "ja": "中国 全固体安全標準"
+          },
+          "title": {
+            "ko": "중국, 전고체 리튬전지·팩 안전 국가표준 제정 착수 회의 개최",
+            "en": "China holds kickoff meeting for national safety standard on solid-state batteries",
+            "ja": "中国、全固体リチウム電池・パックの安全国家標準の策定着手会議を開催"
+          },
+          "summary": {
+            "ko": "증권사 궈타이하이퉁 리포트에 따르면 10일 베이징에서 '고체 리튬이온 전지 및 팩 안전 기술 규범' 국가표준 제정 착수 회의가 열렸습니다. 같은 리포트는 CATL이 20Ah 셀 시험생산 단계로 2027년 소규모 생산을 계획하고 BYD도 2027년 첫 전고체 탑재차를 계획한다고 전했는데, 이는 증권사가 정리한 기업 계획으로 확정 사실이 아닙니다.",
+            "en": "According to a Guotai Haitong brokerage note, a kickoff meeting was held in Beijing on December 10 to draft a national standard on safety specifications for solid-state lithium-ion batteries and packs. The note also says CATL plans small-scale production in 2027 after 20Ah trial production, and BYD plans a first solid-state vehicle in 2027. These are company plans relayed by the brokerage, not confirmed facts.",
+            "ja": "証券会社・国泰海通のレポートによると、10日に北京で「固体リチウムイオン電池・パックの安全技術規範」の国家標準策定の着手会議が開かれました。同レポートはCATLが20Ahセルの試作段階で2027年に小規模生産を計画し、BYDも2027年に初の全固体搭載車を計画していると伝えていますが、これは証券会社がまとめた企業計画で、確定事項ではありません。"
+          },
+          "companies": [
+            "catl",
+            "byd"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "Moomoo News (Guotai Haitong 리포트 소개)",
+            "date": "2026-12-10",
+            "url": "https://www.moomoo.com/news/post/1006897911/guotai-haitong-national-standards-for-solid-state-battery-safety-established"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "안전 기준이 정리되면 전고체 상용화의 불확실성이 줄고, 당분간은 액체 전해질 기반 리튬이온 전지가 시장 대부분을 차지해 분리막 수요가 유지될 수 있습니다.",
+              "en": "Clearer safety rules may reduce uncertainty, while for now liquid-electrolyte lithium-ion cells are likely to remain most of the market, so separator demand could hold up.",
+              "ja": "安全基準が整えば全固体の実用化をめぐる不確実性が減る一方、当面は液体電解質のリチウムイオン電池が市場の大半を占め、セパレータ需要は維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "완전 전고체 전지는 분리막이 필요 없거나 역할이 달라질 수 있어, 표준화와 양산 계획이 진행되면 장기적으로 분리막 수요에 부담이 될 수 있습니다.",
+              "en": "Fully solid-state cells may not need a separator, or may use it differently, so standardization and mass-production plans could weigh on separator demand in the long run.",
+              "ja": "完全な全固体電池ではセパレータが不要になる、または役割が変わる可能性があり、標準化や量産計画が進めば長期的にはセパレータ需要の重しになるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "israel-battery-recycling-plant-20261211",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "이스라엘 재활용 공장",
+            "en": "Israel recycling plant",
+            "ja": "イスラエルのリサイクル工場"
+          },
+          "title": {
+            "ko": "이스라엘에 EV 배터리 재활용 공장 개소…회사 측 \"중동 최대\"",
+            "en": "EV battery recycling plant opens in Israel, described by firms as largest in the Middle East",
+            "ja": "イスラエルでEV電池リサイクル工場が稼働、企業側は「中東最大」と説明"
+          },
+          "summary": {
+            "ko": "이스라엘 자동차 수입사 콜모빌과 EMS 메탈스 리파이닝이 독일 URT가 지은 리튬이온 배터리 재활용 공장을 가동했습니다. 회사 측은 중동에서 가장 큰 배터리 재활용 시설이라고 밝혔으며, 약 1만 2,500㎡ 부지에서 분류·분해·기계적 처리를 맡습니다.",
+            "en": "Israeli vehicle importer Colmobil and EMS Metals Refining have commissioned a lithium-ion battery recycling plant built by Germany's URT. The companies say it is the largest in the Middle East; the roughly 12,500 m² site handles sorting, dismantling and mechanical processing.",
+            "ja": "イスラエルの自動車輸入会社コルモビルとEMSメタルズ・リファイニングが、ドイツのURTが建設したリチウムイオン電池リサイクル工場を稼働させました。企業側は中東最大と説明しており、約1万2,500㎡の敷地で選別・解体・機械処理を行います。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "electrive.com",
+            "date": "2026-12-09",
+            "url": "https://electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "중동에서도 EV·배터리 보급과 회수 체계가 갖춰지는 신호로, 장기적으로 시장 저변 확대에 도움이 될 수 있습니다.",
+              "en": "It signals that EV adoption and collection systems are taking shape in the Middle East too, which could broaden the market in the long term.",
+              "ja": "中東でもEVや電池の普及と回収体制が整いつつあることを示し、長期的には市場の裾野拡大に役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막은 재활용 공정의 주된 회수 대상이 아니어서 사업에 미치는 직접적인 영향은 거의 없습니다.",
+              "en": "Separators are not a main target of recovery in recycling, so the direct impact on the business is minimal.",
+              "ja": "セパレータはリサイクルの主な回収対象ではないため、事業への直接的な影響はほとんどありません。"
+            }
+          }
+        }
+      ],
+      "edition": 38
+    },
+    {
       "date": "2026-12-10",
       "title": {
         "ko": "旭化成 인도 배터리 재사용 실증 채택, CATL 인도네시아 셀 공장 개소, 삼성SDI 대통령상",
