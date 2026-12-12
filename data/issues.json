@@ -1,6 +1,243 @@
 {
   "issues": [
     {
+      "date": "2026-12-13",
+      "title": {
+        "ko": "美 상무부 '배터리 232조 조사', 삼성SDI 3조 원대 ESS 생산 준비, CATL·창안 교환식 협력",
+        "en": "US Section 232 battery probe, Samsung SDI's ESS line prep, CATL–Changan battery-swap deal",
+        "ja": "米商務省の電池232条調査、サムスンSDIのESS生産準備、CATLと長安の交換式協業"
+      },
+      "summary": {
+        "ko": "미국 상무부가 배터리와 양극재·음극재·전해질 등 부품 수입에 대한 국가안보 조사(232조)를 진행 중인 사실이 11일 알려져, 향후 관세·수량 제한 가능성이 거론됩니다. 삼성SDI는 업계 보도에 따르면 미국 인디애나 공장에서 3조 원대 ESS 배터리 공급 계약 물량의 생산 준비에 들어갔고, CATL은 창안자동차와 교환식 배터리 100만 대 협력 MOU를 맺었습니다.",
+        "en": "News broke on Dec. 11 that the US Commerce Department is running a Section 232 national-security probe into imports of batteries and parts such as cathodes, anodes and electrolytes, which could lead to tariffs or quotas. Industry reports say Samsung SDI has started production prep in Indiana for a 3-trillion-won-plus ESS battery contract, and CATL signed an MOU with Changan to promote 1 million battery-swap vehicles.",
+        "ja": "米商務省が電池と正極材・負極材・電解液などの部品の輸入について、232条に基づく国家安全保障調査を進めていることが11日に明らかになり、関税や数量制限の可能性が取り沙汰されています。サムスンSDIは業界報道によると、米インディアナ州の工場で3兆ウォン超のESS電池契約分の生産準備に入り、CATLは長安汽車と交換式電池車100万台を目指すMOUを結びました。"
+      },
+      "highlights": {
+        "ko": [
+          "미 상무부, 배터리·양극재·음극재·전해질 수입 대상 232조 조사 공개(관세 확정 아님)",
+          "삼성SDI, 인디애나 공장에서 10GWh 규모 ESS용 LFP 배터리 생산 준비(업계 보도)",
+          "CATL·창안, 교환식 배터리 승용차 100만 대 추진 MOU 체결(시점 미공개)"
+        ],
+        "en": [
+          "US Commerce discloses Section 232 probe covering batteries, cathodes, anodes and electrolytes (no tariff set yet)",
+          "Samsung SDI starts prep for a 10 GWh LFP ESS battery order at its Indiana plant (industry reports)",
+          "CATL and Changan sign an MOU to promote 1 million battery-swap cars (no timeline given)"
+        ],
+        "ja": [
+          "米商務省、電池・正極材・負極材・電解液を対象とする232条調査を公表（関税は未決定）",
+          "サムスンSDI、インディアナ工場で10GWh規模のESS用LFP電池の生産準備（業界報道）",
+          "CATLと長安、交換式電池の乗用車100万台を目指すMOUを締結（時期は非公表）"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP（リン酸鉄リチウム）電池"
+        },
+        "desc": {
+          "ko": "양극재로 리튬인산철을 쓰는 배터리로, 니켈·코발트계보다 값이 싸고 안정성이 높은 편입니다. 최근에는 전기차뿐 아니라 ESS(에너지저장장치)용으로 수요가 커지고 있습니다.",
+          "en": "An LFP battery uses lithium iron phosphate as its cathode material. It is generally cheaper and more stable than nickel- and cobalt-based types, and demand is growing for energy storage systems as well as EVs.",
+          "ja": "正極材にリン酸鉄リチウムを使う電池で、ニッケル・コバルト系より安価で安定性が高いとされます。EVだけでなく、ESS（定置用蓄電）向けの需要も広がっています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "us-section-232-battery-probe-20261211",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "美 상무부 232조 배터리 조사",
+            "en": "US Section 232 battery probe",
+            "ja": "米232条の電池調査"
+          },
+          "title": {
+            "ko": "미 상무부, 배터리·핵심 부품 수입에 대한 국가안보 조사 진행 사실 공개",
+            "en": "US Commerce confirms national-security probe into battery and component imports",
+            "ja": "米商務省、電池・主要部品の輸入に関する国家安全保障調査を公表"
+          },
+          "summary": {
+            "ko": "미국 상무부가 11일(현지시간), 배터리와 고성능 ESS 등 관련 부품의 수입에 대해 통상확대법 232조에 따른 조사를 열었다고 밝혔습니다. 보도에 따르면 조사 대상에는 음극재·양극재·전해질·배터리 셀이 포함되며, 전력망·전기차·방위·ESS 등에 쓰이는 제품을 살펴봅니다. 현재까지 관세나 수량 제한은 정해지지 않았고, 조사 결과에 따라 추가 관세 등이 도입될 가능성이 있다는 단계입니다.",
+            "en": "The US Commerce Department said on Dec. 11 that it has opened a Section 232 investigation into imports of batteries, high-performance energy storage systems and related components. Reports say the scope includes anodes, cathodes, electrolytes and cells, used in the grid, EVs, defense and storage. No tariff or quota has been set yet; the outcome could lead to extra tariffs or limits.",
+            "ja": "米商務省は11日（現地時間）、電池や高性能蓄電システムなど関連部品の輸入について、通商拡大法232条に基づく調査を開始したと明らかにしました。報道によると、対象には負極材・正極材・電解液・セルが含まれ、電力網、EV、防衛、蓄電などで使われる製品を調べます。現時点で関税や数量制限は決まっておらず、結果次第で追加関税などが導入される可能性がある段階です。"
+          },
+          "background": {
+            "ko": "232조는 자동차나 철강·알루미늄 관세처럼 특정 산업을 대상으로 하는 '분야별 관세'의 근거가 되어 온 법입니다. 닛케이에 따르면 이번 조사는 11월 3일에 시작됐고, 상무부가 이번에 공개했습니다. 일부 매체는 연방관보 게재가 16일로 예정되어 있다고 전하지만, 정식 의견 접수 기한 등은 게재본으로 확인할 필요가 있습니다.",
+            "en": "Section 232 is the legal basis that has been used for sector-specific tariffs, such as those on autos and on steel and aluminum. According to Nikkei, the probe began on Nov. 3 and was made public now. Some outlets say Federal Register publication is scheduled for Dec. 16, but the official comment deadline should be checked in the published notice.",
+            "ja": "232条は、自動車や鉄鋼・アルミニウムの関税のように、特定分野を対象とする「分野別関税」の根拠となってきた法律です。日本経済新聞によると、今回の調査は11月3日に始まり、このたび公表されました。一部メディアは連邦官報への掲載が16日に予定されていると伝えていますが、正式な意見募集の期限は掲載された通知で確認する必要があります。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode",
+            "anode",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "GV Wire（Reuters報道ベース）",
+            "date": "2026-12-11",
+            "url": "https://gvwire.com/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/"
+          },
+          "related": [
+            {
+              "name": "日本経済新聞：米商務省、「電池関税」の導入視野",
+              "url": "https://nikkei.com/article/DGXZQOGN121020S6A211C2000000"
+            },
+            {
+              "name": "Discovery Alert: US Opens Section 232 Probe",
+              "url": "https://discoveryalert.com/news/battery-tariffs-section-232-probe-december-2026/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중국산 등 수입 배터리·소재에 관세가 붙으면 북미 현지 생산 소재의 상대적 경쟁력이 높아질 수 있고, 북미에 생산 거점을 둔 건식 Celgard에는 유리하게 작용할 가능성이 있습니다.",
+              "en": "If tariffs hit imported batteries and materials, locally made materials in North America could gain a relative edge, which may help dry-process Celgard, which has North American production.",
+              "ja": "中国産などの輸入電池・材料に関税がかかれば、北米現地生産の材料の相対的な競争力が高まる可能性があり、北米に生産拠点を持つ乾式Celgardには追い風になる可能性があります。"
+            },
+            "cons": {
+              "ko": "보도에서 분리막이 명시적으로 언급되지는 않았지만 '관련 부품'에 포함될 수 있어, 북미 밖에서 만든 습식 Hipore 등이 관세·수량 제한 대상이 될 가능성은 배제할 수 없습니다. 또 셀 비용 상승으로 EV·ESS 수요가 둔화되면 분리막 물량에도 영향이 있을 수 있습니다.",
+              "en": "Separators were not named in the reports I saw, but they could fall under related components, so wet-process Hipore made outside North America might face tariffs or quotas. Higher cell costs could also dampen EV and ESS demand and affect separator volumes.",
+              "ja": "確認した報道では分離膜は明記されていませんが「関連部品」に含まれる可能性があり、北米外で生産する湿式Hiporeなどが関税・数量制限の対象となる可能性は否定できません。また、セルのコスト上昇でEV・ESS需要が鈍れば、分離膜の販売量にも影響が出る可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "samsung-sdi-indiana-ess-line-20261211",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "삼성SDI 인디애나 ESS",
+            "en": "Samsung SDI Indiana ESS",
+            "ja": "サムスンSDI インディアナESS"
+          },
+          "title": {
+            "ko": "삼성SDI, 3조 원대 ESS용 LFP 배터리 생산 준비 착수…업계 보도",
+            "en": "Samsung SDI begins prep for 3-trillion-won-plus ESS battery order, industry reports say",
+            "ja": "サムスンSDI、3兆ウォン超のESS用LFP電池の生産準備に着手＝業界報道"
+          },
+          "summary": {
+            "ko": "더일렉은 11일 업계 관계자를 인용해, 삼성SDI가 글로벌 ESS 기업과 10GWh 규모의 공급 계약에 따라 미국 인디애나주 스타플러스에너지에서 생산 준비를 시작했다고 보도했습니다. 제품은 320Ah 각형 LFP 배터리이며, 4번 라인에서 내년 상반기 양산을 목표로 하고 있고 장비 입고율은 약 20%라고 합니다. 이는 회사의 공식 발표가 아닌 업계 취재에 근거한 보도입니다.",
+            "en": "Citing industry sources, The Elec reported on Dec. 11 that Samsung SDI has started production prep at StarPlus Energy in Indiana under a 10 GWh supply deal with a global ESS company. The product is a 320Ah prismatic LFP cell, with mass production targeted for the first half of next year on Line 4 and about 20% of equipment installed. This comes from industry sourcing, not an official company announcement.",
+            "ja": "The Elecは11日、業界関係者の話として、サムスンSDIが世界的なESS企業との10GWh規模の供給契約に基づき、米インディアナ州のスタープラス・エナジーで生産準備を始めたと報じました。製品は320Ahの角形LFP電池で、4号ラインで来年上期の量産を目指し、設備の搬入率は約20%とのことです。会社の公式発表ではなく、業界取材に基づく報道です。"
+          },
+          "companies": [
+            "samsungsdi",
+            "tesla"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "디일렉(THE ELEC)",
+            "date": "2026-12-11",
+            "url": "https://www.thelec.kr/news/articleView.html?idxno=66742"
+          },
+          "related": [
+            {
+              "name": "Wisevoter: Samsung SDI Begins Production Prep",
+              "url": "https://wisevoter.com/world/us/in/2026/12/11/samsung-sdi-ess-battery-supply-deal"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "북미에서 ESS용 셀 생산이 늘면 현지에서 조달 가능한 분리막 수요가 늘어날 수 있어, 북미 거점을 가진 Celgard 등에 기회가 될 가능성이 있습니다.",
+              "en": "More ESS cell production in North America could raise demand for locally sourced separators, which may be an opportunity for suppliers with North American sites such as Celgard.",
+              "ja": "北米でESS用セルの生産が増えれば、現地調達できる分離膜の需要が増える可能性があり、北米に拠点を持つCelgardなどにとって機会になり得ます。"
+            },
+            "cons": {
+              "ko": "양산 시점이 내년 상반기 목표로 일정이 지연된 전례가 있고, 어떤 분리막을 쓰는지는 보도에 나와 있지 않아 실제 수혜 여부는 불확실합니다. LFP ESS 시장은 가격 경쟁이 치열할 수 있습니다.",
+              "en": "Mass production is only targeted for the first half of next year, and an earlier line schedule already slipped; the report does not say which separators are used, so any benefit is uncertain. The LFP ESS market may also see tough price competition.",
+              "ja": "量産は来年上期が目標で、別ラインの日程が遅れた経緯もあり、どの分離膜を使うかも報じられていないため、実際の恩恵は不確実です。LFPのESS市場は価格競争が激しくなる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "catl-changan-battery-swap-mou-20261211",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL·창안 교환식 협력",
+            "en": "CATL–Changan swap deal",
+            "ja": "CATL・長安の交換式協業"
+          },
+          "title": {
+            "ko": "CATL·창안자동차, 교환식 배터리 승용차 100만 대 추진 MOU",
+            "en": "CATL and Changan sign MOU to push 1 million battery-swap cars",
+            "ja": "CATLと長安汽車、交換式電池の乗用車100万台を目指すMOU"
+          },
+          "summary": {
+            "ko": "CATL과 창안자동차가 충칭에서 배터리 교환(스왑) 분야 전략 협력 MOU를 체결했다고 발표했습니다. 창안의 교환식 승용차 100만 대 보급을 함께 추진하며, 차량 개발과 교환 배터리 R&D·생산, 교환소 구축 등을 포괄합니다. 양측은 목표 달성 시점을 밝히지 않았고, MOU 단계의 계획입니다.",
+            "en": "CATL and Changan Automobile announced a strategic MOU on battery swapping, signed in Chongqing. They aim to promote 1 million swap-capable Changan passenger cars, covering vehicle development, swap battery R&D and production, and station networks. Neither side gave a timeline, and it is a plan at the MOU stage.",
+            "ja": "CATLと長安汽車は、重慶で電池交換（スワップ）に関する戦略協力のMOUを結んだと発表しました。長安の交換式乗用車100万台の普及を共同で進め、車両開発、交換用電池の研究開発・生産、交換ステーション整備などを幅広く含みます。両社は目標の達成時期を示しておらず、MOU段階の計画です。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CnEVPost",
+            "date": "2026-12-11",
+            "url": "https://cnevpost.com/2026/12/11/catl-changan-deal-million-vehicle-battery-swap"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "교환식 전기차가 실제로 늘어나면 중국 내 배터리 물량 확대로 이어질 수 있으나, 분리막 사업에 직접 연결되는지는 보도만으로는 알 수 없습니다.",
+              "en": "If swap-capable EVs actually grow, battery volumes in China could rise, but the report alone does not show a direct link to separator business.",
+              "ja": "交換式EVが実際に増えれば中国での電池需要が拡大する可能性はありますが、報道だけでは分離膜事業への直接的な関係は分かりません。"
+            },
+            "cons": {
+              "ko": "시점 미정의 MOU이고 주 무대가 중국이어서, 현지 분리막 업체와의 경쟁 구도가 바뀔지 여부는 불확실합니다.",
+              "en": "The MOU has no timeline and is centered on China, so it is unclear whether it changes competition with local separator makers.",
+              "ja": "時期未定のMOUで主な舞台は中国であるため、現地の分離膜メーカーとの競争環境が変わるかどうかは不透明です。"
+            }
+          }
+        },
+        {
+          "id": "canada-keeps-ev-incentives-2027-20261212",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "캐나다 2027 EV 보조금",
+            "en": "Canada 2027 EV incentives",
+            "ja": "カナダの2027年EV補助"
+          },
+          "title": {
+            "ko": "캐나다, 2027년에도 전기차 인센티브 현행 수준 유지 결정",
+            "en": "Canada decides to keep EV incentives unchanged for 2027",
+            "ja": "カナダ、2027年もEV購入支援を現行水準で維持"
+          },
+          "summary": {
+            "ko": "Transport Evolved의 12일자 뉴스 모음에 따르면 캐나다 정부가 전기차 인센티브를 줄이지 않고 2027년에도 2026년과 같은 수준으로 이어가기로 했습니다. 세부 금액이나 조건은 제가 확인한 해당 페이지에서는 다뤄지지 않았으며, 정부 공식 발표 원문은 확인하지 못했습니다.",
+            "en": "A Dec. 12 news roundup by Transport Evolved says the Canadian government will not cut EV incentives and will keep the 2027 level the same as 2026. The page I checked gives no amounts or conditions, and I could not confirm the government's own announcement.",
+            "ja": "Transport Evolvedの12日付ニュースまとめによると、カナダ政府はEV向けインセンティブを縮小せず、2027年も2026年と同じ水準で続けることにしました。確認したページには金額や条件の記載がなく、政府の公式発表は確認できていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Transport Evolved",
+            "date": "2026-12-12",
+            "url": "https://www.transportevolved.com/2026/12/12/ten-610-ev-sales-grow-globally-livewires-chapter-11-lg-energy-solution-hacked/"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "인센티브 유지는 북미 EV 수요의 급격한 위축을 막는 요인이 될 수 있어, 장기적으로 현지 셀 생산과 분리막 수요에 도움이 될 가능성이 있습니다.",
+              "en": "Keeping incentives may help prevent a sharp fall in North American EV demand, which could support local cell production and separator demand over time.",
+              "ja": "支援の維持は北米のEV需要の急減を防ぐ要因となり、中長期的には現地のセル生産や分離膜需要の下支えになる可能性があります。"
+            },
+            "cons": {
+              "ko": "현행 수준 유지일 뿐 신규 수요 확대 요인은 아니며, 세부 조건이 확인되지 않아 영향 규모는 제한적일 수 있습니다.",
+              "en": "It is only a continuation, not a new demand driver, and without details the impact may be limited.",
+              "ja": "現行水準の維持にとどまり新たな需要拡大要因ではなく、詳細も未確認のため、影響は限定的かもしれません。"
+            }
+          }
+        }
+      ],
+      "edition": 40
+    },
+    {
       "date": "2026-12-12",
       "title": {
         "ko": "Factorial, 여섯 번째 완성차와 전고체 공동개발 협약, BYD 소듐이온 항만 AGV, 호주 가정용 배터리 보조금 축소",
