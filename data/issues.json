@@ -1,6 +1,187 @@
 {
   "issues": [
     {
+      "date": "2026-12-15",
+      "title": {
+        "ko": "미국 배터리 232조 조사 의견수렴 절차, 미국 ESS용 FEOC 기준 강화, ESS·LFP로 쏠리는 배터리 시장",
+        "en": "US Section 232 battery probe moves to public comment, tougher FEOC rules for US storage, ESS and LFP draw market focus",
+        "ja": "米232条の電池調査がパブコメ段階へ、米蓄電のFEOC基準が厳格化、ESS・LFPに市場の関心"
+      },
+      "summary": {
+        "ko": "미국 상무부의 배터리 수입 국가안보(232조) 조사가 관보 게재와 의견수렴 단계로 넘어가며 세부 범위가 드러났습니다. 또 미국 ESS 프로젝트의 FEOC 기준이 2027년에 강화되고, 한국 증시에서는 ESS·LFP 기대가 배터리 업종을 끌어올렸습니다.",
+        "en": "The US Commerce Department's Section 232 national security probe into battery imports is moving to a Federal Register notice and public comment, and its scope is now clearer. US storage projects also face a tougher FEOC threshold in 2027, while ESS and LFP hopes lifted Korean battery stocks.",
+        "ja": "米商務省の電池輸入に関する232条（国家安全保障）調査が、官報掲載とパブリックコメントの段階に進み、対象範囲の詳細が見えてきました。また、米国の蓄電プロジェクトでは2027年にFEOC基準が引き上げられ、韓国市場ではESS・LFPへの期待が電池関連株を押し上げました。"
+      },
+      "highlights": {
+        "ko": [
+          "미국 상무부 232조 배터리 조사 공고가 16일 관보에 실릴 예정이며, 의견 접수는 약 3주간 진행됩니다. 아직 관세나 수입 쿼터는 정해지지 않았습니다.",
+          "미국 컨설팅사 Carina Energy는 추적 대상 ESS 제조사 53곳 중 28곳이 FEOC 규정에 미달한다고 평가했습니다. 이는 회사 측 평가입니다.",
+          "14일 한국 증시에서는 ESS와 LFP 확대 기대 속에 LG에너지솔루션과 삼성SDI 등이 올랐습니다. 다만 업계 관계자는 리튬 가격만으로 실적을 판단하기 어렵다고 말했습니다."
+        ],
+        "en": [
+          "The Section 232 battery probe notice is due in the Federal Register on Dec 16, with about three weeks of public comment. No tariff or quota has been set yet.",
+          "US firm Carina Energy rates 28 of 53 tracked storage battery makers as FEOC non-compliant. This is the company's own assessment.",
+          "On Dec 14, Korean battery stocks such as LG Energy Solution and Samsung SDI rose on ESS and LFP expectations. An industry source cautioned that lithium prices alone do not decide earnings."
+        ],
+        "ja": [
+          "232条の電池調査に関する通知は16日に官報へ掲載される予定で、約3週間の意見募集が行われます。関税や輸入割当はまだ決まっていません。",
+          "米Carina Energyは、追跡対象の蓄電池メーカー53社のうち28社がFEOC規定に不適合と評価しました。これは同社による評価です。",
+          "14日の韓国市場では、ESSとLFPの拡大期待からLGエネルギーソリューションやサムスンSDIなどが上昇しました。ただし業界関係者は、リチウム価格だけで業績は判断できないと述べています。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "FEOC(우려 외국 기관)",
+          "en": "FEOC (Foreign Entity of Concern)",
+          "ja": "FEOC（懸念される外国事業体）"
+        },
+        "desc": {
+          "ko": "FEOC는 미국이 안보상 우려 대상으로 보는 외국 기업·기관을 말하며, 미국의 세액공제 등을 받으려면 이들에게서 오는 부품·소재 비중을 제한해야 합니다. 이 비중 기준이 해마다 높아지기 때문에 배터리 업체들은 공급망을 다시 점검하고 있습니다.",
+          "en": "FEOC refers to foreign companies or entities the US treats as security concerns. To qualify for US tax credits, projects must limit the share of parts and materials that come from them. Because the required share rises over time, battery makers are re-checking their supply chains.",
+          "ja": "FEOCは、米国が安全保障上の懸念があるとみなす外国の企業・組織のことです。米国の税額控除などを受けるには、そうした先から調達する部品や材料の割合を抑える必要があります。基準は年々厳しくなるため、電池メーカーはサプライチェーンの見直しを進めています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "carina-feoc-tracker-storage-20261214",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "미국 ESS FEOC 기준",
+            "en": "US storage FEOC rules",
+            "ja": "米蓄電FEOC基準"
+          },
+          "title": {
+            "ko": "Carina Energy \"ESS 배터리 제조사 53곳 중 28곳 FEOC 미충족\"…2027년 기준 60%로 상향",
+            "en": "Carina Energy rates 28 of 53 storage battery makers as FEOC non-compliant as 2027 threshold rises to 60%",
+            "ja": "Carina Energy「蓄電池メーカー53社中28社がFEOC不適合」　2027年の基準は60%に引き上げ"
+          },
+          "summary": {
+            "ko": "미국 ESS 개발사 Carina Energy는 12월 12일 기준 자사 추적표에서 ESS 배터리 제조사 53곳 중 28곳을 FEOC 규정 미충족으로 평가했다고 발표했습니다. 이는 회사 측 평가이며 공식 판정이 아닙니다. 보도자료에 따르면 2027년에 착공하는 저장 프로젝트는 소재 지원 비용 비율이 60% 이상이어야 하며, 2026년 착공분의 55%보다 높아집니다.",
+            "en": "US storage developer Carina Energy said that, as of Dec 12, its tracker rates 28 of 53 storage battery makers as not meeting FEOC rules. This is the company's own assessment, not an official ruling. Its release says storage projects starting construction in 2027 need a material assistance cost ratio of at least 60%, up from 55% for 2026 starts.",
+            "ja": "米国の蓄電プロジェクト開発会社Carina Energyは、12月12日時点の自社トラッカーで、蓄電池メーカー53社のうち28社をFEOC規定に不適合と評価したと発表しました。これは同社の評価であり、公的な判定ではありません。発表によると、2027年に着工する蓄電プロジェクトは材料支援コスト比率が60%以上必要で、2026年着工分の55%より高くなります。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Carina Energy (GlobeNewswire)",
+            "date": "2026-12-14",
+            "url": "https://www.globenewswire.com/news-release/2026/12/14/3420537/0/en/carina-energy-tracker-rates-28-of-53-battery-makers-feoc-non-compliant-as-2027-storage-threshold-rises-to-60.html"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중국 외 지역에서 조달·생산된 소재의 비중이 중요해지면, 일본·미국 등에서 생산하는 분리막이 셀 업체의 비중 계산에 도움이 될 가능성이 있습니다.",
+              "en": "As the share of materials sourced outside concern countries matters more, separators made in Japan or the US could help cell makers meet the ratio.",
+              "ja": "懸念国以外から調達・生産された材料の比率が重要になれば、日本や米国で生産されるセパレーターが、セルメーカーの比率計算に役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "기준 상향으로 ESS 프로젝트의 배터리 공급사가 바뀔 수 있어, 기존 거래처의 물량이 흔들릴 수 있습니다. 규정 해석과 계산 방식이 복잡해 고객사의 요구 증빙 부담도 늘어날 수 있습니다.",
+              "en": "A higher threshold may force projects to switch battery vendors, which could shake existing customers' volumes. Complex calculation rules could also raise documentation demands from customers.",
+              "ja": "基準の引き上げでプロジェクトの電池調達先が変わる可能性があり、既存顧客の数量が揺らぐかもしれません。計算方法も複雑なため、顧客から求められる証明の負担が増える可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "korea-battery-stocks-ess-lfp-20261214",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "국내 배터리 업종 동향",
+            "en": "Korean battery sector",
+            "ja": "韓国の電池セクター"
+          },
+          "title": {
+            "ko": "14일 국내 배터리주 상승…ESS·LFP 확대와 리튬값 반등 기대 부각",
+            "en": "Korean battery stocks rise on Dec 14 on ESS, LFP expansion and lithium price rebound hopes",
+            "ja": "14日の韓国電池関連株が上昇　ESS・LFP拡大とリチウム価格反発への期待"
+          },
+          "summary": {
+            "ko": "센머니는 14일 코스피·코스닥 반등 속에서 LG에너지솔루션이 4.85%, 삼성SDI가 6.84% 오르는 등 2차전지주로 매수세가 들어왔다고 전했습니다. 핀포인트뉴스는 에코프로·포스코퓨처엠 등 소재주도 올랐다고 보도했습니다. 다만 한 업계 관계자는 리튬 가격만으로 실적을 판단하기는 어렵고 출하량, 원재료 비용, 공급 계약을 함께 봐야 한다고 말했습니다. 시장 보도이며 기업 발표가 아닙니다.",
+            "en": "SEN Money reported that, as the KOSPI and KOSDAQ rebounded on Dec 14, LG Energy Solution rose 4.85% and Samsung SDI 6.84%, among other battery stocks. Pinpoint News said materials names such as Ecopro and POSCO Future M also rose. An industry source said lithium prices alone cannot judge earnings, and shipments, raw material costs and supply contracts matter too. This is market coverage, not a company announcement.",
+            "ja": "センマネーは、14日にKOSPI・KOSDAQが反発するなか、LGエネルギーソリューションが4.85%、サムスンSDIが6.84%上昇するなど、電池関連株に買いが入ったと伝えました。ピンポイントニュースはエコプロやPOSCOフューチャーエムなど素材株も上昇したと報じています。ただし業界関係者は、リチウム価格だけでは業績を判断できず、出荷量、原材料コスト、供給契約も確認すべきだと述べています。これは市場報道であり、企業の発表ではありません。"
+          },
+          "companies": [
+            "lges",
+            "samsungsdi",
+            "ecoprobm",
+            "poscofm"
+          ],
+          "materials": [
+            "cathode",
+            "anode"
+          ],
+          "source": {
+            "name": "센머니 (SEN Money)",
+            "date": "2026-12-14",
+            "url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39328"
+          },
+          "related": [
+            {
+              "name": "핀포인트뉴스",
+              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513890"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS와 LFP 중심으로 수요 기대가 커지면 셀 출하량이 늘어 분리막 수요에도 도움이 될 수 있습니다. 다만 이번 주가 움직임은 실제 주문이 확정됐다는 뜻은 아닙니다.",
+              "en": "If demand expectations grow around ESS and LFP, cell shipments could rise and support separator demand. However, a stock move does not mean actual orders are confirmed.",
+              "ja": "ESSとLFPを中心に需要期待が高まれば、セル出荷が増えてセパレーター需要の追い風になる可能性があります。ただし株価の動きは、実際の受注が確定したことを意味しません。"
+            },
+            "cons": {
+              "ko": "ESS·LFP 시장은 가격 경쟁이 치열한 분야로 알려져 있어, 분리막에도 비용 인하 압력이 커질 수 있습니다. 나트륨이온 전지 경쟁이 거론되고 있어 기술 변화도 지켜볼 필요가 있습니다.",
+              "en": "The ESS and LFP market is known for tough price competition, which could add cost pressure on separators. Sodium-ion competition is also being discussed, so technology shifts are worth watching.",
+              "ja": "ESS・LFP市場は価格競争が激しい分野とされ、セパレーターにもコスト低減圧力が強まる可能性があります。ナトリウムイオン電池との競争も取り沙汰されており、技術動向にも注意が必要です。"
+            }
+          }
+        },
+        {
+          "id": "separator-market-forecast-indexbox-20261213",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "이온전도성 분리막 시장 전망",
+            "en": "Separator market outlook",
+            "ja": "セパレーター市場の見通し"
+          },
+          "title": {
+            "ko": "IndexBox, 이온전도성 분리막 시장 2035년까지 확대 전망…북미 현지화 강조",
+            "en": "IndexBox forecasts ionic-conductive separator market growth to 2035, stressing North American localization",
+            "ja": "IndexBox、イオン伝導性セパレーター市場は2035年まで拡大と予測　北米の現地化を強調"
+          },
+          "summary": {
+            "ko": "시장조사 사이트 IndexBox는 13일 갱신한 보고서에서 배터리 용량 확대에 힘입어 이온전도성 분리막 시장이 2035년까지 커질 것으로 전망했습니다. 북미는 수입 의존도가 2026년 70% 초과에서 2035년 40~50%로 낮아질 것으로 봤습니다. 시장조사 업체의 추정치이므로 확정된 사실이 아니라 전망으로 봐야 합니다.",
+            "en": "In a report updated on Dec 13, market-data site IndexBox forecasts that the ionic-conductive separator market will grow through 2035 on rising battery capacity. It expects North America's import dependence to fall from over 70% in 2026 to 40–50% by 2035. These are a research firm's estimates, so treat them as forecasts, not facts.",
+            "ja": "市場調査サイトのIndexBoxは、13日に更新したレポートで、電池容量の拡大を背景にイオン伝導性セパレーター市場が2035年まで拡大すると予測しました。北米の輸入依存度は2026年の70%超から2035年に40〜50%へ下がるとみています。調査会社の推計であり、確定事実ではなく予測として受け止める必要があります。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "IndexBox",
+            "date": "2026-12-13",
+            "url": "https://www.indexbox.io/blog/ionic-conductive-separator-market-forecast-to-2035-driven-by-battery-capacity-expansion/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "시장 확대와 북미 현지화 전망이 현실화하면 현지 공급 체제를 갖춘 분리막 업체에 기회가 될 수 있습니다.",
+              "en": "If market growth and North American localization play out, suppliers with local production could find new opportunities.",
+              "ja": "市場拡大と北米の現地化が現実になれば、現地供給体制を持つセパレーターメーカーに機会となる可能性があります。"
+            },
+            "cons": {
+              "ko": "현지화가 진행되면 북미에 새 분리막 공장이 늘어 경쟁이 심해질 수 있습니다. 또한 이 수치는 자동 생성형 시장 보고서의 추정이어서 신뢰도에 한계가 있습니다.",
+              "en": "Localization could bring new separator plants to North America and tougher competition. The figures also come from a market report of limited reliability.",
+              "ja": "現地化が進むと北米に新たなセパレーター工場が増え、競争が激しくなる可能性があります。また、この数値は市場レポートの推計であり、信頼性には限界があります。"
+            }
+          }
+        }
+      ],
+      "edition": 42
+    },
+    {
       "date": "2026-12-14",
       "title": {
         "ko": "인도 배터리 팩 ID 의무화 초안, 한국 배터리 리스 실증, 로봇·드론이 이끄는 배터리 혁신",
