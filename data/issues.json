@@ -1,6 +1,241 @@
 {
   "issues": [
     {
+      "date": "2026-12-16",
+      "title": {
+        "ko": "중국 LiPF6 생산 감소, 삼성SDI 미국 ESS 수주 보도, CATL 주가 반토막 해명",
+        "en": "China LiPF6 output dips, Samsung SDI US ESS order reported, CATL answers share-price slump",
+        "ja": "中国LiPF6生産が減少、サムスンSDIの米ESS受注報道、CATLが株価半値に反応"
+      },
+      "summary": {
+        "ko": "중국 전해질 소재 LiPF6의 11월 생산이 전월보다 줄었고 12월도 감소가 예상된다는 분석이 나왔습니다. 삼성SDI의 미국 ESS 배터리 10GWh 수주 보도와 CATL의 주가 급락 대응도 전해졌습니다.",
+        "en": "An analysis says China's November LiPF6 output fell from October and may fall again in December. Also in the news: a report on Samsung SDI's 10GWh US ESS battery order and CATL's response to its sharp share-price fall.",
+        "ja": "中国の電解液材料LiPF6の11月生産が前月より減り、12月も減少が見込まれるとの分析が出ました。サムスンSDIの米国ESS向け電池10GWh受注の報道と、CATLの株価急落への対応も伝えられました。"
+      },
+      "highlights": {
+        "ko": [
+          "SMM 분석: 중국 11월 LiPF6 생산은 전월 대비 약 3% 감소했지만 전년 동월 대비로는 약 26% 많았습니다.",
+          "삼성SDI가 미국 글로벌 ESS 통합업체와 10GWh 공급 계약을 맺었다는 보도가 나왔습니다(회사 공식 확인 아님).",
+          "CATL은 A주 주가가 5월 고점의 절반 수준이 된 데 대해 \"수익성은 안정적\"이라고 밝혔습니다."
+        ],
+        "en": [
+          "SMM analysis: China's November LiPF6 output was about 3% lower than October but about 26% higher than a year earlier.",
+          "Media report that Samsung SDI signed a 10GWh supply deal with a global US ESS integrator (not confirmed by the company).",
+          "CATL says its profitability should stay stable after its A-share price fell to about half of its May peak."
+        ],
+        "ja": [
+          "SMM分析：中国の11月LiPF6生産は前月比約3%減、前年同月比では約26%増でした。",
+          "サムスンSDIが米国のグローバルESSインテグレーターと10GWhの供給契約を結んだと報じられました（同社の公式確認ではありません）。",
+          "CATLはA株価が5月の高値の約半分になったことについて、「収益性は安定している」との認識を示しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LiPF6(육불화인산리튬)",
+          "en": "LiPF6 (lithium hexafluorophosphate)",
+          "ja": "LiPF6（六フッ化リン酸リチウム）"
+        },
+        "desc": {
+          "ko": "리튬이온 배터리 전해액에 가장 널리 쓰이는 리튬염으로, 전해액 속에서 리튬 이온이 움직이게 해 줍니다. 전해액 생산량과 함께 움직이기 때문에 셀 생산 동향을 가늠하는 지표로도 쓰입니다.",
+          "en": "LiPF6 is the most widely used lithium salt in Li-ion battery electrolyte and lets lithium ions move through the liquid. Because its demand follows electrolyte output, it is also watched as a clue to cell production trends.",
+          "ja": "LiPF6はリチウムイオン電池の電解液で最も広く使われるリチウム塩で、液中でリチウムイオンが動けるようにします。需要が電解液の生産量と連動するため、セル生産の動向を測る手がかりとしても見られています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "china-lipf6-electrolyte-pullback-20261215",
+          "category": "material",
+          "format": "main",
+          "subject": {
+            "ko": "중국 LiPF6·전해액",
+            "en": "China LiPF6 & electrolyte",
+            "ja": "中国LiPF6・電解液"
+          },
+          "title": {
+            "ko": "중국 11월 LiPF6 생산 전월 대비 3% 감소…전해액 생산 줄고 12월도 감소 전망",
+            "en": "China's November LiPF6 output slips 3% on the month as electrolyte production eases; December seen lower",
+            "ja": "中国の11月LiPF6生産は前月比3%減、電解液生産も減少…12月も減少見通し"
+          },
+          "summary": {
+            "ko": "상하이메탈마켓(SMM) 분석에 따르면 중국의 11월 LiPF6 생산은 10월보다 약 3% 줄었지만 전년 동월보다는 약 26% 많았습니다. 전해액 생산이 줄면서 LiPF6 수요가 힘을 받지 못했고, 전해액 업체들은 시장 전망에 신중해졌다고 합니다. SMM은 셀 생산이 전반적으로 줄고 있어 12월에도 LiPF6 생산이 감소세를 이어갈 것으로 내다봤습니다(전망이며 확정 수치가 아닙니다).",
+            "en": "Shanghai Metals Market (SMM) says China's November LiPF6 output was about 3% below October but about 26% above a year earlier. Electrolyte production eased, which left LiPF6 demand without support, and electrolyte makers grew more cautious about the outlook. SMM expects LiPF6 output to keep falling in December as cell production pulls back, but this is a forecast, not a confirmed figure.",
+            "ja": "上海メタルマーケット（SMM）の分析によると、中国の11月のLiPF6生産は10月より約3%減りましたが、前年同月比では約26%増でした。電解液の生産が減ってLiPF6需要を支える力が弱まり、電解液メーカーも市況見通しに慎重になっているとのことです。SMMはセル生産が全体的に減っているため、12月もLiPF6生産は減少傾向が続くと見ています（見通しであり、確定した数字ではありません）。"
+          },
+          "background": {
+            "ko": "LiPF6는 전해액의 핵심 리튬염이어서, 전해액 생산량은 곧 셀 생산 동향을 반영하는 선행 지표처럼 읽힙니다. 같은 날 SMM은 인조흑연 음극재 가격 정체와 전기차·ESS 수요 부진도 별도 분석으로 다뤘습니다. 다만 이번 내용은 시장 분석 매체의 평가이며 개별 기업의 공식 발표가 아닙니다.",
+            "en": "LiPF6 is the key lithium salt in electrolyte, so electrolyte output is often read as a clue to cell production. On the same day SMM also published separate pieces on flat artificial-graphite anode prices and weak EV and ESS demand. This is a market-analysis view, not an official company announcement.",
+            "ja": "LiPF6は電解液の主要なリチウム塩のため、電解液の生産量はセル生産の動向を映す手がかりとして読まれます。SMMは同日、人造黒鉛負極材の価格停滞やEV・ESS需要の弱さについても別の分析を掲載しました。ただし今回の内容は市況分析メディアの見方であり、企業の公式発表ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "electrolyte",
+            "anode"
+          ],
+          "source": {
+            "name": "SMM (Shanghai Metals Market)",
+            "date": "2026-12-15",
+            "url": "https://news.metal.com/newscontent/WPGKS43UWJ2BMEBHGXC5CBPUTZ6Z2JWFKLRMF6A-smm-analysis-electrolyte-production-pullback-drags-down-demand-lipf6-supply-cuts-in-november"
+          },
+          "related": [
+            {
+              "name": "SMM: Artificial graphite anode prices stagnate (Nov)",
+              "url": "https://news.metal.com/newscontent/6AZ7G4PMKV553TZS2UMMVOGIQLYKWR27HHQX3VQ-smm-analysis-tug-of-war-in-nov-artificial-graphite-anode-prices-stagnate-amid-demand-drop-and-cost-decline"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전년 동월 대비로는 LiPF6 생산이 늘어, 중국 셀 생산의 기반 수요가 여전히 전년보다 큰 것으로 읽을 수 있습니다. 셀 생산이 이어지는 한 분리막 수요도 이어질 수 있습니다.",
+              "en": "LiPF6 output is still well above last year, which suggests underlying cell production in China remains larger than a year ago. As long as cells are made, separator demand can continue.",
+              "ja": "LiPF6生産は前年同月比では増えており、中国のセル生産の基礎的な需要が前年より大きいことがうかがえます。セルが作られ続ける限り、セパレータ需要も続く可能性があります。"
+            },
+            "cons": {
+              "ko": "전해액·셀 생산이 줄어드는 흐름이 이어지면 중국 시장의 분리막 출하와 가격 경쟁에 부담이 될 수 있습니다. 다만 이 분석만으로 분리막 수급을 단정하기는 어렵습니다.",
+              "en": "If lower electrolyte and cell output continues, it could weigh on separator shipments and add price pressure in the Chinese market. This analysis alone does not show separator supply and demand, though.",
+              "ja": "電解液やセルの生産減が続けば、中国市場でのセパレータ出荷や価格競争の重荷になる可能性があります。ただし、この分析だけでセパレータの需給は判断できません。"
+            }
+          }
+        },
+        {
+          "id": "samsung-sdi-us-ess-10gwh-20261215",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "삼성SDI 미국 ESS 수주",
+            "en": "Samsung SDI US ESS order",
+            "ja": "サムスンSDI 米ESS受注"
+          },
+          "title": {
+            "ko": "삼성SDI, 미국 ESS 업체와 10GWh 공급 계약 보도…인디애나 공장 4라인서 2027년 상반기 양산 목표",
+            "en": "Samsung SDI reportedly signs 10GWh US ESS supply deal; Indiana line 4 targets mass production in H1 2027",
+            "ja": "サムスンSDI、米ESS企業と10GWhの供給契約と報道…インディアナ工場4ラインで2027年上期量産目標"
+          },
+          "summary": {
+            "ko": "15일 대만 매체 디지타임스를 인용한 보도에 따르면, 삼성SDI가 미국 ESS 시스템 통합업체와 10GWh 배터리 공급 계약을 맺었고 금액은 3조 원 이상으로 추산됩니다. 스텔란티스와의 합작 공장 스타플러스 에너지(인디애나주)의 장비를 반입 중인 4라인에서 만들고 2027년 상반기 양산이 목표라고 합니다. 회사의 공식 발표가 아닌 언론 보도이며, 금액도 추산치입니다.",
+            "en": "A Korean report citing Taiwan's Digitimes on Dec. 15 says Samsung SDI signed a 10GWh battery supply deal with a US ESS system integrator, valued at an estimated KRW 3 trillion or more. The cells would be made on line 4 of StarPlus Energy, its Indiana joint venture with Stellantis, where equipment is being installed, with mass production targeted for the first half of 2027. This is a media report, not a company announcement, and the value is an estimate.",
+            "ja": "15日、台湾メディアのデジタイムズを引用した報道によると、サムスンSDIは米国のESSシステムインテグレーターと10GWhの電池供給契約を結び、金額は3兆ウォン以上と推定されています。ステランティスとの合弁工場スタープラス・エナジー（インディアナ州）で設備搬入中の4ラインで生産し、2027年上期の量産が目標とのことです。企業の公式発表ではなく報道であり、金額も推定値です。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [],
+          "source": {
+            "name": "한국신용신문 (디지타임스 인용)",
+            "date": "2026-12-15",
+            "url": "https://www.creditnews.kr/news/articleView.html?idxno=33808"
+          },
+          "related": [
+            {
+              "name": "Digitimes: Samsung SDI secures 10GWh US energy storage battery order",
+              "url": "https://www.digitimes.com/news/a20261215PD206/samsung-sdi-production-materials-plant-tesla.html"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "북미 현지에서 ESS용 셀 생산이 늘면 현지 공급이 가능한 분리막 업체에 기회가 될 수 있습니다. 북미에 생산 거점이 있는 Celgard(건식)의 강점이 살아날 가능성이 있습니다.",
+              "en": "More ESS cell production in North America could create openings for separator makers able to supply locally, which may favor Celgard (dry process), which has US operations.",
+              "ja": "北米でESS向けセルの生産が増えれば、現地供給できるセパレータメーカーにチャンスとなる可能性があります。米国に拠点を持つCelgard（乾式）の強みが生きる可能性があります。"
+            },
+            "cons": {
+              "ko": "이번 물량에 어느 분리막 공급사가 채택되는지는 보도에 나오지 않았고, 경쟁사가 선택될 수도 있습니다. 또한 ESS용 셀은 가격 경쟁이 심해 분리막 단가 압박으로 이어질 수 있습니다.",
+              "en": "The report does not say which separator supplier will be used, and a competitor could be chosen. ESS cells are also price-sensitive, which could add pressure on separator prices.",
+              "ja": "今回の分量でどのセパレータ供給元が採用されるかは報道に出ておらず、競合が選ばれる可能性もあります。またESS向けセルは価格競争が厳しく、セパレータの単価圧力につながる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "catl-share-price-response-20261215",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 주가·실적 전망",
+            "en": "CATL share price & outlook",
+            "ja": "CATL 株価・業績見通し"
+          },
+          "title": {
+            "ko": "CATL, A주 주가 5월 고점 대비 반토막에 \"수익성 안정 자신\"…대규모 자사주 매입 진행",
+            "en": "CATL says it is confident of stable profits as its A-shares fall about 50% from May peak; large buyback under way",
+            "ja": "CATL、A株が5月高値から半値に…「収益性の安定に自信」、大規模な自社株買いも進行"
+          },
+          "summary": {
+            "ko": "홍콩 증권 플랫폼 롱브리지의 보도에 따르면 CATL의 A주 주가는 15일 종가 205.3위안으로, 5월 고점 대비 하락폭이 55%를 넘고 시가총액은 1조 위안 이상 줄었습니다. 회사는 중국 매체에 \"충격의 상당수는 중단기적이고 되돌릴 수 있다\"며 앞으로도 안정적인 수익성을 자신한다고 밝혔습니다. 회사는 7월에 200억~400억 위안 규모의 A주 자사주 매입 계획을 공표했으며 현재 진행 중입니다.",
+            "en": "Longbridge reports CATL's A-shares closed at RMB 205.3 on Dec. 15, down more than 55% from the May peak, wiping over RMB 1 trillion off its market value. The company told Chinese media that many shocks are short- to medium-term and reversible, and that it is confident of stable profitability. CATL announced a buyback of RMB 20–40 billion of A-shares in July, and it is still under way.",
+            "ja": "香港の証券プラットフォーム、ロングブリッジの報道によると、CATLのA株は15日終値が205.3元で、5月高値からの下落幅は55%を超え、時価総額は1兆元以上減りました。同社は中国メディアに対し、「ショックの多くは中短期的で元に戻りうる」とし、今後も安定した収益性を保てると自信を示しました。同社は7月に200億～400億元のA株自社株買い計画を公表しており、現在進行中です。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Longbridge",
+            "date": "2026-12-15",
+            "url": "https://longbridge.com/en/news/308779144"
+          },
+          "related": [
+            {
+              "name": "ad-hoc-news: CATL Defends Profit Outlook as Buyback Runs",
+              "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/catl-defends-profit-outlook-as-buyback-runs-and-ai-software-venture-takes-root/70674793"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "CABIA 집계로 CATL의 11월 중국 탑재량은 52.44GWh(점유율 42.74%)로 여전히 대규모여서, 배터리 수요 기반이 크다는 점은 분리막 업계에도 긍정적일 수 있습니다.",
+              "en": "CATL's China installed volume in November was 52.44GWh (42.74% share) per CABIA, still very large, so the demand base for batteries remains big, which can be a positive for separators.",
+              "ja": "CABIA集計でCATLの11月の中国搭載量は52.44GWh（シェア42.74%）と依然大きく、電池の需要基盤が大きいことはセパレータ業界にも好材料となる可能性があります。"
+            },
+            "cons": {
+              "ko": "주가 하락은 시장이 전지 업계의 수익성과 경쟁 환경을 우려하고 있음을 보여줄 수 있어, 셀 업체의 비용 절감 압력이 소재 가격 협상에 영향을 줄 수 있습니다. 다만 이는 가능성이며 보도에서 구체적 영향은 확인되지 않습니다.",
+              "en": "The share slide may reflect market worries over battery-sector profits and competition, and cell makers' cost-cutting pressure could affect materials price talks. This is only a possibility; the report does not show a specific effect.",
+              "ja": "株価下落は電池業界の収益性や競争環境への市場の懸念を映している可能性があり、セルメーカーのコスト削減圧力が材料価格の交渉に影響する可能性があります。ただしあくまで可能性であり、報道で具体的な影響は確認できません。"
+            }
+          }
+        },
+        {
+          "id": "hyundai-gm-ev-van-cancelled-20261215",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "현대차·GM 전기 밴",
+            "en": "Hyundai–GM electric van",
+            "ja": "現代自・GM 電動バン"
+          },
+          "title": {
+            "ko": "현대차·GM, 북미용 전기 상용 밴 공동 개발 중단…전기차 수요 둔화 영향",
+            "en": "Hyundai and GM halt joint electric commercial van for North America amid slower EV demand",
+            "ja": "現代自動車とGM、北米向け電動商用バンの共同開発を中止…EV需要鈍化が背景"
+          },
+          "summary": {
+            "ko": "한국신용신문에 따르면 현대차가 미국 GM과 추진하던 북미 시장용 전기 상용 밴 공동 개발이 중단됐습니다. 보도는 전기차 수요 둔화와 두 회사의 계산 차이가 원인이라고 전했습니다. 2024년 포괄적 협력 이후 추진된 신차 5종 개발 중 이 프로젝트가 무산된 것입니다.",
+            "en": "Korea Credit News reports that Hyundai has stopped developing an electric commercial van for North America with GM. The report cites slower EV demand and differing views between the two firms as the causes. It was one of five new vehicles planned after their broad 2024 cooperation.",
+            "ja": "韓国信用新聞によると、現代自動車が米GMと進めていた北米向け電動商用バンの共同開発が中止されました。報道はEV需要の鈍化と両社の思惑の違いが原因だと伝えています。2024年の包括的協力以降に進められた新車5車種の開発のうち、この案件が白紙になった形です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "한국신용신문",
+            "date": "2026-12-15",
+            "url": "https://creditnews.kr/news/articleView.html?idxno=33816"
+          },
+          "impact": {
+            "stance": "negative",
+            "pros": {
+              "ko": "직접적인 이점은 제한적입니다. 다만 북미 업체들이 전기차 대신 ESS로 셀 라인을 돌리는 흐름이 이어지면 ESS용 분리막 수요가 늘 수 있습니다.",
+              "en": "Direct benefits look limited. If North American makers keep shifting cell lines toward ESS instead of EVs, ESS-use separator demand could grow.",
+              "ja": "直接的なメリットは限定的です。北米のメーカーがEVからESSへセルラインを振り向ける流れが続けば、ESS向けセパレータ需要が増える可能性があります。"
+            },
+            "cons": {
+              "ko": "북미 전기차 신차 계획이 줄면 EV용 셀과 분리막의 수요 전망이 낮아질 수 있습니다. 이 프로젝트의 배터리 공급 계획은 보도에 나오지 않아 영향 규모는 알 수 없습니다.",
+              "en": "Fewer North American EV programs could lower the outlook for EV cells and separators. The report gives no battery supply details for this project, so the size of the effect is unknown.",
+              "ja": "北米でEV新車計画が減れば、EV向けセルとセパレータの需要見通しが下がる可能性があります。この案件の電池供給計画は報道になく、影響の大きさは分かりません。"
+            }
+          }
+        }
+      ],
+      "edition": 43
+    },
+    {
       "date": "2026-12-15",
       "title": {
         "ko": "미국 배터리 232조 조사 의견수렴 절차, 미국 ESS용 FEOC 기준 강화, ESS·LFP로 쏠리는 배터리 시장",
