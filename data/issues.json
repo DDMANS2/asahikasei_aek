@@ -1,6 +1,251 @@
 {
   "issues": [
     {
+      "date": "2026-12-17",
+      "title": {
+        "ko": "EU, 한국산 배터리 우대 제외 추진, 중국 11월 배터리 장착량 100GWh 돌파, CATL 전고체 특허 7건 공개",
+        "en": "EU plan would exclude Korean batteries from preferential treatment, China's November battery installations pass 100 GWh, CATL publishes 7 solid-state patents",
+        "ja": "EUが韓国産電池の優遇除外を検討、中国の11月電池搭載量が100GWh超え、CATLが全固体電池の特許7件を公開"
+      },
+      "summary": {
+        "ko": "EU가 한국산 자동차 부품은 유럽산으로 인정하되 배터리와 양극재는 제외하는 방안을 추진하는 것으로 보도되어, 배터리 소재의 유럽 현지 생산 요구가 커질 수 있습니다. 또 중국의 11월 전기차 배터리 장착량이 처음으로 월 100GWh를 넘었고, CATL은 전고체 전지 특허 7건을 공개했습니다.",
+        "en": "A Korean report says the EU is pursuing a plan to treat Korean car parts as European-made but exclude batteries and cathode materials, which could raise pressure to produce battery materials in Europe. Meanwhile, China's monthly EV battery installations topped 100 GWh for the first time in November, and CATL published seven solid-state battery patent applications.",
+        "ja": "EUが韓国産の自動車部品は欧州産と認めつつ、電池と正極材は除外する案を進めていると報じられ、電池材料の欧州現地生産への要求が強まる可能性があります。また、中国の11月のEV用電池搭載量が初めて月間100GWhを超え、CATLは全固体電池の特許出願7件を公開しました。"
+      },
+      "highlights": {
+        "ko": [
+          "EU가 한국산 부품 우대에서 배터리·양극재를 빼는 방안을 추진 중이라고 보도됐습니다(확정 아님).",
+          "중국의 11월 전기차 배터리 장착량이 처음으로 월 100GWh를 넘었고, CATL이 점유율 42.74%로 BYD(18.65%)와 격차를 벌렸습니다.",
+          "CATL이 전고체 전지 관련 특허 출원 7건을 공개했고, 이데미쓰는 CES 2027에 전고체용 고체 전해질을 전시한다고 발표했습니다."
+        ],
+        "en": [
+          "A report says the EU is working on a plan that would leave batteries and cathode materials out of preferential treatment for Korean parts (not final).",
+          "China's monthly EV battery installations topped 100 GWh for the first time in November, and CATL widened its lead over BYD with a 42.74% share versus 18.65%.",
+          "CATL published seven solid-state battery patent applications, and Idemitsu said it will show solid electrolytes for all-solid-state batteries at CES 2027."
+        ],
+        "ja": [
+          "EUが韓国産部品の優遇から電池・正極材を外す案を進めていると報じられました（確定ではありません）。",
+          "中国の11月のEV用電池搭載量が初めて月間100GWhを超え、CATLがシェア42.74%でBYD（18.65%）との差を広げました。",
+          "CATLが全固体電池関連の特許出願7件を公開し、出光興産はCES 2027で全固体電池向け固体電解質を展示すると発表しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "역내 생산 요건(현지 생산 요건)",
+          "en": "Local content requirement",
+          "ja": "域内生産要件（ローカルコンテンツ要件）"
+        },
+        "desc": {
+          "ko": "제품이나 부품을 특정 지역(예: EU) 안에서 만들어야 그 지역 제품으로 인정하거나 혜택을 주는 규칙입니다. 배터리 셀이나 양극재 같은 핵심 부품에 적용되면, 기업은 그 지역에 공장을 지어야 할 수 있습니다.",
+          "en": "This is a rule saying a product or part must be made inside a certain region, such as the EU, to count as local or to get benefits. If it applies to key parts like battery cells or cathode materials, companies may need to build plants in that region.",
+          "ja": "製品や部品を特定の地域（例：EU）の中で作らないと、その地域の製品として認められなかったり、優遇を受けられなかったりするルールです。電池セルや正極材のような重要部品に適用されると、企業はその地域に工場を建てる必要が出る可能性があります。"
+        }
+      },
+      "stories": [
+        {
+          "id": "eu-korea-battery-preference-exclusion-20261216",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "EU 역내 생산 요건",
+            "en": "EU local content plan",
+            "ja": "EU域内生産要件"
+          },
+          "title": {
+            "ko": "EU, 한국산 부품은 유럽산 인정하되 배터리·양극재는 제외 추진…에코프로비엠 '안도'",
+            "en": "EU reportedly plans to treat Korean parts as European-made but exclude batteries and cathode materials",
+            "ja": "EU、韓国産部品は欧州産と認めつつ電池・正極材は除外する案を推進と報道"
+          },
+          "summary": {
+            "ko": "국내 매체 뉴데일리는 EU가 한국산 자동차 부품을 유럽산으로 인정하되 배터리와 양극재 같은 핵심 소재는 제외하는 방안을 추진하고 있다고 전했습니다. 보도에 따르면 법 발효 2년 후 배터리 셀을 포함한 최소 3개 부품, 4년 후 양극재와 BMS를 포함한 최소 5개 부품에 역내 생산 요건이 적용되고, 6년 후에는 영향평가를 거쳐 전구체와 음극재까지 넓히는 안도 추가됐습니다. 헝가리에 공장을 둔 에코프로비엠은 유리하고, 유럽에 생산시설이 없는 포스코퓨처엠·LG화학은 현지화 고민이 커졌다는 분석입니다. 아직 추진 단계의 방안이며 확정된 내용은 아닙니다.",
+            "en": "Korean outlet Newdaily reported that the EU is pursuing a plan to count Korean car parts as European-made while leaving out key items such as batteries and cathode materials. Under the plan as described, the local-production rule would cover at least 3 parts including battery cells two years after the law takes effect, and at least 5 parts including cathode materials and BMS after four years. After six years, precursors and anode materials could be added following an impact assessment. The report says Ecopro BM, which already has a plant in Hungary, is better placed, while POSCO Future M and LG Chem, with no European plants, face harder choices. This is a plan under discussion, not a final rule.",
+            "ja": "韓国メディアのニューデイリーは、EUが韓国産の自動車部品を欧州産と認める一方、電池や正極材などの重要素材は除外する案を進めていると伝えました。報道によると、法の発効2年後に電池セルを含む最低3部品、4年後に正極材とBMSを含む最低5部品に域内生産要件が適用され、6年後には影響評価を経て前駆体と負極材まで広げる案も加わりました。ハンガリーに工場を持つエコプロBMは有利で、欧州に生産拠点のないポスコフューチャーエムやLG化学は現地化の検討を迫られるという分析です。まだ推進段階の案で、確定した内容ではありません。"
+          },
+          "background": {
+            "ko": "EU는 중국 의존을 줄이기 위해 배터리 공급망의 유럽 내 생산을 늘리려 하고 있습니다. 기사에 따르면 LG에너지솔루션·삼성SDI·SK온은 이미 폴란드와 헝가리 등에 생산시설이 있지만, 양극재는 에코프로비엠만 헝가리에서 가동 중입니다. 에코프로비엠 헝가리 데브레첸 공장은 3개 라인(연 5만 4천 톤 규모) 중 2개를 가동 중이며 지난 6월 양산 출하를 시작했고, 나머지 1개 라인은 내년 1분기 가동이 목표입니다(회사 측 자료 인용 보도).",
+            "en": "The EU wants more of the battery supply chain made inside Europe to cut reliance on China. The article says LG Energy Solution, Samsung SDI and SK On already have plants in countries such as Poland and Hungary, but Ecopro BM is the only Korean cathode maker operating in Hungary. Its Debrecen plant has 2 of 3 lines running (about 54,000 tons a year in total), began mass shipments in June, and aims to start the third line in Q1 next year, according to the report citing company filings.",
+            "ja": "EUは中国依存を減らすため、電池サプライチェーンの欧州域内生産を増やそうとしています。記事によると、LGエナジーソリューション、サムスンSDI、SK onはポーランドやハンガリーなどに既に工場がありますが、正極材で欧州に進出したのはエコプロBMのみです。同社のデブレツェン工場は3ライン（年産約5万4千トン）のうち2ラインが稼働中で、6月に量産出荷を始め、残る1ラインは来年第1四半期の稼働を目指しています（会社資料を引用した報道）。"
+          },
+          "companies": [
+            "ecoprobm",
+            "poscofm",
+            "lges",
+            "samsungsdi",
+            "skon"
+          ],
+          "materials": [
+            "cathode",
+            "anode"
+          ],
+          "source": {
+            "name": "뉴데일리",
+            "date": "2026-12-16",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "한국 셀 3사가 유럽에서 생산을 이어가면 유럽 내 분리막 수요가 유지·확대될 수 있고, 일본 기업이 폴란드 등 유럽 거점을 활용하면 현지 조달 요구에 대응하기 쉬울 수 있습니다.",
+              "en": "If Korea's three cell makers keep producing in Europe, separator demand there could hold up or grow. A European production base, such as one in Poland, may also help meet local-sourcing demands.",
+              "ja": "韓国セル3社が欧州で生産を続ければ、欧州域内の分離膜需要が維持・拡大する可能性があります。ポーランドなど欧州の生産拠点があれば、現地調達の要求にも対応しやすくなる可能性があります。"
+            },
+            "cons": {
+              "ko": "제가 확인한 기사 범위에서는 분리막이 요건 대상으로 언급되지 않았지만, 대상 부품이 넓어지면 분리막도 현지 생산을 요구받을 가능성이 있습니다. 고객사의 역내 조달 비중이 높아지면 거래 조건이 까다로워질 수도 있습니다.",
+              "en": "The part of the article I reviewed does not name separators, but if the list of covered parts widens, separators could also face local-production demands. Higher local-sourcing targets at customers could also make supply terms tougher.",
+              "ja": "確認できた記事の範囲では分離膜は対象として言及されていませんが、対象部品が広がれば分離膜も現地生産を求められる可能性があります。顧客の域内調達比率が上がれば、取引条件が厳しくなる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "china-nov-battery-installations-record-20261215",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "중국 11월 배터리 장착량",
+            "en": "China Nov battery installs",
+            "ja": "中国11月電池搭載量"
+          },
+          "title": {
+            "ko": "중국 11월 전기차 배터리 장착량 첫 월 100GWh 돌파…CATL 점유율 42.74%",
+            "en": "China's EV battery installations pass 100 GWh in a month for the first time; CATL at 42.74%",
+            "ja": "中国の11月EV用電池搭載量が初の月間100GWh超え、CATLのシェアは42.74%"
+          },
+          "summary": {
+            "ko": "카뉴스차이나에 따르면 중국의 11월 전기차 배터리 장착량이 처음으로 월 100GWh를 넘었습니다. CATL은 52.44GWh(점유율 42.74%)로 점유율이 10월보다 올랐고, BYD는 22.88GWh(18.65%)로 점유율이 내려갔습니다. 시장 전체는 10월보다 24.1% 늘었습니다.",
+            "en": "According to CarNewsChina, China's monthly EV battery installations passed 100 GWh for the first time in November. CATL installed 52.44 GWh (42.74% share), gaining share from October, while BYD installed 22.88 GWh (18.65%) and lost share. The overall market grew 24.1% from October.",
+            "ja": "カーニュースチャイナによると、中国の11月のEV用電池搭載量が初めて月間100GWhを超えました。CATLは52.44GWh（シェア42.74%）で10月よりシェアを上げ、BYDは22.88GWh（18.65%）でシェアを下げました。市場全体は10月比で24.1%増えました。"
+          },
+          "companies": [
+            "catl",
+            "byd"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "CarNewsChina",
+            "date": "2026-12-15",
+            "url": "https://carnewschina.com/2026/12/15/chinas-monthly-ev-battery-installations-top-100-gwh-for-first-time-as-byd-loses-ground/"
+          },
+          "related": [
+            {
+              "name": "The Electric Viking (CATL・BYD 11월 점유율)",
+              "url": "https://theelectricviking.com/catls-november-rebound-ends-five-months-byd-closing-battery-gap/"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "중국 EV 배터리 수요가 한 달 만에 크게 늘면 분리막 수요도 커질 수 있습니다. 다만 중국 시장은 현지 업체 비중이 높아 아사히카세이가 얼마나 수혜를 볼지는 이 기사만으로는 알 수 없습니다.",
+              "en": "A sharp one-month rise in China's EV battery demand could lift separator demand too. However, this article alone does not show how much Asahi Kasei would benefit, since local suppliers are strong in China.",
+              "ja": "中国のEV用電池需要が1か月で大きく伸びれば、分離膜需要も増える可能性があります。ただし、中国市場は現地メーカーの比率が高く、旭化成がどの程度恩恵を受けるかはこの記事だけでは分かりません。"
+            },
+            "cons": {
+              "ko": "점유율이 큰 CATL 등 중국 셀 업체는 중국산 분리막 조달 비중이 높을 수 있어 외국 분리막 업체의 입지가 좁아질 수 있습니다. 또 이 수치는 중국 내 장착량이어서 수출 시장의 흐름과는 다를 수 있습니다.",
+              "en": "Large Chinese cell makers such as CATL may source many separators from domestic suppliers, which could squeeze foreign separator makers. The figures also cover installations in China only, so export markets may move differently.",
+              "ja": "シェアの大きいCATLなど中国セルメーカーは中国産分離膜の調達比率が高い可能性があり、外資系分離膜メーカーの余地が狭まる可能性があります。また、この数字は中国国内の搭載量であり、輸出市場の動きとは異なる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "catl-solid-state-patents-20261216",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 전고체 특허",
+            "en": "CATL solid-state patents",
+            "ja": "CATL全固体特許"
+          },
+          "title": {
+            "ko": "CATL, 전고체 전지 특허 출원 7건 공개…양극 접촉·고체 전해질막 강도 등 다뤄",
+            "en": "CATL publishes seven solid-state battery patent applications on contact, monitoring and membrane strength",
+            "ja": "CATL、全固体電池の特許出願7件を公開、正極との接触や固体電解質膜の強度などが対象"
+          },
+          "summary": {
+            "ko": "카뉴스차이나에 따르면 CATL은 12월 15일 중국 특허 출원 3건을 공개했고, 앞서 WIPO에서도 12월 3일과 10일에 4건이 공개돼 모두 7건입니다. 내용은 황화물계 양극과 전해질의 접촉, 셀 내부 모니터링, 고체 전해질막의 강도 등입니다. 특허 출원 공개는 양산 확정을 뜻하지 않으며, 이 보도는 CATL의 2027년 소량 양산 목표를 함께 전했습니다.",
+            "en": "CarNewsChina reports that CATL published three Chinese applications on December 15, after four more were published by WIPO on December 3 and 10, making seven. They cover areas such as contact between a sulfide cathode and the electrolyte, internal cell monitoring and the strength of solid electrolyte membranes. Published patent applications do not confirm mass production; the report also mentions CATL's 2027 small-batch production target.",
+            "ja": "カーニュースチャイナによると、CATLは12月15日に中国での特許出願3件を公開し、これに先立つ12月3日と10日にWIPOで4件が公開され、合計7件です。内容は硫化物系正極と電解質の接触、セル内部のモニタリング、固体電解質膜の強度などです。特許出願の公開は量産の確定を意味せず、この報道はCATLの2027年小規模量産の目標にも触れています。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [
+            "solidstate",
+            "electrolyte",
+            "cathode"
+          ],
+          "source": {
+            "name": "CarNewsChina",
+            "date": "2026-12-16",
+            "url": "https://carnewschina.com/2026/12/16/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems"
+          },
+          "related": [
+            {
+              "name": "Top Car News (동일 건 보도)",
+              "url": "https://topcarnews.net/en/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems-s1"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "특허가 셀 설계 과제 해결에 집중되어 있어, 전고체 상용화는 아직 시간이 걸릴 수 있고 당분간은 액체 전해질 리튬이온 전지가 중심일 가능성이 있습니다. 그동안 분리막 수요는 유지될 수 있습니다.",
+              "en": "The patents focus on solving cell-design problems, which suggests commercialization may still take time and liquid-electrolyte lithium-ion cells could remain mainstream for a while. Separator demand could hold up in the meantime.",
+              "ja": "特許はセル設計上の課題の解決に集中しており、全固体電池の商用化にはまだ時間がかかり、当面は液系リチウムイオン電池が主流のままとなる可能性があります。その間、分離膜需要は維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "세계 1위 셀 업체가 전고체 기술을 계속 다듬고 있어, 장기적으로 분리막이 필요 없거나 역할이 달라지는 전지가 늘어날 가능성이 있습니다. 시점과 규모는 아직 불확실합니다.",
+              "en": "The world's top cell maker keeps refining solid-state technology, so over the long term more batteries may not need a separator or may use it differently. The timing and scale are still unclear.",
+              "ja": "世界首位のセルメーカーが全固体技術を磨き続けており、長期的には分離膜が不要になる、または役割が変わる電池が増える可能性があります。時期と規模はまだ不確実です。"
+            }
+          }
+        },
+        {
+          "id": "idemitsu-ces2027-solid-electrolyte-20261215",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "이데미쓰코산 고체 전해질",
+            "en": "Idemitsu solid electrolytes",
+            "ja": "出光興産 固体電解質"
+          },
+          "title": {
+            "ko": "이데미쓰코산, CES 2027에 전고체 전지용 황화물계 고체 전해질 전시",
+            "en": "Idemitsu to show solid electrolytes for all-solid-state batteries at CES 2027",
+            "ja": "出光興産、CES 2027で全固体電池向け固体電解質を展示"
+          },
+          "summary": {
+            "ko": "이데미쓰코산은 2027년 1월 6~9일 라스베이거스에서 열리는 CES 2027에 출전해 전고체 리튬이온 전지용 고체 전해질 등을 전시한다고 12월 15일 발표했습니다(회사 측 발표). 이 회사는 이온 전도도가 높은 황화물계 고체 전해질을 개발 중이라고 밝혔고, 전동차·드론·로봇 용도를 내세웠습니다. 전시 계획의 발표이며 양산이나 공급 계약을 알리는 내용은 아닙니다.",
+            "en": "Idemitsu Kosan announced on December 15 that it will exhibit at CES 2027 in Las Vegas, January 6–9, showing solid electrolytes for all-solid-state lithium-ion batteries (company announcement). It says it is developing sulfide-based solid electrolytes with high ionic conductivity, aimed at electrified vehicles, drones and robots. This is an exhibition plan, not a mass-production or supply-contract announcement.",
+            "ja": "出光興産は、2027年1月6〜9日にラスベガスで開かれるCES 2027に出展し、全固体リチウムイオン電池向けの固体電解質などを展示すると12月15日に発表しました（会社発表）。同社はイオン伝導度の高い硫化物系固体電解質を開発中としており、電動車・ドローン・ロボットでの用途を挙げています。展示計画の発表であり、量産や供給契約を知らせる内容ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "EVXL Wire (이데미쓰코산 보도자료 전문 게재)",
+            "date": "2026-12-15",
+            "url": "https://evxl.co/2026/12/15/idemitsu-ces-2027-solid-electrolytes"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전시 단계의 소식이어서 당장 분리막 수요에 미치는 영향은 작고, 드론·로봇 등 새 용도가 늘어나면 전지 시장 전체가 넓어질 여지는 있습니다.",
+              "en": "This is at the exhibition stage, so the near-term effect on separator demand is small. New uses such as drones and robots could widen the overall battery market.",
+              "ja": "展示段階の話であり、当面の分離膜需要への影響は小さいと考えられます。ドローンやロボットなど新しい用途が増えれば、電池市場全体が広がる余地はあります。"
+            },
+            "cons": {
+              "ko": "일본 기업이 전고체용 소재를 대외에 적극 알리는 흐름은 전고체 전환이 진행될 경우 분리막 필요성이 줄 수 있다는 장기 리스크와 맞닿아 있습니다. 다만 시점은 불확실합니다.",
+              "en": "Japanese companies promoting solid-state materials points to a long-term risk: if solid-state cells spread, the need for separators could shrink. The timing remains uncertain.",
+              "ja": "日本企業が全固体向け素材を積極的にアピールする流れは、全固体電池への移行が進めば分離膜の必要性が減り得るという長期リスクとつながります。ただし時期は不確実です。"
+            }
+          }
+        }
+      ],
+      "edition": 44
+    },
+    {
       "date": "2026-12-16",
       "title": {
         "ko": "중국 LiPF6 생산 감소, 삼성SDI 미국 ESS 수주 보도, CATL 주가 반토막 해명",
