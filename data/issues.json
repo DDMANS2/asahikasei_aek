@@ -1,6 +1,320 @@
 {
   "issues": [
     {
+      "date": "2026-12-18",
+      "title": {
+        "ko": "BYD 베트남 배터리 공장 개소, LG에너지솔루션 이스즈 계약 금액 공개, CATL 전고체 라인 입찰 보도",
+        "en": "BYD opens Vietnam battery plant, LGES discloses Isuzu deal value, CATL solid-state line tender reported",
+        "ja": "BYDがベトナムで電池工場開所、LGエナジーソリューションがいすゞ契約額を開示、CATLの全固体ライン入札報道"
+      },
+      "summary": {
+        "ko": "BYD가 베트남 업체 킴롱모터와 1억 3천만 달러 규모의 전기차 배터리 공장을 열었고, LG에너지솔루션은 일본 이스즈와의 공급계약 금액(약 3,806억 원)을 공시로 밝혔습니다. 중국 매체에서는 CATL의 전고체 생산라인 입찰 소식이 나왔지만 세부 내용은 확인되지 않았습니다.",
+        "en": "BYD and Vietnam's Kim Long Motor opened a $130 million EV battery plant, and LG Energy Solution disclosed the value of its supply deal with Japan's Isuzu (about 380.6 billion won). Chinese media also reported a CATL tender for a solid-state production line, but details are not confirmed.",
+        "ja": "BYDがベトナムのキムロン・モーターと、1億3,000万ドル規模のEV用電池工場を開所しました。LGエナジーソリューションは、いすゞ自動車との供給契約の金額（約3,806億ウォン）を開示しました。中国メディアはCATLの全固体電池ライン入札も伝えましたが、詳細は確認できていません。"
+      },
+      "highlights": {
+        "ko": [
+          "BYD와 킴롱모터가 베트남 중부에 1억 3천만 달러 규모 EV 배터리 공장을 열었다고 베트남 정부가 밝혔습니다.",
+          "LG에너지솔루션이 이스즈 전기차 배터리 공급계약 금액을 약 3,806억 원으로 정정공시했습니다(계약기간은 2026년 말까지).",
+          "CATL의 전고체 생산라인 입찰(약 2.65억 위안) 보도가 나왔지만, 사실 여부와 세부 내용은 추가 확인이 필요합니다."
+        ],
+        "en": [
+          "The Vietnamese government said BYD and Kim Long Motor opened a $130 million EV battery plant in central Vietnam.",
+          "LG Energy Solution filed a correction disclosing its Isuzu EV battery supply deal at about 380.6 billion won (contract period runs to the end of 2026).",
+          "Chinese media reported a CATL solid-state line tender of about 265 million yuan; the facts and details still need confirmation."
+        ],
+        "ja": [
+          "ベトナム政府によると、BYDとキムロン・モーターが中部に1億3,000万ドル規模のEV用電池工場を開所しました。",
+          "LGエナジーソリューションが、いすゞ向けEV電池の供給契約額を約3,806億ウォンとする訂正開示を出しました（契約期間は2026年末まで）。",
+          "CATLの全固体電池ライン入札（約2.65億元）が報じられましたが、事実関係や詳細は追加の確認が必要です。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "전고체 전지",
+          "en": "All-solid-state battery",
+          "ja": "全固体電池"
+        },
+        "desc": {
+          "ko": "전고체 전지는 기존 리튬이온 전지의 액체 전해질 대신 고체 전해질을 쓰는 차세대 전지입니다. 방식에 따라 분리막의 역할이 줄거나 달라질 수 있어 분리막 업계도 주시하고 있습니다.",
+          "en": "An all-solid-state battery is a next-generation cell that uses a solid electrolyte instead of the liquid electrolyte in today's lithium-ion batteries. Depending on the design, the role of the separator may shrink or change, so separator makers are watching it closely.",
+          "ja": "全固体電池は、現在のリチウムイオン電池の液体電解質の代わりに固体電解質を使う次世代電池です。設計によってはセパレータの役割が小さくなったり変わったりする可能性があるため、セパレータ業界も注目しています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "byd-kimlong-vietnam-plant-20261217",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "BYD·킴롱모터 베트남 공장",
+            "en": "BYD / Kim Long Vietnam plant",
+            "ja": "BYD・キムロン ベトナム工場"
+          },
+          "title": {
+            "ko": "BYD·킴롱모터, 베트남 중부에 1억 3천만 달러 EV 배터리 공장 개소",
+            "en": "BYD and Kim Long Motor open $130 million EV battery plant in central Vietnam",
+            "ja": "BYDとキムロン・モーター、ベトナム中部で1億3,000万ドルのEV用電池工場を開所"
+          },
+          "summary": {
+            "ko": "베트남 업체 킴롱모터와 중국 BYD가 17일(목) 베트남 중부에서 약 1억 3천만 달러를 투자한 전기차 배터리 공장을 공동으로 열었다고 베트남 정부가 밝혔습니다. 생산 규모나 가동 시점 등 세부 내용은 확인한 자료에서는 나오지 않았습니다.",
+            "en": "Vietnam's government said Vietnamese automaker Kim Long Motor and China's BYD jointly opened an EV battery plant worth about $130 million in central Vietnam on Thursday (Dec 17). The material I reviewed did not give details such as capacity or production start.",
+            "ja": "ベトナム政府によると、ベトナムの自動車メーカーであるキムロン・モーターと中国のBYDが、17日（木）にベトナム中部で約1億3,000万ドルを投じたEV用電池工場を共同で開所しました。生産能力や稼働時期などの詳細は、確認できた資料には記載がありませんでした。"
+          },
+          "background": {
+            "ko": "BYD는 전기차와 배터리를 모두 자체 생산하는 중국 기업으로, 최근 해외 생산 거점을 넓혀 왔습니다. 완성차 업체가 현지에서 배터리를 만들면 물류비와 관세 부담을 줄일 수 있어, 동남아 시장에서도 현지 생산 흐름이 이어지는 모습입니다. 다만 이번 공장의 구체적인 생산 품목과 규모는 확인되지 않았습니다.",
+            "en": "BYD is a Chinese company that makes both EVs and batteries in-house, and it has been widening its overseas production bases. Making batteries near the carmaker can cut logistics costs and tariff exposure, so local production is a growing trend in Southeast Asia too. The specific products and scale of this plant are not confirmed.",
+            "ja": "BYDはEVと電池の両方を自社で手がける中国企業で、近年は海外の生産拠点を広げています。自動車メーカーの近くで電池を作れば、物流費や関税の負担を抑えられるため、東南アジアでも現地生産の動きが続いています。ただし、この工場の具体的な製品や規模は確認できていません。"
+          },
+          "companies": [
+            "byd"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Battery Industry (batteryindustry.net)",
+            "date": "2026-12-17",
+            "url": "https://batteryindustry.net/"
+          },
+          "related": [
+            {
+              "name": "Energy-Storage.News",
+              "url": "https://www.energy-storage.news/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "동남아에서 전기차용 배터리 현지 생산이 늘면 중장기적으로 이 지역의 분리막 수요가 커질 가능성이 있습니다.",
+              "en": "More local EV battery production in Southeast Asia could lift separator demand in the region over the medium to long term.",
+              "ja": "東南アジアでEV用電池の現地生産が増えれば、中長期的に同地域のセパレータ需要が伸びる可能性があります。"
+            },
+            "cons": {
+              "ko": "BYD는 계열 소재 조달 체계를 갖춘 기업이라 외부 분리막 업체가 공급망에 들어가기 어려울 수 있습니다. 이번 공장의 분리막 조달처는 확인되지 않았습니다.",
+              "en": "BYD has an in-house materials supply chain, so outside separator makers may find it hard to get in. The separator sourcing for this plant is not confirmed.",
+              "ja": "BYDは自社グループでの素材調達体制を持つため、外部のセパレータメーカーが参入しにくい可能性があります。この工場のセパレータ調達先は確認できていません。"
+            }
+          }
+        },
+        {
+          "id": "lges-isuzu-contract-value-20261217",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "LG에너지솔루션·이스즈",
+            "en": "LGES / Isuzu",
+            "ja": "LGES・いすゞ"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 이스즈 전기차 배터리 공급계약 금액 약 3,806억 원 공개",
+            "en": "LG Energy Solution discloses about 380.6 billion won Isuzu EV battery supply deal",
+            "ja": "LGエナジーソリューション、いすゞ向けEV電池の供給契約額を約3,806億ウォンと開示"
+          },
+          "summary": {
+            "ko": "LG에너지솔루션은 17일 정정공시를 통해 일본 이스즈자동차와의 전기차 배터리 공급계약 금액을 3,805억 원대(매출 대비 1.5%)로 밝혔습니다. 2024년 공시 때 비밀유지를 이유로 가려 두었던 금액이며, 보도에 따르면 유보기한이 끝나 공개된 것입니다. 새 계약이 아니라 기존 계약의 금액 공개입니다.",
+            "en": "In a correction filing on Dec 17, LG Energy Solution disclosed the value of its EV battery supply contract with Japan's Isuzu Motors at about 380.5 billion won (1.5% of revenue). The amount had been withheld for confidentiality in the 2024 filing and was released as the withholding period ended, according to reports. It is the amount of an existing contract, not a new deal.",
+            "ja": "LGエナジーソリューションは17日の訂正開示で、日本のいすゞ自動車とのEV用電池供給契約の金額を3,805億ウォン台（売上高比1.5%）と明らかにしました。2024年の開示時には機密保持を理由に伏せられていた金額で、報道によると留保期限の満了で公開されました。新規契約ではなく、既存契約の金額公開です。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "파이낸스투데이",
+            "date": "2026-12-17",
+            "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408534"
+          },
+          "related": [
+            {
+              "name": "비건뉴스",
+              "url": "https://www.vegannews.co.kr/news/article.html?no=424497"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "일본 상용차 분야에서 LG에너지솔루션의 EV 배터리 공급 실적이 확인된 점은 참고할 만합니다.",
+              "en": "It confirms LGES's track record supplying EV batteries to a Japanese commercial-vehicle maker, which is useful context.",
+              "ja": "日本の商用車メーカー向けにLGESがEV電池を供給してきた実績が確認できた点は、参考になります。"
+            },
+            "cons": {
+              "ko": "기존 계약의 금액 공개라서 분리막 수요에 새로 미치는 영향은 거의 없을 것으로 보입니다.",
+              "en": "Because this only reveals the value of an existing contract, it is unlikely to change separator demand.",
+              "ja": "既存契約の金額公開にとどまるため、セパレータ需要への新たな影響はほとんどないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "catl-solid-state-line-tender-20261217",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 전고체 라인 입찰",
+            "en": "CATL solid-state line tender",
+            "ja": "CATL 全固体ライン入札"
+          },
+          "title": {
+            "ko": "CATL 전고체 생산라인 2.65억 위안 입찰 완료 보도…상하이 '15차 5개년' 에너지 계획도 전고체 언급",
+            "en": "Report: CATL completes 265 million yuan tender for all-solid-state line; Shanghai energy plan also names solid-state",
+            "ja": "CATLが全固体ラインの2.65億元入札を完了と報道、上海の「十五五」エネルギー計画も全固体に言及"
+          },
+          "summary": {
+            "ko": "홍콩 시나(Sina) 금융 페이지의 ETF 홍보 기사에 CATL이 16일 기준 약 2.65억 위안 규모의 전고체 생산라인 입찰을 마쳤다는 제목이 실렸습니다. 같은 매체는 상하이의 '15차 5개년' 에너지 계획이 전고체 전지를 거론했다고도 전했습니다. 두 건 모두 제목 수준의 정보라 회사 공식 발표는 확인되지 않았고, 라인 규모·시기 등은 알 수 없습니다.",
+            "en": "A promotional ETF item on Hong Kong's Sina finance portal carried a headline saying CATL completed a tender of about 265 million yuan for an all-solid-state production line (as of Dec 16). The same page said Shanghai's 15th Five-Year energy plan names solid-state batteries. Both are headline-level items; no official CATL announcement was found, and line size and timing are unknown.",
+            "ja": "香港・新浪の金融ページにあるETF紹介記事で、CATLが16日時点で約2.65億元の全固体電池生産ラインの入札を終えたという見出しが載りました。同ページは、上海の「十五五」エネルギー計画が全固体電池に触れたとも伝えています。いずれも見出しレベルの情報で、CATLの公式発表は確認できておらず、ラインの規模や時期は不明です。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "新浪香港 (Sina Hong Kong)",
+            "date": "2026-12-17",
+            "url": "https://portal.sina.com.hk/finance/sina/2026/12/17/2018353/%E4%B8%8A%E6%B5%B7%E5%8D%81%E4%BA%94%E4%BA%94%E8%83%BD%E6%BA%90%E8%A6%8F%E5%8A%83%E9%BB%9E%E5%90%8D%E5%9B%BA%E6%85%8B%E9%9B%BB%E6%B1%A0%EF%BC%81%E5%89%B5%E6%A5%AD%E6%9D%BF%E9%9B%BB/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 전지가 상용화되기까지는 시간이 걸릴 수 있어, 당분간은 액체 전해질 기반 리튬이온 전지와 분리막이 시장의 중심에 남을 가능성이 있습니다.",
+              "en": "Solid-state batteries may still take time to reach the market, so liquid-electrolyte lithium-ion cells and their separators could stay central for now.",
+              "ja": "全固体電池の実用化にはなお時間がかかる可能性があり、当面は液体電解質のリチウムイオン電池とセパレータが市場の中心に残るかもしれません。"
+            },
+            "cons": {
+              "ko": "세계 1위 셀 업체가 전고체 설비 투자에 움직이는 것으로 전해지면 장기적으로 분리막 수요가 줄 가능성에 대한 우려가 커질 수 있습니다. 다만 방식에 따라 분리막이 계속 쓰일 수도 있습니다.",
+              "en": "If the top cell maker is indeed moving on solid-state equipment, long-term worries about lower separator demand could grow, though some designs may still use separators.",
+              "ja": "世界最大手のセル企業が全固体の設備投資に動いていると見られれば、長期的にセパレータ需要が減る懸念が強まる可能性があります。ただし方式によってはセパレータが使われ続ける場合もあります。"
+            }
+          }
+        },
+        {
+          "id": "catl-chocolate-swap-battery-20261217",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL 30# 초콜릿 배터리",
+            "en": "CATL 30# Chocolate battery",
+            "ja": "CATL 30#チョコ電池"
+          },
+          "title": {
+            "ko": "CATL, 용량 100kWh급 교환식 '30# 초콜릿' 배터리 공개 보도",
+            "en": "CATL reportedly unveils 100 kWh 30# Chocolate swappable battery",
+            "ja": "CATL、容量100kWhの交換式「30#チョコ」電池を発表と報道"
+          },
+          "summary": {
+            "ko": "배터리 전문 매체 Battery Industry가 17일 CATL이 100kWh 용량의 교환식 '30# 초콜릿' 배터리를 공개했다는 소식을 제목으로 전했습니다. 확인한 것은 제목 수준이라 대상 차종, 셀 화학 조성, 출시 일정은 알 수 없습니다. 앞서 보도된 창안자동차와의 교환식 MOU와의 관련 여부도 확인되지 않았습니다.",
+            "en": "Trade site Battery Industry listed a Dec 17 headline saying CATL unveiled a swappable '30# Chocolate' battery with 100 kWh capacity. I could only verify the headline, so target vehicles, cell chemistry and launch timing are unknown. Any link to the earlier CATL–Changan swapping MOU is not confirmed.",
+            "ja": "電池専門メディアのBattery Industryが17日、CATLが容量100kWhの交換式「30#チョコ」電池を発表したとの見出しを掲載しました。確認できたのは見出しのみで、対象車種、セルの化学系、発売時期は不明です。先に報じられた長安汽車との交換式MOUとの関係も確認できていません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Battery Industry (batteryindustry.net)",
+            "date": "2026-12-17",
+            "url": "https://batteryindustry.net/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "교환식 배터리가 보급되면 규격 팩 단위의 대량 생산이 늘어, 셀 수요와 함께 분리막 수요에도 간접적으로 도움이 될 가능성이 있습니다.",
+              "en": "If swappable packs spread, standardized pack volumes could grow, which may indirectly support cell and separator demand.",
+              "ja": "交換式電池が普及すれば規格化されたパックの量産が増え、セル需要とともにセパレータ需要も間接的に支えられる可能性があります。"
+            },
+            "cons": {
+              "ko": "세부 사양이 확인되지 않아 분리막에 대한 직접적인 영향은 판단하기 어렵습니다.",
+              "en": "Without confirmed specs, the direct impact on separators is hard to judge.",
+              "ja": "詳細な仕様が確認できていないため、セパレータへの直接的な影響は判断できません。"
+            }
+          }
+        },
+        {
+          "id": "cheongju-battery-strategy-20261217",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "청주시 이차전지 전략",
+            "en": "Cheongju battery strategy",
+            "ja": "清州市の二次電池戦略"
+          },
+          "title": {
+            "ko": "청주시, 이차전지 중장기 육성 전략 수립…33개 사업에 3,309억 원",
+            "en": "Cheongju city sets mid-to-long-term battery strategy: 33 projects, 330.9 billion won",
+            "ja": "清州市が二次電池の中長期育成戦略を策定、33事業に3,309億ウォン"
+          },
+          "summary": {
+            "ko": "충북 청주시는 17일 보고회를 열고 이차전지 중장기 육성 전략을 마련했다고 밝혔습니다. 33개 세부사업에 3,309억 원을 투입할 계획이며, 전기차 성장 둔화와 기술 경쟁 심화, ESS·피지컬 AI·미래 모빌리티 등 새 수요에 대응하는 것이 목적입니다. 계획 단계의 내용이며 실제 집행은 예산 확보 등에 달려 있습니다.",
+            "en": "Cheongju city in North Chungcheong held a briefing on Dec 17 and presented a mid-to-long-term battery strategy. It plans to put 330.9 billion won into 33 projects, aiming to respond to slower EV growth, tougher technology competition and new demand from ESS, physical AI and future mobility. This is a plan; actual spending depends on budgets and other steps.",
+            "ja": "忠清北道の清州市は17日に報告会を開き、二次電池の中長期育成戦略をまとめたと明らかにしました。33の事業に3,309億ウォンを投じる計画で、EV成長の鈍化や技術競争の激化、ESS・フィジカルAI・次世代モビリティなど新たな需要への対応が狙いです。計画段階の内容であり、実際の執行は予算の確保などに左右されます。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "아시아뉴스통신",
+            "date": "2026-12-17",
+            "url": "https://www.anewsa.com/detail.php?number=3229536"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "한국 오창 일대의 소재·평가 인프라 확충은 국내 배터리 소재 생태계를 지원할 수 있습니다.",
+              "en": "Stronger materials and testing infrastructure around Ochang could support Korea's battery materials ecosystem.",
+              "ja": "梧倉（オチャン）周辺の素材・評価インフラが強化されれば、韓国の電池素材エコシステムの支えになる可能性があります。"
+            },
+            "cons": {
+              "ko": "지자체 계획 단계의 소식이라 분리막 사업에 직접 미치는 영향은 제한적입니다.",
+              "en": "As a local-government plan, its direct effect on the separator business is limited.",
+              "ja": "自治体の計画段階の話であり、セパレータ事業への直接的な影響は限定的です。"
+            }
+          }
+        },
+        {
+          "id": "ota-ward-battery-collection-20261216",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "오타구 충전식 전지 회수",
+            "en": "Ota Ward battery collection",
+            "ja": "大田区 充電式電池回収"
+          },
+          "title": {
+            "ko": "도쿄 오타구, 부풀어 오른 전지 내장 제품도 12월 1일부터 회수",
+            "en": "Tokyo's Ota Ward adds swollen battery-containing products to collection from Dec 1",
+            "ja": "東京都大田区、膨張した電池内蔵製品も12月1日から回収対象に"
+          },
+          "summary": {
+            "ko": "도쿄도 오타구는 2026년 12월 1일부터 소형 충전식 전지가 부풀어 오른 내장 제품을 새로 회수 대상에 추가했습니다. 구는 5월부터 관내 20곳의 전용 회수함에서 리튬이온 전지 등 충전식 전지와 모바일 배터리를 모으고 있습니다. 보도는 구의 보도자료를 바탕으로 한 것입니다.",
+            "en": "From Dec 1, 2026, Tokyo's Ota Ward added products with swollen built-in small rechargeable batteries to its collection. Since May the ward has used dedicated boxes at 20 sites to collect rechargeable batteries, including lithium-ion ones, and mobile batteries. The report is based on the ward's press release.",
+            "ja": "東京都大田区は2026年12月1日から、小型充電式電池が膨張した内蔵製品を新たに回収対象に加えました。区は5月から区内20カ所の専用回収ボックスで、リチウムイオン電池などの充電式電池やモバイルバッテリーを回収しています。記事は区のプレスリリースに基づいています。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "ゴガイネット（大田区発表の報道）",
+            "date": "2026-12-16",
+            "url": "https://otaku.goguynet.jp/2026/12/16/gomikaisyu/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "일본 내 사용 후 전지의 회수 체계가 넓어지는 것은 장기적으로 리사이클 기반 형성에 도움이 될 수 있습니다.",
+              "en": "A wider collection system for used batteries in Japan could help build a recycling base over time.",
+              "ja": "国内で使用済み電池の回収体制が広がることは、長期的にリサイクル基盤づくりに役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "소형 전지 회수 확대 소식이라 분리막 사업에 직접 미치는 영향은 거의 없습니다.",
+              "en": "This concerns small-battery collection, so the direct impact on the separator business is minimal.",
+              "ja": "小型電池の回収拡大の話であり、セパレータ事業への直接的な影響はほとんどありません。"
+            }
+          }
+        }
+      ],
+      "edition": 45
+    },
+    {
       "date": "2026-12-17",
       "title": {
         "ko": "EU, 한국산 배터리 우대 제외 추진, 중국 11월 배터리 장착량 100GWh 돌파, CATL 전고체 특허 7건 공개",
