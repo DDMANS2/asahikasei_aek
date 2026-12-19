@@ -1,6 +1,299 @@
 {
   "issues": [
     {
+      "date": "2026-12-19",
+      "title": {
+        "ko": "삼성SDI 타타대우 전기트럭 배터리 공급, 포스코퓨처엠 4,200억 음극재 수주, 중국 전고체 안전 국가표준 제정 착수",
+        "en": "Samsung SDI supplies Tata Daewoo e-truck, POSCO Future M wins 420 billion won anode deal, China drafts solid-state safety standard",
+        "ja": "サムスンSDIがタタ大宇の電動トラックに供給、ポスコフューチャーエムが負極材4,200億ウォン受注、中国が全固体電池の安全国家規格づくりに着手"
+      },
+      "summary": {
+        "ko": "삼성SDI가 타타대우모빌리티의 중형 전기트럭에 원통형 배터리를 공급한다고 밝혔고, 포스코퓨처엠은 4,200억 원 규모의 음극재 장기 공급계약을 발표했습니다. 중국에서는 전고체 전지 안전 국가표준 제정이 시작되어 관련 주가가 반등했다고 보도되었습니다.",
+        "en": "Samsung SDI said it will supply cylindrical cells for Tata Daewoo's medium-duty electric truck, and POSCO Future M announced a 420 billion won long-term anode supply deal. In China, work has started on a national safety standard for solid-state batteries, and related shares reportedly rebounded.",
+        "ja": "サムスンSDIがタタ大宇モビリティの中型電動トラックに円筒形電池を供給すると発表し、ポスコフューチャーエムは4,200億ウォン規模の負極材長期供給契約を発表しました。中国では全固体電池の安全国家規格の策定が始まり、関連株が反発したと報じられています。"
+      },
+      "highlights": {
+        "ko": [
+          "삼성SDI, 타타대우 전기트럭 '기쎈'에 21700 NCA 원통형 배터리 공급(회사 측 발표)",
+          "포스코퓨처엠, 글로벌 배터리 기업과 4,200억 원 음극재 장기 공급계약(회사 측 발표, 고객사 비공개)",
+          "중국, 전고체 전지 안전 국가표준 제정 착수…2027년 양산 일정 앞두고 관련주 반등 보도"
+        ],
+        "en": [
+          "Samsung SDI to supply 21700 NCA cylindrical cells for Tata Daewoo's 'GIXEN' e-truck (company announcement)",
+          "POSCO Future M signs a 420 billion won long-term anode deal with an undisclosed global battery maker (company announcement)",
+          "China starts drafting a national safety standard for solid-state batteries; related shares reportedly bounce ahead of 2027 production targets"
+        ],
+        "ja": [
+          "サムスンSDI、タタ大宇の電動トラック「GIXEN」に21700 NCA円筒形電池を供給（同社発表）",
+          "ポスコフューチャーエム、グローバル電池メーカーと4,200億ウォンの負極材長期供給契約（同社発表、顧客名は非公表）",
+          "中国が全固体電池の安全国家規格の策定に着手、2027年の量産計画を前に関連株が反発と報道"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "21700 원통형 배터리",
+          "en": "21700 cylindrical cell",
+          "ja": "21700円筒形電池"
+        },
+        "desc": {
+          "ko": "지름 21mm, 높이 70mm의 원통형 배터리 규격으로, 에너지밀도가 높고 출력이 좋은 것이 특징입니다. 전기차와 전기트럭 등에 쓰이며, 안에는 양극과 음극을 분리하는 분리막이 들어갑니다.",
+          "en": "This is a cylindrical battery format that is 21 mm wide and 70 mm tall. It is known for high energy density and good power output, and it is used in EVs and electric trucks. Inside, a separator keeps the positive and negative electrodes apart.",
+          "ja": "直径21mm、高さ70mmの円筒形電池の規格で、エネルギー密度が高く出力に優れるのが特徴です。電気自動車や電動トラックなどに使われ、内部には正極と負極を隔てるセパレータが入っています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "samsung-sdi-tata-daewoo-gixen-20261218",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "삼성SDI·타타대우",
+            "en": "Samsung SDI / Tata Daewoo",
+            "ja": "サムスンSDI／タタ大宇"
+          },
+          "title": {
+            "ko": "삼성SDI, 타타대우 중형 전기트럭 '기쎈'에 원통형 배터리 공급",
+            "en": "Samsung SDI to supply cylindrical batteries for Tata Daewoo's GIXEN electric truck",
+            "ja": "サムスンSDI、タタ大宇の中型電動トラック「GIXEN」に円筒形電池を供給"
+          },
+          "summary": {
+            "ko": "삼성SDI는 18일 타타대우모빌리티의 중형 전기트럭 '기쎈'에 21700 규격 NCA 삼원계 원통형 배터리를 공급한다고 밝혔습니다. 기쎈은 배터리 용량이 약 152kWh와 229kWh인 두 가지 모델로 나뉩니다. 삼성SDI는 NCA 배터리 탑재 모델이 기존 LFP 모델보다 높은 국고보조금을 받을 수 있을 것으로 기대한다고 설명했습니다. 일부 매체는 기존에 쓰이던 중국 BYD 제품을 대체한 것이라고 보도했습니다.",
+            "en": "On the 18th, Samsung SDI said it will supply 21700-format NCA cylindrical cells for Tata Daewoo Mobility's medium-duty electric truck, the GIXEN. The truck comes in two versions, with battery capacities of about 152 kWh and 229 kWh. Samsung SDI said the NCA version could qualify for a higher government subsidy than the earlier LFP model. Some media reports say the cells replace products from China's BYD.",
+            "ja": "サムスンSDIは18日、タタ大宇モビリティの中型電動トラック「GIXEN」に、21700規格のNCA系円筒形電池を供給すると発表しました。GIXENは電池容量が約152kWhと229kWhの2モデルです。サムスンSDIは、NCA電池搭載モデルが従来のLFPモデルより高い国の補助金を受けられると期待していると説明しました。一部メディアは、これまで使われていた中国BYD製品を置き換えたものだと報じています。"
+          },
+          "background": {
+            "ko": "삼성SDI는 이미 볼보트럭에도 21700 원통형 배터리를 공급하고 있으며, 이번 건으로 국내 전기 상용차 시장까지 공급처를 넓혔습니다. 국내에서는 내년부터 국내 생산 전기차를 대상으로 한 국내생산세액공제 제도가 도입될 예정이라고 업계는 보고 있어, 전기 상용차 시장 성장 기대도 나옵니다. 삼성SDI는 니켈 함량 91%의 하이니켈 NCA 양극재와 실리콘 소재를 쓴 음극재로 고용량·급속충전을 구현했다고 밝혔습니다.",
+            "en": "Samsung SDI already supplies 21700 cylindrical cells to Volvo Trucks, and this deal widens its reach to the domestic electric commercial vehicle market. Industry observers expect a domestic production tax credit for EVs made in Korea to start next year, which adds to hopes for commercial EV growth. Samsung SDI says it uses a high-nickel NCA cathode with 91% nickel and a silicon-based anode to deliver high capacity and fast charging.",
+            "ja": "サムスンSDIはすでにボルボ・トラックにも21700円筒形電池を供給しており、今回の案件で韓国国内の電動商用車市場にも供給先を広げます。韓国では来年から国内生産の電気自動車を対象とした国内生産税額控除が導入される見通しと業界は見ており、電動商用車市場の成長期待も出ています。サムスンSDIは、ニッケル含有量91%のハイニッケルNCA正極材とシリコン系の負極材で、高容量と急速充電を実現したと説明しています。"
+          },
+          "companies": [
+            "samsungsdi",
+            "byd"
+          ],
+          "materials": [
+            "cathode",
+            "anode"
+          ],
+          "source": {
+            "name": "헤럴드경제",
+            "date": "2026-12-18",
+            "url": "https://biz.heraldcorp.com/article/10974071"
+          },
+          "related": [
+            {
+              "name": "비즈니스포스트",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454842"
+            },
+            {
+              "name": "SEN 서울경제TV",
+              "url": "https://www.sentv.co.kr/article/view/sentv202612180088"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전기 상용차용 원통형 셀 공급처가 늘면 셀 생산량과 함께 분리막 수요도 늘어날 수 있습니다. 고에너지밀도 셀은 얇고 내열성이 높은 분리막 수요와도 맞닿아 있습니다.",
+              "en": "More supply of cylindrical cells for commercial EVs could lift cell output and, with it, separator demand. High-energy-density cells also tend to call for thin, heat-resistant separators.",
+              "ja": "電動商用車向けの円筒形セルの供給先が増えれば、セルの生産量とともにセパレータ需要も増える可能性があります。高エネルギー密度セルは、薄くて耐熱性の高いセパレータの需要とも結びつきます。"
+            },
+            "cons": {
+              "ko": "이번 발표는 트럭 한 차종 대상이라 물량 규모가 공개되지 않았고, 아사히카세이 제품이 사용되는지도 기사로는 알 수 없습니다. 보조금 정책 변화에 따라 NCA·LFP 간 선택이 바뀌면 수요 구조가 달라질 수 있습니다.",
+              "en": "The deal covers one truck model and no volume was disclosed, and the articles do not say whether Asahi Kasei separators are used. If subsidy rules shift the choice between NCA and LFP, the demand mix could change.",
+              "ja": "今回はトラック1車種が対象で数量は公表されておらず、旭化成の製品が使われるかも記事からは分かりません。補助金制度の変更でNCAとLFPの選択が変われば、需要の構成が変わる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "poscofm-anode-420b-won-20261218",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "포스코퓨처엠",
+            "en": "POSCO Future M",
+            "ja": "ポスコフューチャーエム"
+          },
+          "title": {
+            "ko": "포스코퓨처엠, 4,200억 원 규모 음극재 장기 공급계약",
+            "en": "POSCO Future M signs 420 billion won long-term anode supply deal",
+            "ja": "ポスコフューチャーエム、4,200億ウォン規模の負極材長期供給契約"
+          },
+          "summary": {
+            "ko": "포스코퓨처엠은 18일 글로벌 배터리 기업과 4,200억 원 규모의 음극재 장기 공급계약을 맺었다고 밝혔습니다. 고객사와 계약 기간은 공개되지 않았습니다. 회사는 원료 조달부터 완제품까지 공급망을 자체적으로 갖춘 점이 수주에 도움이 됐다고 설명했습니다. 베트남 생산공장은 아직 추진 중인 계획입니다.",
+            "en": "On the 18th, POSCO Future M said it signed a long-term anode supply contract worth 420 billion won with a global battery maker. The customer and contract period were not disclosed. The company said its in-house supply chain, from raw materials to finished products, helped it win the order. A plant in Vietnam is still only a plan under way.",
+            "ja": "ポスコフューチャーエムは18日、グローバル電池メーカーと4,200億ウォン規模の負極材長期供給契約を結んだと発表しました。顧客名と契約期間は公表されていません。同社は、原料調達から完成品までの供給網を自社で整えている点が受注に有利に働いたと説明しています。ベトナムの生産工場は現時点では推進中の計画です。"
+          },
+          "companies": [
+            "poscofm"
+          ],
+          "materials": [
+            "anode"
+          ],
+          "source": {
+            "name": "ZDNet Korea",
+            "date": "2026-12-18",
+            "url": "https://zdnet.co.kr/view/?no=20261218181738"
+          },
+          "related": [
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261218180237623"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미국의 금지외국기관 요건과 유럽 규제로 중국산 소재를 피하려는 움직임이 커지고 있어, 비중국 공급망 기반 셀 생산이 늘면 분리막 수요에도 간접적으로 도움이 될 수 있습니다.",
+              "en": "With US prohibited-foreign-entity rules and EU measures pushing buyers away from Chinese materials, growth in non-China cell production could indirectly support separator demand.",
+              "ja": "米国の禁止外国事業体（PFE）要件や欧州の規制で中国産素材を避ける動きが強まっており、中国以外の供給網によるセル生産が増えれば、セパレータ需要にも間接的に追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "음극재 계약이라 분리막과의 직접 관련은 작습니다. 공급망 탈중국 압력은 분리막에도 같은 방식으로 적용될 수 있어 조달 조건 변화에 주의가 필요합니다.",
+              "en": "This is an anode deal, so the direct link to separators is small. The same pressure to move away from Chinese supply chains may apply to separators too, so changing sourcing conditions are worth watching.",
+              "ja": "負極材の契約であり、セパレータとの直接的な関係は小さいです。脱中国の供給網圧力はセパレータにも同様に及ぶ可能性があり、調達条件の変化には注意が必要です。"
+            }
+          }
+        },
+        {
+          "id": "china-solid-state-safety-standard-20261218",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "중국 전고체 안전표준",
+            "en": "China solid-state standard",
+            "ja": "中国の全固体規格"
+          },
+          "title": {
+            "ko": "중국, 전고체 전지 안전 국가표준 제정 착수…관련주 반등",
+            "en": "China starts drafting national safety standard for solid-state batteries; shares bounce",
+            "ja": "中国、全固体電池の安全国家規格の策定に着手、関連株が反発"
+          },
+          "summary": {
+            "ko": "중국이 전고체 리튬이온 배터리와 팩의 안전 기술 요건을 다루는 권고 국가표준 제정을 시작했고, 이를 계기로 중국 전고체 관련주가 올해의 부진을 딛고 반등했다고 보도되었습니다. 12월 10일 베이징에서 착수 회의가 열렸고 CATL과 BYD 등이 참석해 못 관통 시험 등 평가 기준을 논의한 것으로 전해졌습니다. 표준은 아직 초안 작성 단계이며 확정된 것이 아닙니다.",
+            "en": "China has begun drafting a recommended national standard for the safety of solid-state lithium-ion batteries and packs, and Chinese solid-state-related shares reportedly bounced after a weak year. A kickoff meeting was held in Beijing on December 10, with CATL, BYD and others reportedly discussing test criteria such as nail penetration. The standard is still at the drafting stage and is not final.",
+            "ja": "中国が全固体リチウムイオン電池とパックの安全技術要件に関する推奨国家規格の策定を始め、これを受けて中国の全固体関連株が今年の低迷から反発したと報じられました。12月10日に北京でキックオフ会議が開かれ、CATLやBYDなどが参加して釘刺し試験などの評価基準を議論したと伝えられています。規格はまだ草案作成段階で、確定ではありません。"
+          },
+          "companies": [
+            "catl",
+            "byd"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "bne IntelliNews",
+            "date": "2026-12-18",
+            "url": "https://www.intellinews.com/chinas-solid-state-battery-stocks-bounce-on-safety-rules-after-a-bruising-2026/"
+          },
+          "related": [
+            {
+              "name": "SMM(상하이 금속시장)",
+              "url": "https://news.metal.com/newscontent/NNSWFTJYFMNE64K3WLTCLNJWJDQ2XITYTW5PGWY-battery-china-kicks-off-national-safety-standard-for-solid-state-lithium-batteries"
+            },
+            {
+              "name": "BigGo Finance",
+              "url": "https://finance.biggo.com/news/ea89dd52-2dd1-4358-8502-608549ffe74c"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "평가 기준이 정해지면 반고체 등 액체를 일부 쓰는 설계를 포함해 전지 안전 요구가 높아질 수 있고, 내열·안전성이 높은 분리막의 가치가 부각될 가능성이 있습니다. 다만 표준의 적용 범위는 아직 확정되지 않았습니다.",
+              "en": "Clear test criteria could raise safety expectations across designs, including those that still use some liquid, and may highlight the value of heat-resistant, safe separators. The scope of the standard is not yet settled.",
+              "ja": "評価基準が定まれば、液体を一部使う設計を含めて電池の安全要求が高まり、耐熱性・安全性に優れたセパレータの価値が注目される可能性があります。ただし規格の適用範囲はまだ確定していません。"
+            },
+            "cons": {
+              "ko": "표준 정비는 전고체 상용화를 뒷받침하는 움직임으로, 장기적으로 전고체가 확산되면 분리막이 필요 없거나 줄어드는 전지가 늘 수 있습니다. 다만 양산 시기와 규모는 불확실합니다.",
+              "en": "Standards support the push toward commercial solid-state cells. If they spread over the long term, more batteries could need fewer or no separators, though timing and scale remain uncertain.",
+              "ja": "規格整備は全固体の商用化を後押しする動きで、長期的に全固体が普及すればセパレータが不要または少なくなる電池が増える可能性があります。ただし量産の時期や規模は不透明です。"
+            }
+          }
+        },
+        {
+          "id": "lges-ess-north-america-20261218",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, ESS 확대로 실적 개선…북미 ESS 물량 2028년까지 대부분 확정 평가",
+            "en": "LG Energy Solution's earnings recover on ESS; most North American ESS volume through 2028 reportedly secured",
+            "ja": "LGエナジーソリューション、ESS拡大で業績改善、北米ESS物量は2028年までほぼ確保と評価"
+          },
+          "summary": {
+            "ko": "머니투데이방송은 18일 LG에너지솔루션이 ESS(에너지저장장치)에 힘입어 실적이 개선되고 있다고 보도했습니다. 보도에 따르면 올해 3분기 매출은 9조 6,434억 원, 영업이익은 7,560억 원이었습니다. 업계에서는 북미 ESS 공급 물량의 대부분이 2028년까지 확정된 것으로 평가합니다. 회사 측은 선택과 집중 전략으로 한정된 자원을 효율적으로 쓰겠다고 밝혔습니다.",
+            "en": "On the 18th, MTN reported that LG Energy Solution's earnings are improving thanks to energy storage systems (ESS). According to the report, third-quarter revenue was 9.6434 trillion won and operating profit was 756 billion won. Industry observers see most of its North American ESS supply volume through 2028 as secured. The company said it will focus its limited resources through a strategy of selection and concentration.",
+            "ja": "MTN（머니투데이방송）は18日、LGエナジーソリューションがESS（定置型蓄電システム）の追い風で業績が改善していると報じました。報道によると、今年第3四半期の売上高は9兆6,434億ウォン、営業利益は7,560億ウォンでした。業界では、北米ESSの供給量の大半が2028年までに確定したと見ています。会社側は、選択と集中の戦略で限られた経営資源を効率的に使うと述べています。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "머니투데이방송(MTN)",
+            "date": "2026-12-18",
+            "url": "https://news.mtn.co.kr/article/2026121817035869666"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS용 셀 수요가 중장기로 확보되면 셀 생산량이 늘어 분리막 수요를 떠받칠 수 있습니다. ESS 확대는 전기차 수요 둔화를 보완하는 요인이 될 수 있습니다.",
+              "en": "If ESS cell demand is secured over the medium term, cell output could grow and support separator demand. ESS growth may help offset slower EV demand.",
+              "ja": "ESS向けセル需要が中長期で確保されれば、セルの生産量が増えてセパレータ需要を支える可能性があります。ESSの拡大は、EV需要の減速を補う要因にもなり得ます。"
+            },
+            "cons": {
+              "ko": "ESS 시장은 중국 업체와의 가격 경쟁이 강한 분야로 알려져 있어 소재 가격 인하 압력으로 이어질 수 있습니다. 기사의 실적 수치는 이미 발표된 3분기 결과를 정리한 것이어서 새로운 수요 신호는 제한적입니다.",
+              "en": "The ESS market is known for strong price competition with Chinese makers, which could mean pressure on material prices. The figures are a recap of already announced Q3 results, so the new demand signal is limited.",
+              "ja": "ESS市場は中国メーカーとの価格競争が激しい分野として知られ、素材価格への引き下げ圧力につながる可能性があります。記事の業績数値は発表済みの第3四半期結果の整理であり、新たな需要シグナルは限定的です。"
+            }
+          }
+        },
+        {
+          "id": "woodbridge-chattanooga-bmw-20261217",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "우드브리지(BMW 납품)",
+            "en": "Woodbridge (BMW supplier)",
+            "ja": "ウッドブリッジ（BMW向け）"
+          },
+          "title": {
+            "ko": "우드브리지, 테네시주 채터누가에 BMW용 배터리 지지 부품 공장 2027년 봄 가동 예정",
+            "en": "Woodbridge plans Chattanooga plant for BMW battery support parts, opening spring 2027",
+            "ja": "ウッドブリッジ、テネシー州チャタヌーガにBMW向け電池支持部品工場、2027年春稼働予定"
+          },
+          "summary": {
+            "ko": "부품업체 우드브리지가 2027년 봄 테네시주 채터누가에 신공장을 열 계획이라고 현지 매체가 17일 보도했습니다. 이 공장은 BMW의 사우스캐롤라이나 우드러프 신공장에 고전압 배터리 지지 구조물을 공급하며, 소재는 발포 폴리프로필렌(EPP) 입자 폼입니다. 아직 가동 전의 계획 단계입니다.",
+            "en": "A local news outlet reported on the 17th that supplier Woodbridge plans to open a new plant in Chattanooga, Tennessee, in spring 2027. The plant will supply high-voltage battery support structures to BMW's new Woodruff plant in South Carolina, made from expanded polypropylene (EPP) particle foam. It is still a plan and not yet operating.",
+            "ja": "部品メーカーのウッドブリッジが2027年春にテネシー州チャタヌーガで新工場を開く計画だと、地元メディアが17日に報じました。この工場は、BMWのサウスカロライナ州ウッドラフの新工場に、発泡ポリプロピレン（EPP）ビーズフォーム製の高電圧電池用支持構造部品を供給します。まだ稼働前の計画段階です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "NewsChannel 9 (WTVC)",
+            "date": "2026-12-17",
+            "url": "https://newschannel9.com/news/local/woodbridge-officials-announce-chattanooga-battery-component-plant-opening-in-spring-2027"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "배터리 팩 지지 부품 공장 소식으로 분리막 사업에 직접적인 영향은 거의 없지만, 미국 내 EV 생산 확대의 간접 신호로 볼 수 있습니다.",
+              "en": "This is about battery pack support parts and has little direct effect on the separator business, though it is a mild indirect sign of EV production growth in the US.",
+              "ja": "電池パックの支持部品工場のニュースで、セパレータ事業への直接的な影響はほとんどありませんが、米国でのEV生産拡大を示す間接的なシグナルとは言えます。"
+            },
+            "cons": {
+              "ko": "분리막 사업에 직접적인 불리한 요소는 보이지 않습니다.",
+              "en": "No direct negative factor for the separator business is visible.",
+              "ja": "セパレータ事業にとって直接的な不利な要素は見当たりません。"
+            }
+          }
+        }
+      ],
+      "edition": 46
+    },
+    {
       "date": "2026-12-18",
       "title": {
         "ko": "BYD 베트남 배터리 공장 개소, LG에너지솔루션 이스즈 계약 금액 공개, CATL 전고체 라인 입찰 보도",
