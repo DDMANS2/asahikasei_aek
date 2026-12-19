@@ -1,6 +1,224 @@
 {
   "issues": [
     {
+      "date": "2026-12-20",
+      "title": {
+        "ko": "EU 순환경제법안의 블랙매스 기준, 중국 렘이 3GWh 반고체 전지 가동, 폐배터리 재사용 확산",
+        "en": "EU black mass rules in circular economy plan, China's Remei starts 3GWh solid-liquid cells, used EV batteries get a second life",
+        "ja": "EUの循環経済法案でブラックマス基準、中国レメイが3GWh半固体電池を生産開始、使用済みEV電池の再利用が拡大"
+      },
+      "summary": {
+        "ko": "유럽연합 집행위원회가 12월 15일 순환경제법안(Circular Economy Act)을 발표하며 배터리 블랙매스에 대한 폐기물 종료 기준을 도입할 계획을 밝혔습니다. 중국 섬서성 렘이는 연 3GWh 규모 고액 혼합형(반고체) 전지 라인을 가동했고, 미국에서는 폐전기차 배터리를 전력망용으로 재사용하는 움직임이 늘고 있습니다. 이번 조사에서는 확인 가능한 최근 소식이 제한적이어서 4건만 골랐습니다.",
+        "en": "On December 15 the European Commission unveiled a proposed Circular Economy Act that plans end-of-waste criteria for battery black mass. In China, Shaanxi Remei started a 3GWh solid-liquid hybrid battery line, and in the US more used EV batteries are being reused for the power grid. Verifiable recent news was limited in this search, so only four items are included.",
+        "ja": "欧州委員会は12月15日、循環経済法案(Circular Economy Act)を発表し、電池のブラックマスについて廃棄物終了基準を導入する計画を示しました。中国・陝西省のレメイは年産3GWdの固液混合(半固体)電池ラインを稼働させ、米国では使用済みEV電池を電力網向けに再利用する動きが広がっています。今回の調査で確認できた直近のニュースは限られたため、4件のみを掲載しています。"
+      },
+      "highlights": {
+        "ko": [
+          "EU가 순환경제법안에서 배터리 블랙매스 재활용·폐기물 종료 기준 도입 방침을 밝혔습니다(제안 단계).",
+          "중국 렘이가 연 3GWh 고액 혼합형 전지 프로젝트 생산에 들어갔다고 보도됐습니다.",
+          "미국에서 폐전기차 배터리를 전력망 저장용으로 재사용하는 사례가 늘고 있습니다."
+        ],
+        "en": [
+          "The EU said it plans end-of-waste criteria for battery black mass in its proposed Circular Economy Act (proposal stage).",
+          "China's Remei reportedly started production at a 3GWh solid-liquid hybrid battery project.",
+          "Used EV batteries are increasingly being reused for grid storage in the US."
+        ],
+        "ja": [
+          "EUは循環経済法案で、電池のブラックマスに関する廃棄物終了基準を導入する方針を示しました(提案段階)。",
+          "中国のレメイが年産3GWhの固液混合電池プロジェクトで生産を開始したと報じられました。",
+          "米国で、使用済みEV電池を電力網の蓄電用に再利用する事例が増えています。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "블랙매스",
+          "en": "Black mass",
+          "ja": "ブラックマス"
+        },
+        "desc": {
+          "ko": "폐배터리를 잘게 부순 뒤 얻는 검은 분말로, 양극·음극 소재에 들어 있던 니켈·코발트·리튬 등 금속이 섞여 있습니다. 이 분말에서 금속을 다시 뽑아 새 배터리 소재로 쓰기 때문에 재활용의 핵심 중간 원료입니다.",
+          "en": "Black mass is the dark powder left after used batteries are shredded. It contains metals such as nickel, cobalt and lithium from the electrodes, and recyclers extract these metals to make new battery materials.",
+          "ja": "使用済み電池を細かく砕いて得られる黒い粉末で、電極材料に含まれていたニッケル、コバルト、リチウムなどの金属が混ざっています。ここから金属を取り出して新しい電池材料に使うため、リサイクルの重要な中間原料です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "eu-circular-economy-act-black-mass-20261220",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "EU 순환경제법안",
+            "en": "EU Circular Economy Act",
+            "ja": "EU循環経済法案"
+          },
+          "title": {
+            "ko": "EU, 순환경제법안에서 배터리 블랙매스 폐기물 종료 기준 도입 계획 밝혀",
+            "en": "EU plans end-of-waste criteria for battery black mass in proposed Circular Economy Act",
+            "ja": "EU、循環経済法案で電池ブラックマスの廃棄物終了基準を導入する計画"
+          },
+          "summary": {
+            "ko": "유럽연합 집행위원회는 12월 15일 폐기물 관련 법제 개편을 담은 순환경제법안을 제안하며, 배터리 블랙매스를 포함한 여러 제품에 대해 새로운 재활용·폐기물 종료 기준을 채택할 계획이라고 밝혔습니다. 배터리와 넷제로 기술 같은 전략 분야에서 중국 등 수입 원자재 의존을 줄이려는 취지입니다. 전자폐기물 회수를 늘려 약 28만 톤의 핵심 원자재를 확보할 수 있다는 것이 집행위 설명입니다. 아직 제안 단계이며 확정된 법은 아닙니다.",
+            "en": "On December 15 the European Commission proposed a Circular Economy Act that overhauls waste rules. It says it will adopt new recycling and end-of-waste criteria for several products, including black mass from batteries. The aim is to cut reliance on imported raw materials, largely from China, in strategic sectors such as batteries. The Commission says bringing more e-waste into recycling could unlock about 280,000 tonnes of critical raw materials. This is still a proposal, not final law.",
+            "ja": "欧州委員会は12月15日、廃棄物関連法制の見直しを含む循環経済法案を提案し、電池のブラックマスなど複数の製品について、新たなリサイクル・廃棄物終了基準を採用する計画だと明らかにしました。電池やネットゼロ技術などの戦略分野で、主に中国からの輸入原材料への依存を減らす狙いです。電子廃棄物の回収を増やすことで、約28万トンの重要原材料を確保できるというのが欧州委の説明です。まだ提案段階で、確定した法律ではありません。"
+          },
+          "background": {
+            "ko": "블랙매스는 폐배터리를 파쇄해 얻는 분말로, 금속을 회수하는 재활용의 핵심 원료입니다. 그동안 블랙매스는 국가별로 폐기물 취급이 달라 국경 간 이동과 재활용 사업에 걸림돌이 된다는 지적이 있었습니다. 이번 계획은 EU가 최근 핵심 원자재 프로젝트 46건을 선정한 데 이어 나온 공급망 자립 조치의 연장선입니다.",
+            "en": "Black mass is the powder from shredded batteries and a key feedstock for recovering metals. Differences in how countries treat it as waste have been seen as a hurdle for cross-border trade and recycling businesses. The plan follows the EU's recent selection of 46 projects to secure critical raw materials, as part of a broader supply-chain self-reliance push.",
+            "ja": "ブラックマスは使用済み電池を破砕して得られる粉末で、金属回収の中核となる原料です。国ごとに廃棄物としての扱いが異なることが、国境を越えた移動やリサイクル事業の障害になってきたとされます。今回の計画は、EUが最近重要原材料関連の46プロジェクトを選定したことに続く、サプライチェーン自立に向けた動きの一環です。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "Batteries International",
+            "date": "2026-12-18",
+            "url": "https://www.batteriesinternational.com/news/recycling-batteries-in-new-eu-scramle-for-raw-material/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "역내 리사이클 체계가 정비되면 회수 소재의 재사용이 늘어 배터리 생산 기반이 안정될 수 있고, 유럽 배터리 생산이 유지되는 것은 분리막 수요에도 간접적으로 도움이 될 수 있습니다.",
+              "en": "A clearer EU recycling framework could stabilize the regional battery supply base, which may indirectly support separator demand if European cell production holds up.",
+              "ja": "EU域内のリサイクル体制が整えば電池生産の基盤が安定し、欧州の電池生産が維持される限り、セパレータ需要にも間接的に追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막은 재활용 대상 금속이 아니어서 직접적인 이점은 작고, 역내 조달·재활용 규제가 강화되면 비유럽 소재 기업에는 추가 대응 부담이 될 수 있습니다.",
+              "en": "Separators are not a recovered metal, so direct benefit is small, and stricter EU-sourcing or recycling rules could add compliance costs for non-European material suppliers.",
+              "ja": "セパレータは回収対象の金属ではないため直接的なメリットは小さく、域内調達やリサイクル関連の規制が強まれば、欧州域外の材料メーカーには対応負担が増える可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "remei-3gwh-solid-liquid-line-20261220",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "렘이(섬서성)",
+            "en": "Shaanxi Remei",
+            "ja": "陝西レメイ"
+          },
+          "title": {
+            "ko": "중국 렘이, 연 3GWh 고액 혼합형 전지 프로젝트 가동",
+            "en": "China's Shaanxi Remei starts 3GWh solid-liquid hybrid battery project",
+            "ja": "中国・陝西レメイ、年産3GWhの固液混合電池プロジェクトが稼働"
+          },
+          "summary": {
+            "ko": "중국 상하이 금속시장(SMM)은 지방정부 웹사이트를 인용해, 섬서성 렘이의 연 3GWh 규모 고액 혼합형 리튬이온 전지 프로젝트가 완공돼 생산에 들어갔다고 12월 18일 보도했습니다. 계약에서 생산까지 1년이 걸리지 않았고, 황화물 복합 경로와 400Wh/kg 목표를 내세운다고 합니다. 다만 완전 전고체 전지 계획은 아직 불분명하다는 것이 SMM의 평가입니다.",
+            "en": "Shanghai Metals Market (SMM), citing a local government website, reported on December 18 that Shaanxi Remei's annual 3GWh solid-liquid hybrid lithium-ion battery project has been completed and put into production. It went from signing to production in under a year and targets 400Wh/kg using a sulphide composite route. SMM notes that Remei's plans for fully solid-state cells remain unclear.",
+            "ja": "上海金属網(SMM)は12月18日、地方政府のサイトを引用し、陝西レメイの年産3GWhの固液混合リチウムイオン電池プロジェクトが完成し生産に入ったと報じました。契約から1年足らずで生産に至り、硫化物複合方式と400Wh/kgの目標を掲げているとのことです。ただし、完全な全固体電池の計画はまだ不明だとSMMは指摘しています。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-18",
+            "url": "https://news.metal.com/newscontent/YUQNGCH4S53ZN5TQRFUWWKIH5CQTADY7AHFX2TI-3gwh-solid-liquid-battery-begins-production-remeis-solid-state-battery-plans-remain-unclear"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "고액 혼합형 전지는 액체 전해질을 일부 남기는 중간 단계이어서, 전환 초기에는 분리막 또는 이를 보완하는 소재가 계속 필요할 가능성이 있습니다.",
+              "en": "Solid-liquid hybrid cells keep some liquid electrolyte as an intermediate step, so separators or similar supporting materials may still be needed during the early transition.",
+              "ja": "固液混合電池は液体電解質を一部残す中間段階のため、移行初期にはセパレータやそれを補う材料が引き続き必要になる可能性があります。"
+            },
+            "cons": {
+              "ko": "고체 전해질 비중이 커질수록 분리막의 역할이 줄거나 설계가 바뀔 수 있고, 중국 업체의 차세대 전지 양산 확대는 장기적으로 분리막 사양 변화 압력이 될 수 있습니다. 다만 3GWh는 규모가 크지 않고 구체적 구조는 확인되지 않았습니다.",
+              "en": "As the solid electrolyte share grows, the separator's role could shrink or change, and Chinese next-gen production could pressure separator specs over time. That said, 3GWh is modest in scale and the cell structure was not detailed.",
+              "ja": "固体電解質の比率が高まるほどセパレータの役割が小さくなる、または設計が変わる可能性があり、中国勢の次世代電池の量産拡大は長期的に仕様変更の圧力となり得ます。ただし3GWhは規模が大きくなく、セルの具体的な構造は確認されていません。"
+            }
+          }
+        },
+        {
+          "id": "us-second-life-ev-batteries-grid-20261220",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "폐EV배터리 재사용",
+            "en": "Second-life EV batteries",
+            "ja": "EV電池の再利用"
+          },
+          "title": {
+            "ko": "미국, 폐전기차 배터리를 전력망 저장용으로 재사용하는 사례 증가",
+            "en": "Used EV batteries find new life on the US power grid",
+            "ja": "米国で使用済みEV電池を電力網の蓄電に再利用する動きが拡大"
+          },
+          "summary": {
+            "ko": "WBUR는 12월 17일 보도에서 미국에 약 700만 대가 운행 중인 전기차의 배터리가 수명이 다한 뒤에도 용량이 남아 있어 전력망 저장용으로 재사용되는 사례가 늘고 있다고 전했습니다. 캘리포니아 랭커스터의 B2U Storage Solutions는 차량에서 꺼낸 배터리를 그대로 연결해 며칠 안에 발전·저장에 투입할 수 있다고 설명했습니다. 웨이모는 시험 기준을 충족하는 배터리를 가능한 한 재사용하고, 최종 수명 후 재활용한다고 밝혔습니다.",
+            "en": "WBUR reported on December 17 that batteries from the roughly 7 million EVs on US roads often retain capacity at end of vehicle life, and reuse for grid storage is becoming more common. B2U Storage Solutions in Lancaster, California, says it can wire up a pulled battery as-is and send it out within days. Waymo says it tries to repurpose every battery that passes testing, then recycles it at true end of life.",
+            "ja": "WBURは12月17日、米国で走る約700万台のEVの電池は車両寿命後も容量が残ることが多く、電力網の蓄電に再利用する例が増えていると報じました。カリフォルニア州ランカスターのB2U Storage Solutionsは、車両から外した電池をそのまま接続し、数日で現地に送り出せると説明しています。ウェイモは試験基準を満たした電池をできる限り再利用し、最終的な寿命後にリサイクルするとしています。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "WBUR (via Connecticut Public)",
+            "date": "2026-12-17",
+            "url": "https://ctpublic.org/2026-12-17/used-electric-vehicle-batteries-find-new-life-powering-the-grid"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "재사용 배터리는 새 분리막을 직접 쓰지 않아 직접적인 이점은 크지 않지만, 재사용 시 안전성과 열화 관리에서 고품질 분리막의 가치가 다시 부각될 수 있습니다.",
+              "en": "Reused packs do not buy new separators directly, so the direct benefit is small, but safety and aging management in second-life use may highlight the value of high-quality separators.",
+              "ja": "再利用電池は新たにセパレータを購入するわけではないため直接のメリットは小さいものの、再利用時の安全性や劣化管理の面で高品質セパレータの価値が見直される可能性があります。"
+            },
+            "cons": {
+              "ko": "재사용 확대는 ESS용 신규 셀 수요 일부를 대체할 수 있어, 장기적으로 신규 분리막 수요를 일부 잠식할 가능성이 있습니다. 다만 현재 규모는 보도에서 확인되지 않았습니다.",
+              "en": "Wider reuse could displace some demand for new ESS cells, which may slightly dampen new separator demand over time. The current scale was not quantified in the report.",
+              "ja": "再利用が広がれば、ESS向け新品セルの需要の一部を代替し、長期的には新規セパレータ需要を多少押し下げる可能性があります。ただし現在の規模は報道では示されていません。"
+            }
+          }
+        },
+        {
+          "id": "factmr-separator-market-forecast-20261220",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "분리막 시장 전망",
+            "en": "Separator market forecast",
+            "ja": "セパレータ市場予測"
+          },
+          "title": {
+            "ko": "Fact.MR, 전지 분리막 시장 2036년 400억 달러 전망(조사업체 추정)",
+            "en": "Fact.MR projects battery separator market to reach US$40 billion by 2036 (research firm estimate)",
+            "ja": "Fact.MR、電池セパレータ市場は2036年に400億ドルへと予測(調査会社の推計)"
+          },
+          "summary": {
+            "ko": "시장조사업체 Fact.MR은 12월 17일 보도자료에서 세계 전지 분리막 시장이 2026년 114억 달러에서 2036년 400억 1천만 달러로, 연평균 13.4% 성장할 것으로 추정했습니다. 이는 기업 실적이 아니라 조사업체의 전망치이므로 가정에 따라 크게 달라질 수 있습니다.",
+            "en": "In a December 17 press release, market research firm Fact.MR estimated the global battery separator market at US$11.4 billion in 2026, growing 13.4% a year to US$40.01 billion by 2036. This is a research firm's forecast, not company results, and it depends heavily on assumptions.",
+            "ja": "市場調査会社Fact.MRは12月17日のプレスリリースで、世界の電池セパレータ市場が2026年の114億ドルから2036年には400億1,000万ドルへ、年平均13.4%で成長すると推計しました。企業の実績ではなく調査会社の予測であり、前提次第で大きく変わり得ます。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "OpenPR (Fact.MR press release)",
+            "date": "2026-12-17",
+            "url": "https://www.openpr.com/news/4718801/battery-separator-market-to-reach-us-40-01-billion-by-2036"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "조사업체 전망대로라면 분리막 시장 자체가 중장기적으로 크게 확대될 수 있어, 습식·건식 모두 수요 기반이 넓어질 가능성이 있습니다.",
+              "en": "If the forecast holds, the separator market itself could expand substantially, widening the demand base for both wet and dry separators.",
+              "ja": "予測どおりなら、セパレータ市場自体が中長期で大きく拡大し、湿式・乾式ともに需要の裾野が広がる可能性があります。"
+            },
+            "cons": {
+              "ko": "시장 확대는 경쟁사의 증설과 가격 경쟁도 함께 부를 수 있고, 이 수치는 외부 조사업체의 추정이라 신뢰도에 한계가 있습니다.",
+              "en": "A growing market can also attract capacity expansions and price competition from rivals, and the figures are an outside firm's estimate with limited reliability.",
+              "ja": "市場の拡大は競合の増設や価格競争も招き得ます。また、この数値は外部調査会社の推計であり、信頼性には限りがあります。"
+            }
+          }
+        }
+      ],
+      "edition": 47
+    },
+    {
       "date": "2026-12-19",
       "title": {
         "ko": "삼성SDI 타타대우 전기트럭 배터리 공급, 포스코퓨처엠 4,200억 음극재 수주, 중국 전고체 안전 국가표준 제정 착수",
