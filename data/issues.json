@@ -1,6 +1,321 @@
 {
   "issues": [
     {
+      "date": "2026-12-21",
+      "title": {
+        "ko": "CATL, 미 국방부 상대 소송 제기, UNIST 저압 전고체 음극 개발, 황화물 전해질 공급망 가동률 6%",
+        "en": "CATL sues the Pentagon, UNIST develops a low-pressure solid-state anode, sulfide electrolyte plants run at about 6%",
+        "ja": "CATLが米国防総省を提訴、UNISTが低圧型の全固体電池用負極を開発、硫化物系電解質の稼働率は約6%"
+      },
+      "summary": {
+        "ko": "세계 최대 배터리 업체 CATL이 미국 국방부의 '중국 군사기업' 지정에 불복해 소송을 냈습니다. 한국에서는 저압에서도 효율이 높은 전고체 음극 연구와 ESS 수주 기대를 다룬 증권사 보고서가 나왔고, 중국 황화물계 전해질 공급망은 아직 주문을 기다리는 상태라는 분석이 나왔습니다.",
+        "en": "CATL, the world's largest battery maker, has sued the US Department of Defense over its \"Chinese military company\" listing. In South Korea, researchers reported a solid-state anode that works well at low pressure, and a brokerage report discussed ESS orders. A Chinese analysis says the sulfide electrolyte supply chain is still waiting for orders.",
+        "ja": "世界最大の電池メーカーCATLが、米国防総省の「中国軍事企業」指定を不服として提訴しました。韓国では低い圧力でも効率が高い全固体電池用の負極研究と、ESS受注を論じた証券会社のレポートが出ました。中国の硫化物系電解質のサプライチェーンは、まだ注文待ちの状態だという分析も出ています。"
+      },
+      "highlights": {
+        "ko": [
+          "CATL이 12월 17일(현지시간) 미국 워싱턴 연방법원에 국방부 '중국 군사기업' 지정 취소 소송을 제기했습니다.",
+          "UNIST 연구팀이 낮은 압력에서도 충·방전 효율이 높은 전고체 전지용 실리콘계 복합 음극을 개발했다고 21일 밝혔습니다.",
+          "SMM 분석에 따르면 중국 황화물계 전해질 생산설비의 가동률은 약 6%로, 전고체 양산은 아직 초기 단계입니다."
+        ],
+        "en": [
+          "On Dec. 17 (US time), CATL filed a suit in a Washington federal court to overturn its Pentagon \"Chinese military company\" listing.",
+          "On Dec. 21, UNIST said its team developed a silicon-based composite anode for solid-state batteries that stays efficient at low pressure.",
+          "SMM analysis says Chinese sulfide electrolyte plants run at only about 6% capacity, so solid-state mass production is still at an early stage."
+        ],
+        "ja": [
+          "CATLは12月17日（米国時間）、国防総省の「中国軍事企業」指定の取り消しを求め、ワシントンの連邦地裁に提訴しました。",
+          "UNISTの研究チームは21日、低い圧力でも充放電効率が高い、全固体電池用のシリコン系複合負極を開発したと発表しました。",
+          "SMMの分析によると、中国の硫化物系電解質の生産設備の稼働率は約6%にとどまり、全固体電池の量産はまだ初期段階です。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "황화물계 고체 전해질",
+          "en": "Sulfide solid electrolyte",
+          "ja": "硫化物系固体電解質"
+        },
+        "desc": {
+          "ko": "전고체 전지에서 액체 전해액 대신 쓰는 고체 소재의 한 종류로, 리튬 이온이 잘 이동하는 것이 장점입니다. 다만 원료인 황화리튬의 생산과 가격 안정이 아직 과제로 꼽힙니다.",
+          "en": "It is one type of solid material used in solid-state batteries in place of the liquid electrolyte. Lithium ions move through it easily, but the supply and price of its raw material, lithium sulfide, are still challenges.",
+          "ja": "全固体電池で液体の電解液の代わりに使う固体材料の一種で、リチウムイオンが動きやすいことが長所です。ただし、原料の硫化リチウムの生産と価格の安定が課題とされています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "catl-sues-pentagon-20261221",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "CATL",
+            "en": "CATL",
+            "ja": "CATL"
+          },
+          "title": {
+            "ko": "CATL, 미 국방부 '중국 군사기업' 지정 취소 소송 제기",
+            "en": "CATL sues the Pentagon to overturn its \"Chinese military company\" listing",
+            "ja": "CATL、米国防総省の「中国軍事企業」指定の取り消しを求めて提訴"
+          },
+          "summary": {
+            "ko": "CATL이 12월 17일 밤(현지시간) 미국 워싱턴 연방법원에 국방부를 상대로 소송을 냈다고 로이터 등이 보도했습니다. CATL은 자사가 민간용 배터리를 만들고 중국 정부·군이 소유하거나 통제하지 않는다고 주장하며, 지정이 '자의적'이라고 밝혔습니다. 회사 측은 지정 때문에 미국 자동차·에너지 기업과의 거래가 줄었다고 주장했고, 보도에 따르면 국방부의 제3자 통한 구매 제한은 2027년부터 시행됩니다.",
+            "en": "Reuters and other outlets reported that CATL filed a lawsuit against the Pentagon in a Washington federal court late on Dec. 17 (US time). CATL says it makes batteries for civilian use, is not owned or controlled by the Chinese government or military, and calls the listing arbitrary. The company says the listing has cost it business with US auto and energy firms. Reports say limits on Pentagon purchases through third parties start in 2027.",
+            "ja": "ロイターなどの報道によると、CATLは12月17日夜（米国時間）、ワシントンの連邦地裁に国防総省を相手取った訴訟を起こしました。CATLは、自社は民生用の電池を作っており、中国政府や軍が所有・支配していないとして、指定は恣意的だと主張しています。同社は、指定により米国の自動車・エネルギー企業との取引を失ったと述べています。報道では、第三者を通じた国防総省の調達制限は2027年に始まります。"
+          },
+          "background": {
+            "ko": "미 국방부는 '중국 군사기업' 목록(1260H 목록)을 매년 갱신하며, CATL은 이 목록에 올라 있습니다. 로이터에 따르면 이 지정 자체가 공식 제재는 아니지만, 2027년부터는 제3자를 통한 국방부 조달에도 제한이 걸립니다. 미국 시장에서는 이 밖에 중국산 부품·소재를 제한하는 보조금 규정(FEOC)도 함께 논의되고 있어, 소송 결과가 업계의 공급망 판단에 영향을 줄 수 있습니다.",
+            "en": "The Pentagon updates its list of Chinese military companies every year, and CATL is on it. According to Reuters, the listing is not a formal sanction, but from 2027 it will limit Pentagon purchases made through third parties. In the US, subsidy rules that restrict Chinese parts and materials (FEOC) are also under discussion, so the case may shape how the industry thinks about its supply chains.",
+            "ja": "米国防総省は「中国軍事企業」リストを毎年更新しており、CATLはその対象に入っています。ロイターによると、この指定自体は正式な制裁ではありませんが、2027年からは第三者を通じた国防総省の調達にも制限がかかります。米国では、中国製の部品・材料を制限する補助金ルール（FEOC）も議論されており、訴訟の行方は業界のサプライチェーンの判断に影響する可能性があります。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CnEVPost (Reuters報道の引用)",
+            "date": "2026-12-18",
+            "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/"
+          },
+          "related": [
+            {
+              "name": "Nikkei Asia (Reuters)",
+              "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/chinese-battery-company-catl-sues-us-over-military-designation"
+            },
+            {
+              "name": "Kitco (Reuters)",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/chinese-battery-company-catl-sues-us-over-military-designation"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미중 갈등과 중국 기업 규제가 이어지면, 미국에서 중국 외 공급망을 선호하는 흐름이 강해져 현지 생산 체제를 가진 분리막 업체(예: Celgard의 미국 생산)에 기회가 될 수 있습니다.",
+              "en": "If US–China tensions and curbs on Chinese firms continue, buyers in the US may prefer non-Chinese supply chains. That could help separator makers with local production, such as Celgard's US operations.",
+              "ja": "米中対立や中国企業への規制が続けば、米国では中国以外のサプライチェーンを好む流れが強まり、現地生産体制を持つセパレータメーカー（Celgardの米国生産など）に追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "CATL은 세계 최대 배터리 업체라 소송 결과에 따라 글로벌 배터리 업계의 수요와 공급망 구도가 흔들릴 수 있고, 결과는 불확실합니다. 규제 강화는 미국 내 셀 가격 상승과 EV·ESS 수요 둔화로 이어져 분리막 수요에 부담이 될 가능성도 있습니다.",
+              "en": "CATL is the world's largest battery maker, so the ruling could shake global demand and supply-chain patterns, and the outcome is uncertain. Tighter rules could also raise cell prices in the US and slow EV and ESS demand, which may weigh on separator demand.",
+              "ja": "CATLは世界最大の電池メーカーであり、判決次第で世界の需要やサプライチェーンの構図が揺れる可能性があり、結果は不透明です。規制強化が米国内のセル価格上昇やEV・ESS需要の鈍化につながれば、セパレータ需要の重しになる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "unist-low-pressure-solid-state-anode-20261221",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "UNIST 전고체 음극",
+            "en": "UNIST solid-state anode",
+            "ja": "UNISTの全固体負極"
+          },
+          "title": {
+            "ko": "UNIST, 저압에서도 효율 높은 전고체 전지용 실리콘 복합 음극 개발",
+            "en": "UNIST develops a silicon composite anode for solid-state batteries that works at low pressure",
+            "ja": "UNIST、低圧でも効率が高い全固体電池用シリコン複合負極を開発"
+          },
+          "summary": {
+            "ko": "울산과학기술원(UNIST) 이현욱 교수팀이 리튬·실리콘 합금을 쓴 복합 음극을 개발했다고 21일 밝혔습니다. 보도에 따르면 기존의 5분의 1 수준 압력에서도 충·방전 효율이 높고, 100회 충·방전 뒤에도 초기 용량의 77%를 유지했습니다. 연구팀은 전지를 누르는 압력을 낮추면 가압 장치를 작고 가볍게 만들 수 있다고 설명했지만, 아직 연구 단계입니다.",
+            "en": "A team led by Prof. Lee Hyun-wook at UNIST said on Dec. 21 that it developed a composite anode using a lithium-silicon alloy. According to the report, it stays efficient at about one-fifth of the usual pressure and kept 77% of its initial capacity after 100 cycles. The team says lower pressure could allow smaller, lighter pressing equipment, but this is still research.",
+            "ja": "蔚山科学技術院（UNIST）の李ヒョンウク教授チームは21日、リチウム・シリコン合金を使った複合負極を開発したと発表しました。報道によると、従来の約5分の1の圧力でも充放電効率が高く、100回の充放電後も初期容量の77%を維持しました。研究チームは、圧力を下げれば加圧装置を小型・軽量にできると説明していますが、まだ研究段階です。"
+          },
+          "companies": [],
+          "materials": [
+            "anode",
+            "solidstate"
+          ],
+          "source": {
+            "name": "이데일리",
+            "date": "2026-12-21",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01348086645680816"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 전지의 상용화 장벽인 '높은 가압' 문제를 푸는 연구는 아직 실험 단계라, 당분간 액체 전해질 기반 리튬이온 전지와 분리막의 수요 구도에는 큰 변화가 없을 것으로 보입니다.",
+              "en": "This research targets the high-pressure problem that blocks solid-state commercialization, but it is still at the lab stage. For now it is unlikely to change demand for liquid-electrolyte lithium-ion cells and their separators.",
+              "ja": "全固体電池の実用化の壁である「高い加圧」を解く研究ですが、まだ実験段階です。当面は、液体電解質を使うリチウムイオン電池とセパレータの需要構図は大きく変わらないとみられます。"
+            },
+            "cons": {
+              "ko": "전고체 전지는 고체 전해질층이 분리막 역할을 대신하므로, 이런 기술이 쌓여 실용화가 앞당겨지면 장기적으로 분리막 수요가 줄어들 가능성이 있습니다.",
+              "en": "In solid-state cells the solid electrolyte layer takes over the separator's role. If such advances speed up commercialization, separator demand could shrink in the long run.",
+              "ja": "全固体電池では固体電解質層がセパレータの役割を担うため、こうした技術が積み上がって実用化が早まれば、長期的にはセパレータ需要が減る可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "hana-securities-battery-weekly-20261221",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "하나증권 배터리 주간 보고서",
+            "en": "Hana Securities battery weekly",
+            "ja": "ハナ証券の電池週報"
+          },
+          "title": {
+            "ko": "하나증권 \"ESS 수주 지연 우려 해소 중…내년 이익 눈높이는 낮춰야\"",
+            "en": "Hana Securities: worries about ESS order delays are fading, but 2027 profit expectations should be lowered",
+            "ja": "ハナ証券「ESS受注遅延の懸念は後退、来年の利益期待は引き下げるべき」"
+          },
+          "summary": {
+            "ko": "하나증권은 12월 3주차 2차전지 주간 보고서에서 업종 의견을 '비중확대'로 제시했습니다. ESS 수주·설치 지연 우려는 풀리고 있지만 내년 이익 증가율 기대는 낮춰야 한다고 분석했습니다. 또 삼성SDI가 10월에 제시한 연내 60GWh 추가 수주 가이던스를 이미 넘어선 것으로 파악했다고 밝혔는데, 이는 증권사의 판단이며 회사가 확인한 수치가 아닙니다.",
+            "en": "In its third-week-of-December battery report, Hana Securities rated the sector \"overweight\". It said worries about ESS order and installation delays are easing, but expectations for next year's profit growth should be lowered. It also believes Samsung SDI has already passed its October guidance of 60 GWh of additional orders this year. That is the brokerage's reading, not a figure confirmed by the company.",
+            "ja": "ハナ証券は12月第3週の電池週報で、業種判断を「ビジョン拡大（オーバーウェイト）」としました。ESSの受注・設置遅延への懸念は和らいでいるものの、来年の利益成長への期待は引き下げるべきだと分析しています。また、サムスンSDIが10月に示した年内60GWhの追加受注ガイダンスを、すでに超えたとみています。これは証券会社の見方であり、会社が確認した数字ではありません。"
+          },
+          "companies": [
+            "lges",
+            "samsungsdi",
+            "skon"
+          ],
+          "materials": [],
+          "source": {
+            "name": "한국면세뉴스",
+            "date": "2026-12-20",
+            "url": "https://www.kdfnews.com/news/articleView.html?idxno=192521"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS용 배터리 수주가 늘면 LFP 등 셀 생산이 늘어 분리막 수요가 뒷받침될 수 있습니다.",
+              "en": "More ESS battery orders can lift cell output, such as LFP cells, and that may support separator demand.",
+              "ja": "ESS向け電池の受注が増えれば、LFPなどのセル生産が増え、セパレータ需要の下支えになる可能性があります。"
+            },
+            "cons": {
+              "ko": "내년 이익 증가율이 둔화될 수 있다는 분석은 배터리 업체의 비용 절감 압박, 곧 분리막 단가 인하 요구로 이어질 가능성이 있습니다.",
+              "en": "The view that profit growth may slow next year suggests battery makers could press harder on costs, which may mean more pressure on separator prices.",
+              "ja": "来年の利益成長が鈍る可能性があるという分析は、電池メーカーのコスト削減圧力、つまりセパレータの値下げ要請の強まりにつながる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "smm-lithium-sulfide-solid-state-20261221",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "황화리튬·황화물 전해질",
+            "en": "Lithium sulfide & sulfide electrolyte",
+            "ja": "硫化リチウム・硫化物電解質"
+          },
+          "title": {
+            "ko": "SMM \"중국 황화물 전해질 가동률 약 6%…황화리튬 가격은 연초 대비 하락\"",
+            "en": "SMM: Chinese sulfide electrolyte plants run at about 6%, and lithium sulfide prices fell this year",
+            "ja": "SMM「中国の硫化物電解質の稼働率は約6%、硫化リチウム価格は年初から下落」"
+          },
+          "summary": {
+            "ko": "상하이메탈마켓(SMM)은 전고체 전지 핵심 원료인 황화리튬 분석에서, 황화물계 전해질 생산설비 가동률이 약 6%에 그치고 황화리튬 부문도 '주문을 기다리는 생산라인' 상태라고 평가했습니다. 전지급 황화리튬 가격은 연초 톤당 약 200만 위안에서 12월 약 125만 위안으로 내렸다고 합니다. 12월 14일에는 중국 기업 간 100톤급 황화리튬 생산라인 자산 양도(2,727만 위안)가 완료됐습니다.",
+            "en": "In an analysis of lithium sulfide, a key raw material for solid-state batteries, Shanghai Metals Market (SMM) says sulfide electrolyte plants run at only about 6% of capacity. It describes the lithium sulfide segment as \"production lines waiting for orders\". Battery-grade lithium sulfide fell from about 2 million yuan per tonne early this year to about 1.25 million yuan in December. On Dec. 14, a 100-tonne lithium sulfide line changed hands between Chinese firms for 27.27 million yuan.",
+            "ja": "上海金属網（SMM）は、全固体電池の重要原料である硫化リチウムの分析で、硫化物系電解質の生産設備の稼働率は約6%にとどまり、硫化リチウム分野も「注文待ちの生産ライン」の状態だと評価しています。電池級の硫化リチウム価格は、年初の1トン約200万元から12月には約125万元に下がりました。12月14日には、中国企業間で100トン規模の硫化リチウム生産ラインの資産譲渡（2,727万元）が完了しました。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-17",
+            "url": "https://news.metal.com/newscontent/UMLRG73X7TO4ZDOKYDAFQ5YFXRHMUY6PLF7EQ7A-2026-solid-state-battery-roundup-the-world-of-lithium-sulfide-the-protagonist-smm-analysis"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "황화물계 전고체 전지의 소재 공급망이 아직 주문을 기다리는 수준이라면, 분리막을 쓰는 액체 전해질 리튬이온 전지가 당분간 주류로 남을 가능성이 있습니다.",
+              "en": "If the supply chain for sulfide solid-state batteries is still waiting for orders, liquid-electrolyte lithium-ion cells that use separators may stay mainstream for some time.",
+              "ja": "硫化物系全固体電池の材料サプライチェーンがまだ注文待ちの段階なら、セパレータを使う液体電解質のリチウムイオン電池が当面は主流であり続ける可能性があります。"
+            },
+            "cons": {
+              "ko": "원료 가격이 내려가고 생산 설비 투자와 양도가 이어지는 점은 장기적으로 전고체 전지의 비용 장벽이 낮아질 수 있다는 신호일 수 있어, 중장기 분리막 수요에는 주시할 변수입니다.",
+              "en": "Falling raw material prices and continued plant deals could signal that cost barriers for solid-state batteries may ease over time, which is a factor to watch for medium- to long-term separator demand.",
+              "ja": "原料価格の下落や設備投資・譲渡の継続は、長期的に全固体電池のコスト面の壁が下がる兆しとなる可能性があり、中長期のセパレータ需要では注視すべき要素です。"
+            }
+          }
+        },
+        {
+          "id": "indexbox-cathode-scrap-market-20261221",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "양극재 스크랩 시장",
+            "en": "Cathode scrap market",
+            "ja": "正極活物質スクラップ市場"
+          },
+          "title": {
+            "ko": "IndexBox, 퇴역 EV 배터리 늘며 양극재 스크랩 원료 2035년까지 확대 전망",
+            "en": "IndexBox: cathode scrap feedstock to grow through 2035 as EV batteries retire",
+            "ja": "IndexBox、EV電池の退役で正極スクラップの原料は2035年まで拡大と予測"
+          },
+          "summary": {
+            "ko": "시장조사업체 IndexBox는 초기 세대 EV 배터리가 퇴역하면서 양극재 스크랩 원료 공급이 2035년까지 늘 것으로 전망했습니다. 다만 2026년 사용 후 배터리 회수율을 15~25%로 추정하며, 회수·분리 인프라와 금속 가격 변동이 공급을 제약한다고 밝혔습니다. 조사업체의 추정이며 확정된 수치가 아닙니다.",
+            "en": "Market research firm IndexBox projects that cathode scrap feedstock will grow through 2035 as early-generation EV batteries retire. It estimates the 2026 collection rate of used batteries at 15–25% and says collection and separation infrastructure and metal price swings limit supply. These are the research firm's estimates, not confirmed figures.",
+            "ja": "市場調査会社のIndexBoxは、初期世代のEV電池の退役に伴い、正極スクラップの原料供給が2035年まで拡大すると予測しています。2026年の使用済み電池の回収率は15〜25%と推定し、回収・分離インフラや金属価格の変動が供給を制約するとしています。調査会社の推計であり、確定した数字ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode",
+            "recycling"
+          ],
+          "source": {
+            "name": "IndexBox",
+            "date": "2026-12-20",
+            "url": "https://indexbox.io/ja/blog/cathode-active-material-scrap-market-retiring-ev-batteries-expand-recovery-feedstock-through-2035"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "리사이클 확대는 배터리 산업 전반의 자원 순환 인프라가 커진다는 의미지만, 분리막 수요에 직접 미치는 영향은 크지 않을 것으로 보입니다.",
+              "en": "Growing recycling means more resource-circulation infrastructure for the battery industry, but the direct effect on separator demand looks small.",
+              "ja": "リサイクルの拡大は電池産業全体の資源循環インフラが育つことを意味しますが、セパレータ需要への直接的な影響は小さいとみられます。"
+            },
+            "cons": {
+              "ko": "분리막은 일반적으로 회수 가치가 큰 소재가 아니어서, 이 시장의 성장이 분리막 사업에 불리하게 작용할 요인도 크지 않아 보입니다.",
+              "en": "Separators are generally not a high-value material to recover, so growth in this market does not appear to be a significant disadvantage for the separator business either.",
+              "ja": "セパレータは一般に回収価値の高い材料ではなく、この市場の成長がセパレータ事業に不利に働く要因も大きくはなさそうです。"
+            }
+          }
+        },
+        {
+          "id": "eripower-mobile-battery-20261221",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "엘리파워",
+            "en": "Eliiy Power",
+            "ja": "エリーパワー"
+          },
+          "title": {
+            "ko": "엘리파워, 2027년 소비자용 모바일 배터리 시장 진출 발표",
+            "en": "Eliiy Power to enter the consumer mobile battery market in 2027",
+            "ja": "エリーパワー、2027年に民生用モバイルバッテリー市場へ参入"
+          },
+          "summary": {
+            "ko": "법인용 축전지를 만드는 일본 엘리파워(Eliiy Power)가 2027년부터 용량 10,000mAh의 소비자용 모바일 배터리 시장에 진출한다고 발표했습니다. 일본 매체 기즈모도 재팬은 12월 20일 이를 소개하며 안전성과 긴 수명을 내세운 제품이라고 전했습니다. 발매는 아직 예정이며, 가격과 판매 규모는 기사에서 확인되지 않았습니다.",
+            "en": "Eliiy Power, a Japanese maker of stationary batteries for businesses, announced it will enter the consumer mobile battery market in 2027 with a 10,000 mAh product. Gizmodo Japan covered it on Dec. 20 and described the product as focused on safety and long life. The launch is still planned, and the article gives no price or sales volume.",
+            "ja": "法人向け蓄電池を手がけるエリーパワーが、2027年から容量10,000mAhの民生用モバイルバッテリー市場に参入すると発表しました。ギズモード・ジャパンは12月20日にこれを紹介し、安全性と長寿命を打ち出した製品だと伝えています。発売はまだ予定の段階で、価格や販売規模は記事では確認できませんでした。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Gizmodo Japan",
+            "date": "2026-12-20",
+            "url": "https://gizmodo.jp/article/eriy-power-mobile-battery"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소비자용 모바일 배터리는 규모가 작아 분리막 사업에 미치는 영향은 거의 없을 것으로 보입니다.",
+              "en": "A consumer mobile battery is a small market, so the effect on the separator business looks minimal.",
+              "ja": "民生用モバイルバッテリーは規模が小さく、セパレータ事業への影響はほとんどないとみられます。"
+            },
+            "cons": {
+              "ko": "기사에서 사용할 셀이나 분리막 정보는 확인되지 않아 불리한 점도 특별히 없습니다.",
+              "en": "The article does not say which cells or separators will be used, so there is no particular disadvantage to note.",
+              "ja": "記事では使用するセルやセパレータの情報は確認できず、特に不利な点も見当たりません。"
+            }
+          }
+        }
+      ],
+      "edition": 48
+    },
+    {
       "date": "2026-12-20",
       "title": {
         "ko": "EU 순환경제법안의 블랙매스 기준, 중국 렘이 3GWh 반고체 전지 가동, 폐배터리 재사용 확산",
