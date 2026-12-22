@@ -1,6 +1,269 @@
 {
   "issues": [
     {
+      "date": "2026-12-22",
+      "title": {
+        "ko": "중국 외 전고체 전지 생산 준비 점검, 중국 EV 배터리 불만 급증, 이집트·인도 배터리 투자 움직임",
+        "en": "Ex-China solid-state battery progress, rising EV battery complaints in China, new battery investments in Egypt and India",
+        "ja": "中国以外の全固体電池の準備状況、中国EV電池の苦情急増、エジプト・インドの電池投資"
+      },
+      "summary": {
+        "ko": "상하이 금속시장(SMM)은 중국 밖 전고체 전지 설비가 조용히 늘고 있지만 양산은 대부분 2027년 이후라고 정리했습니다. 한편 중국에서는 EV 배터리 관련 불만이 늘고 있고, 이집트·인도 등 신흥국에서는 배터리 공장과 ESS 투자 소식이 이어졌습니다.",
+        "en": "Shanghai Metals Market (SMM) says solid-state battery capacity outside China is growing quietly, but mass production mostly comes after 2027. Meanwhile, EV battery complaints are rising in China, and emerging markets such as Egypt and India reported new battery plant and storage projects.",
+        "ja": "上海金属網（SMM）は、中国以外の全固体電池設備は静かに増えているものの、量産の多くは2027年以降になるとまとめました。一方、中国ではEV電池への苦情が増え、エジプトやインドなど新興国では電池工場や蓄電の投資案件が続きました。"
+      },
+      "highlights": {
+        "ko": [
+          "중국 밖 전고체 전지는 일본·한국이 황화물계 기술로 경쟁 중이며, 양산은 대부분 2027년 이후로 전망됩니다(SMM 분석).",
+          "중국의 12월 공개 자료에서 EV 배터리 불만이 전년 대비 약 60% 늘었고, 보증·수리비 분쟁이 두드러졌습니다.",
+          "이집트는 5천만 달러 규모 배터리 조립·제조 공장 계획을, 인도는 배터리 소재 공장 MOU와 ESS 수주를 알렸습니다(일부는 계획 단계)."
+        ],
+        "en": [
+          "Outside China, Japan and South Korea are betting on sulfide solid-state technology, and mass production is mostly expected after 2027 (SMM analysis).",
+          "Data published in China in December shows EV battery complaints up about 60% from a year earlier, with warranty and repair-cost disputes standing out.",
+          "Egypt announced a plan for a $50 million battery manufacturing and assembly plant, and India saw a battery materials plant MoU and storage orders (some are still plans)."
+        ],
+        "ja": [
+          "中国以外では日本・韓国が硫化物系の全固体電池に注力していますが、量産の多くは2027年以降になる見通しです（SMM分析）。",
+          "中国で12月に公表されたデータでは、EV電池に関する苦情が前年比で約6割増え、保証や修理費をめぐる争いが目立ちました。",
+          "エジプトは5,000万ドル規模の電池製造・組立工場の計画を、インドは電池材料工場のMOUと蓄電システムの受注を伝えました（一部は計画段階です）。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "황화물계 고체 전해질",
+          "en": "Sulfide solid electrolyte",
+          "ja": "硫化物系固体電解質"
+        },
+        "desc": {
+          "ko": "액체 전해액 대신 황화물 소재의 고체로 리튬 이온을 이동시키는 재료로, 전고체 전지의 유력한 후보로 꼽힙니다. 이온이 잘 통하는 장점이 있지만 습기에 약하고 제조가 까다롭다는 과제가 있습니다.",
+          "en": "It is a solid, sulfur-based material that carries lithium ions in place of a liquid electrolyte, and it is a leading candidate for all-solid-state batteries. It conducts ions well, but it is sensitive to moisture and hard to manufacture.",
+          "ja": "液体の電解液の代わりに、硫黄を含む固体の材料でリチウムイオンを動かすもので、全固体電池の有力候補です。イオンが通りやすい長所がある一方、湿気に弱く製造が難しいという課題があります。"
+        }
+      },
+      "stories": [
+        {
+          "id": "smm-ex-china-solid-state-review-20261221",
+          "category": "nextgen",
+          "format": "main",
+          "subject": {
+            "ko": "중국 외 전고체 전지",
+            "en": "Ex-China solid-state",
+            "ja": "中国以外の全固体電池"
+          },
+          "title": {
+            "ko": "SMM \"중국 밖 전고체 전지 설비 조용히 진전…양산은 대부분 2027년 이후\"",
+            "en": "SMM: Ex-China solid-state battery capacity advances quietly, with mass production mostly after 2027",
+            "ja": "SMM「中国以外の全固体電池設備は静かに前進、量産の多くは2027年以降」"
+          },
+          "summary": {
+            "ko": "상하이 금속시장(SMM)의 분석에 따르면 일본과 한국은 황화물계 전고체 기술에 집중하고 있고, 엔지니어링 경쟁은 이어지지만 양산은 대부분 2027년 이후로 늦춰졌습니다. 미국 솔리드파워는 연속식 전해질 생산라인을 올해 말 완전 가동해 연 약 75톤 규모를 갖출 예정이며, 한국 파트너와 500톤급 합작을 협의 중이라고 소개됐습니다(협의 단계). 마크셀의 교토 전고체 원통형 라인은 연 1GWh 수준으로 특정 용도를 겨냥합니다.",
+            "en": "SMM's analysis says Japan and South Korea are focused on sulfide all-solid-state technology. The engineering race continues, but mass production has mostly slipped to after 2027. Solid Power is expected to finish commissioning its continuous electrolyte line by the end of 2026 (about 75 tonnes a year) and is reportedly in talks with Korean partners on a 500-tonne joint venture, which is still only talks. Maxell's Kyoto all-solid-state cylindrical line is about 1 GWh a year and targets niche uses.",
+            "ja": "上海金属網（SMM）の分析によると、日本と韓国は硫化物系の全固体技術に集中しており、技術開発の競争は続くものの、量産の多くは2027年以降にずれ込んでいます。米ソリッドパワーは連続式の電解質生産ラインを2026年末に本格稼働させ年約75トンの規模になる予定で、韓国のパートナーと500トン級の合弁を協議中と紹介されています（協議段階）。マクセルの京都の全固体円筒形ラインは年1GWh程度で、特定用途向けです。"
+          },
+          "background": {
+            "ko": "전고체 전지는 액체 전해액을 고체로 바꿔 안전성과 에너지 밀도를 높이려는 차세대 전지입니다. 중국 업체들이 앞서 나가고 있다는 평가가 많아 중국 밖 움직임이 얼마나 속도를 내는지가 관심사입니다. 이 기사에서 반고체·액체 혼용 라인도 소개됐는데, 이런 제품은 당분간 기존 구조와 가깝게 만들어집니다.",
+            "en": "Solid-state batteries replace the liquid electrolyte with a solid one, aiming for better safety and energy density. Chinese makers are widely seen as ahead, so attention is on how fast other regions can move. The article also describes semi-solid and liquid-compatible lines, which for now stay close to conventional cell designs.",
+            "ja": "全固体電池は液体の電解液を固体に置き換え、安全性とエネルギー密度の向上を狙う次世代電池です。中国勢が先行しているとの見方が多く、中国以外の動きがどこまで速まるかが注目されています。記事では半固体・液系兼用のラインも紹介されており、こうした製品は当面、従来に近い構造で作られます。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-21",
+            "url": "https://news.metal.com/newscontent/DFPB2TZL2PEFVMRCXVEFQ462A5KIUJ6HFPB3N5Y-2026-solid-state-battery-review-ex-china-capacity-shifting-quietly"
+          },
+          "related": [
+            {
+              "name": "SMM: 2026 Solid-State Battery Roundup – Lithium Sulfide",
+              "url": "https://news.metal.com/newscontent/UMLRG73X7TO4ZDOKYDAFQ5YFXRHMUY6PLF7EQ7A-2026-solid-state-battery-roundup-the-world-of-lithium-sulfide-the-protagonist-smm-analysis"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "양산이 2027년 이후로 미뤄지고 반고체·액체 혼용 라인이 중심이라면, 당분간 리튬이온 전지용 분리막 수요가 유지될 가능성이 있습니다.",
+              "en": "If mass production slips to after 2027 and semi-solid or liquid-compatible lines remain the main products, demand for lithium-ion separators like Hipore and Celgard could hold up for some time.",
+              "ja": "量産が2027年以降に遅れ、半固体や液系兼用のラインが中心であれば、当面はHiporeやCelgardのようなリチウムイオン電池用セパレータの需要が維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "일본·한국이 황화물계 전고체를 추진하고 있어 장기적으로는 분리막의 역할이 줄어들 가능성이 있습니다. 다만 전고체의 구체적 구조와 보급 속도는 아직 불확실합니다.",
+              "en": "Japan and Korea are pushing sulfide all-solid-state cells, which could reduce the role of separators over the long term. The exact cell designs and adoption speed are still uncertain.",
+              "ja": "日本と韓国が硫化物系全固体電池を進めており、長期的にはセパレータの役割が小さくなる可能性があります。ただし具体的なセル構造や普及の速度はまだ不確かです。"
+            }
+          }
+        },
+        {
+          "id": "china-ev-battery-complaints-20261221",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "중국 EV 배터리 불만",
+            "en": "China EV battery complaints",
+            "ja": "中国EV電池の苦情"
+          },
+          "title": {
+            "ko": "중국 EV 배터리 불만 전년 대비 약 60% 증가…보증·수리비 분쟁 확산",
+            "en": "China EV battery complaints rise nearly 60% as warranty and repair disputes grow",
+            "ja": "中国のEV電池苦情が前年比約6割増、保証・修理費の争いが拡大"
+          },
+          "summary": {
+            "ko": "카뉴스차이나는 12월 공개 자료를 인용해 중국 EV 배터리 관련 불만이 전년 대비 약 60% 늘었다고 전했습니다. 주행거리 급락, 전원 차단, 잔여 주행거리 표시 오류 등이 주요 불만이며, 올해 상반기에는 배터리 성능 저하가 모터 고장을 넘어 3전(배터리·모터·전자제어) 분야의 최다 불만이 됐다고 합니다. 한 BYD D1 소유자는 배터리 교체 견적이 약 5만 2,800위안이었는데 중고차 가치는 약 3만 1,000위안이라고 소개됐습니다.",
+            "en": "Car News China, citing data published in December, reports that battery complaints in China's EV market rose nearly 60% year on year. Main issues include sudden range drops, power cuts and inaccurate remaining-range displays, and in the first half of 2026 battery degradation became the top complaint in the battery, motor and electronic-control category. One BYD D1 owner was reportedly quoted about 52,800 yuan for a battery replacement, against a used-car value of about 31,000 yuan.",
+            "ja": "カーニュースチャイナは、12月に公表されたデータを引用し、中国のEV電池に関する苦情が前年比で約6割増えたと伝えました。航続距離の急低下、出力の途切れ、残り航続距離の表示誤差などが主な内容で、2026年上半期は電池の劣化が、電池・モーター・電子制御の分野で最多の苦情になったといいます。BYD D1のオーナーは電池交換の見積もりが約5万2,800元だった一方、中古車価値は約3万1,000元とされています。"
+          },
+          "companies": [
+            "byd"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CarNewsChina",
+            "date": "2026-12-21",
+            "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "배터리 수명과 안전에 대한 관심이 커지면 내구성과 안전성을 높이는 분리막의 가치가 재평가될 가능성이 있습니다.",
+              "en": "Growing attention to battery life and safety could raise the value of separators that improve durability and safety.",
+              "ja": "電池の寿命や安全性への関心が高まれば、耐久性や安全性を高めるセパレータの価値が見直される可能性があります。"
+            },
+            "cons": {
+              "ko": "소비자 불신이나 규제 강화로 EV 구매가 위축되면 중장기 분리막 수요에 부담이 될 수 있습니다. 다만 이 기사만으로 수요 영향을 판단하기는 어렵습니다.",
+              "en": "If consumer distrust or tighter rules weigh on EV purchases, medium-term separator demand could be affected. The article alone is not enough to judge the demand impact.",
+              "ja": "消費者の不信や規制強化でEV購入が冷え込めば、中長期のセパレータ需要の重荷になる可能性があります。ただしこの記事だけで需要への影響は判断できません。"
+            }
+          }
+        },
+        {
+          "id": "egypt-ain-sokhna-battery-plant-20261220",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "이집트 배터리 공장",
+            "en": "Egypt battery plant",
+            "ja": "エジプトの電池工場"
+          },
+          "title": {
+            "ko": "이집트 아인 소크나에 5천만 달러 규모 리튬이온 배터리 공장 추진",
+            "en": "Egypt secures plan for a $50 million lithium-ion battery plant in Ain Sokhna",
+            "ja": "エジプト・アインソフナに5,000万ドル規模のリチウムイオン電池工場を計画"
+          },
+          "summary": {
+            "ko": "이집트가 아인 소크나 산업지구에 5천만 달러 규모의 리튬이온 배터리 제조·조립 공장을 세우는 계획을 밝혔습니다. 1단계는 MDC의 조립식 산업시설 약 3,345㎡를 쓰고, 직접 고용은 약 100명으로 예상됩니다. 지역 및 해외 시장에 공급하는 수출 거점을 목표로 하는 계획 단계의 소식입니다.",
+            "en": "Egypt has outlined a plan for a $50 million lithium-ion battery manufacturing and assembly plant in the Ain Sokhna industrial zone. The first phase would use about 3,345 square metres of MDC's prefabricated industrial facilities and is expected to create around 100 direct jobs. It is meant to be an export base for regional and international markets, and it is still at the planning stage.",
+            "ja": "エジプトは、アインソフナ工業地帯に5,000万ドル規模のリチウムイオン電池の製造・組立工場を設ける計画を示しました。第1期はMDCのプレハブ式工業施設の約3,345平方メートルを使い、直接雇用は約100人が見込まれています。地域・海外市場向けの輸出拠点を目指す、計画段階の話です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Trends Africa",
+            "date": "2026-12-20",
+            "url": "https://trendsnafrica.com/egypt-secures-usd-50-mn-investment-for-lithium-ion-battery-manufacturing-plant-in-ain-sokhna/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "규모가 작고 조립 중심의 계획이어서 당장 분리막 수요에 미치는 영향은 크지 않을 것으로 보이며, 장기적으로 중동·아프리카 ESS 수요 확대의 단서가 될 수 있습니다.",
+              "en": "The project is small and assembly-focused, so its near-term effect on separator demand looks limited, though it may hint at growing storage demand in the Middle East and Africa over time.",
+              "ja": "規模が小さく組立中心の計画のため、セパレータ需要への当面の影響は限定的とみられますが、長期的には中東・アフリカの蓄電需要拡大の手がかりになる可能性があります。"
+            },
+            "cons": {
+              "ko": "사용할 셀이나 소재의 조달처가 기사에 나와 있지 않아 분리막 공급 기회로 이어질지는 알 수 없습니다.",
+              "en": "The article does not say where cells or materials would be sourced, so it is unclear whether this becomes a separator opportunity.",
+              "ja": "使用するセルや材料の調達先は記事に書かれておらず、セパレータの供給機会につながるかは分かりません。"
+            }
+          }
+        },
+        {
+          "id": "india-battery-materials-bess-weekly-20261221",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "인도 배터리 투자 동향",
+            "en": "India battery deals",
+            "ja": "インドの電池関連案件"
+          },
+          "title": {
+            "ko": "인도, 배터리 소재 공장 MOU와 대형 ESS 수주 잇따라",
+            "en": "India sees a battery materials plant MoU and large storage orders",
+            "ja": "インドで電池材料工場のMOUや大型蓄電システムの受注が相次ぐ"
+          },
+          "summary": {
+            "ko": "인도 기업 동향을 정리한 주간 글에 따르면 수딥 파르마가 다헤지에 1,200억 루피(₹1,200 crore)가 아닌 ₹1,200 크로어 규모의 배터리 소재 공장 MOU를 맺었습니다. 파세 디지텍은 코알인디아로부터 187.5MW/750MWh 규모 ESS 사업(₹1,073.7 크로어)을 수주했고, NLC 자회사는 SJVN과 265MW 저장 사업 협약을 맺었습니다. MOU는 확정 투자가 아니며, 소재 종류는 글에 나와 있지 않습니다.",
+            "en": "A weekly roundup of Indian corporate news says Sudeep Pharma signed an MoU for a ₹1,200 crore battery materials plant in Dahej. Pace Digitek won a ₹1,073.7 crore order from Coal India for a 187.5 MW/750 MWh storage project in Telangana, and an NLC subsidiary signed an agreement with SJVN for a 265 MW storage project. An MoU is not a final investment decision, and the roundup does not say which materials the plant would make.",
+            "ja": "インド企業の動向をまとめた週次記事によると、Sudeep Pharmaはダヘジに1,200クロール・ルピー規模の電池材料工場のMOUを結びました。Pace DigitekはCoal Indiaから、テランガーナ州の187.5MW/750MWh規模の蓄電プロジェクト（1,073.7クロール・ルピー）を受注し、NLCの子会社はSJVNと265MWの蓄電事業の契約を結びました。MOUは最終的な投資決定ではなく、工場が作る材料の種類は記事に書かれていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Ramkumar Vaidyanathan (Substack)",
+            "date": "2026-12-21",
+            "url": "https://ramkumarvaidyanathan.substack.com/p/indias-corporate-developments-this"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "인도에서 ESS 프로젝트가 늘면 셀 수요와 함께 분리막 수요가 늘 가능성이 있고, 현지 소재 공장 계획은 신규 고객 기회가 될 수 있습니다.",
+              "en": "More storage projects in India could lift cell demand and therefore separator demand, and local materials plants may become a new customer opportunity.",
+              "ja": "インドで蓄電プロジェクトが増えればセル需要、ひいてはセパレータ需要が増える可能性があり、現地の材料工場計画は新たな顧客機会になり得ます。"
+            },
+            "cons": {
+              "ko": "인도는 현지 생산·조달을 중시하는 경향이 있어 가격 경쟁이나 현지 업체와의 경쟁이 부담이 될 수 있습니다. 어떤 셀을 쓰는지도 아직 알 수 없습니다.",
+              "en": "India tends to favor local production and sourcing, so price competition and local rivals could be a burden. It is also not yet known which cells these projects will use.",
+              "ja": "インドは現地生産・現地調達を重視する傾向があり、価格競争や現地企業との競合が負担になる可能性があります。どのセルが使われるかもまだ分かりません。"
+            }
+          }
+        },
+        {
+          "id": "hyundai-glovis-ess-battery-logistics-20261222",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "현대글로비스 배터리 물류",
+            "en": "Hyundai Glovis logistics",
+            "ja": "現代グロービスの電池物流"
+          },
+          "title": {
+            "ko": "현대글로비스, 배터리 물류를 ESS 완제품·사용 후 배터리 회수로 확대",
+            "en": "Hyundai Glovis widens battery logistics to ESS products and used-battery collection",
+            "ja": "現代グロービス、電池物流をESS完成品や使用済み電池の回収へ拡大"
+          },
+          "summary": {
+            "ko": "핀포인트뉴스는 현대글로비스의 배터리 물류 협력 범위가 기존 소재·생산장비 운송에서 ESS 완제품의 국제·현지 운송, 사용 후 배터리 회수와 재활용 등 자원순환 물류까지 넓어진다고 전했습니다. 시장에서는 이를 긍정적으로 평가한다고 합니다. 협력 상대와 구체적 규모는 확인한 본문 범위에서는 알 수 없었습니다.",
+            "en": "Pinpoint News reports that Hyundai Glovis is widening its battery logistics work beyond moving materials and production equipment. The scope now covers international and local transport of finished ESS products, plus collection and recycling of used batteries. The article describes this as a positive in the market, but the partner and the scale were not clear from the text I could see.",
+            "ja": "ピンポイントニュースは、現代グロービスの電池物流の協力範囲が、これまでの材料や生産設備の輸送から、ESS完成品の国際・国内輸送、使用済み電池の回収・リサイクルといった資源循環物流にまで広がると伝えました。市場では好意的に評価されているといいます。協力相手や具体的な規模は、確認できた本文の範囲では分かりませんでした。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "핀포인트뉴스",
+            "date": "2026-12-22",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516607"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "ESS 완제품 물류와 사용 후 배터리 회수 체계가 갖춰지면 ESS 시장과 재활용 생태계 확대에 간접적으로 도움이 될 수 있습니다.",
+              "en": "Better logistics for finished ESS products and used-battery collection could indirectly support growth of the ESS market and the recycling ecosystem.",
+              "ja": "ESS完成品の物流や使用済み電池の回収体制が整えば、ESS市場やリサイクルの広がりを間接的に後押しする可能性があります。"
+            },
+            "cons": {
+              "ko": "물류 사업이어서 분리막 사업에 직접 미치는 영향은 거의 없습니다.",
+              "en": "This is a logistics story, so the direct effect on the separator business is small.",
+              "ja": "物流の話であり、セパレータ事業への直接的な影響はほとんどありません。"
+            }
+          }
+        }
+      ],
+      "edition": 49
+    },
+    {
       "date": "2026-12-21",
       "title": {
         "ko": "CATL, 미 국방부 상대 소송 제기, UNIST 저압 전고체 음극 개발, 황화물 전해질 공급망 가동률 6%",
