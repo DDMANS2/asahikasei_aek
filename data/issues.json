@@ -1,6 +1,366 @@
 {
   "issues": [
     {
+      "date": "2026-12-23",
+      "title": {
+        "ko": "도요타 전고체 양산 준비, SK이노베이션 분리막 합병 확정, 중국 PTL 분리막 증설 계획",
+        "en": "Toyota enters solid-state production prep, SK Innovation merges its separator unit, China's PTL plans separator expansion",
+        "ja": "トヨタが全固体電池の量産準備入り、SKイノベーションがセパレータ子会社を合併、中国PTLがセパレータ増設を計画"
+      },
+      "summary": {
+        "ko": "도요타가 전고체 전지의 2027~28년 출시 일정을 유지하며 생산 준비 단계에 들어갔다고 밝혔습니다. 분리막 업계에서는 SK이노베이션의 SKIET 합병 결정과 중국 PTL의 대규모 증설 계획이 나와 경쟁 구도 변화가 이어지고 있습니다.",
+        "en": "Toyota said its all-solid-state battery has entered production preparation and is still on track for a 2027–28 launch. In separators, SK Innovation approved its merger with SKIET, and China's PTL announced plans for large capacity additions.",
+        "ja": "トヨタは全固体電池が生産準備段階に入り、2027〜28年の投入予定を維持していると明らかにしました。セパレータ分野では、SKイノベーションによるSKIET合併の承認と、中国PTLの大規模増設計画が伝えられ、競争環境の変化が続いています。"
+      },
+      "highlights": {
+        "ko": [
+          "도요타는 전고체 전지가 생산 준비 단계에 들어갔고 2027~28년 출시 목표는 그대로라고 밝혔습니다(보도 기준, 초기 생산량은 제한적).",
+          "SK이노베이션이 분리막 자회사 SKIET를 2026년 2월 1일 흡수합병하기로 했고, 중국계 업체가 전기차 분리막 시장의 약 92%를 차지하는 상황입니다.",
+          "중국 PTL은 분리막 등 여러 프로젝트에 총 105.8억 위안 투자를 계획한다고 공시했다고 SMM이 전했습니다(계획 단계)."
+        ],
+        "en": [
+          "Toyota says its all-solid-state battery is in production preparation, with the 2027–28 launch target unchanged (initial output expected to be limited, per reports).",
+          "SK Innovation will absorb its separator subsidiary SKIET on Feb. 1, as Chinese makers hold about 92% of the EV separator market.",
+          "China's PTL announced plans to invest a total of 10.58 billion yuan in several projects including separators, SMM reported (a plan, not yet built)."
+        ],
+        "ja": [
+          "トヨタは全固体電池が生産準備段階に入り、2027〜28年の投入目標は変わらないと説明しました（報道ベース、初期生産量は限定的）。",
+          "SKイノベーションは分離膜子会社SKIETを2027年2月1日付で吸収合併する方針です。EV用セパレータでは中国系が約92%を占めています。",
+          "中国PTLはセパレータなど複数プロジェクトに合計105.8億元を投資する計画を公表したとSMMが伝えました（計画段階）。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "전고체 전지",
+          "en": "All-solid-state battery",
+          "ja": "全固体電池"
+        },
+        "desc": {
+          "ko": "전해질을 액체가 아닌 고체로 바꾼 배터리입니다. 안전성과 에너지 밀도를 높일 수 있다고 기대받지만, 대량 생산과 비용이 아직 큰 과제입니다.",
+          "en": "It is a battery that uses a solid electrolyte instead of a liquid one. It is expected to improve safety and energy density, but mass production and cost are still big challenges.",
+          "ja": "電解質を液体ではなく固体にした電池です。安全性とエネルギー密度の向上が期待されていますが、量産とコストが依然として大きな課題です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "toyota-solid-state-production-prep-20261223",
+          "category": "nextgen",
+          "format": "main",
+          "subject": {
+            "ko": "도요타 전고체 전지",
+            "en": "Toyota solid-state",
+            "ja": "トヨタ全固体電池"
+          },
+          "title": {
+            "ko": "도요타, 전고체 전지 '생산 준비 단계' 진입…2027~28년 출시 일정 유지",
+            "en": "Toyota says solid-state battery has entered production preparation, keeps 2027–28 target",
+            "ja": "トヨタ、全固体電池が「生産準備段階」に　2027〜28年の投入予定を維持"
+          },
+          "summary": {
+            "ko": "도요타는 12월 22일 자사 미디어를 통해 전고체 전지가 개발 단계를 넘어 생산 라인 공정을 갖추는 단계에 들어섰다고 밝혔습니다. 전문매체 일렉트렉은 도요타가 새 사양은 공개하지 않았고, 초기 생산량은 제한적이며 본격 양산은 2030년 무렵에 가까울 것이라고 전했습니다. 첫 탑재 차종과 물량은 아직 공개되지 않았습니다.",
+            "en": "On Dec. 22, Toyota said through its own media site that its all-solid-state battery has moved beyond development and into building production-line processes. Electrek reported that Toyota shared no new specs, that early output will be limited, and that mass production is closer to 2030. The first vehicle and volumes have not been disclosed.",
+            "ja": "トヨタは12月22日、自社メディアを通じて、全固体電池が開発段階を越え、生産ラインの工程を整える段階に入ったと明らかにしました。専門メディアのElectrekは、新しい仕様は示されず、初期の生産量は限られ、本格的な量産は2030年頃になるとの見方を伝えています。最初の搭載車種や生産量は未公表です。"
+          },
+          "background": {
+            "ko": "전고체 전지는 액체 전해질 대신 고체 전해질을 쓰는 차세대 전지로, 도요타는 2023년에 최대 약 1,200km 주행거리를 목표로 제시한 바 있습니다. 보도에 따르면 고체 전해질은 이데미쓰코산, 양극 열화 대응은 스미토모금속광산과 협력하고 있다고 합니다. 다만 일정은 과거에도 여러 차례 주목받아 왔고, 실제 출시와 양산 규모는 앞으로 확인해야 합니다.",
+            "en": "All-solid-state batteries use a solid electrolyte instead of a liquid one, and in 2023 Toyota set a target of up to about 1,200 km of range. Reports say it works with Idemitsu Kosan on the solid electrolyte and Sumitomo Metal Mining on cathode degradation. The timeline has drawn scrutiny for years, so actual launch and production volumes remain to be seen.",
+            "ja": "全固体電池は液体の代わりに固体の電解質を使う次世代電池で、トヨタは2023年に最大約1,200kmの航続距離を目標として示していました。報道によると、固体電解質では出光興産、正極の劣化対策では住友金属鉱山と連携しているとされます。ただ、計画の時期は以前から注目されてきており、実際の発売や量産規模は今後の確認が必要です。"
+          },
+          "companies": [
+            "toyota"
+          ],
+          "materials": [
+            "solidstate",
+            "cathode",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Electrek",
+            "date": "2026-12-22",
+            "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+          },
+          "related": [
+            {
+              "name": "ShiftDelete.Net (Toyota Times 내용 보도)",
+              "url": "https://shiftdelete.net/en/toyota-solid-state-battery-production-preparation-2027-2028"
+            },
+            {
+              "name": "Autonext",
+              "url": "https://autonext.co/news/toyota-solid-state-battery-2027-sports-cars"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "초기 생산량이 제한적이고 본격 양산이 2030년 무렵으로 전해져, 당분간 리튬이온 전지와 분리막이 주력으로 남을 가능성이 있습니다. 도요타가 각형 리튬이온 전지 개선도 함께 언급한 점도 액체 전해질 전지 수요가 이어질 신호일 수 있습니다.",
+              "en": "With early output limited and mass production reported near 2030, lithium-ion cells and their separators may stay mainstream for some time. Toyota also mentioned an improved prismatic lithium-ion cell, which could signal continued demand for liquid-electrolyte batteries.",
+              "ja": "初期生産量が限られ、本格量産は2030年頃と伝えられているため、当面はリチウムイオン電池とセパレータが主力であり続ける可能性があります。トヨタが角形リチウムイオン電池の改良にも触れたことも、液系電池の需要が続くことを示す材料になり得ます。"
+            },
+            "cons": {
+              "ko": "전고체 전지가 보급되면 고체 전해질이 분리막 역할을 대체하거나 구조가 달라져 분리막 수요가 줄어들 가능성이 있습니다. 대형 완성차 업체의 일정이 구체화될수록 중장기 제품 전략 점검이 필요해질 수 있습니다.",
+              "en": "If solid-state cells spread, the solid electrolyte may take over the separator's role or change cell design, which could reduce separator demand. As a major automaker's schedule firms up, long-term product strategy may need review.",
+              "ja": "全固体電池が普及すれば、固体電解質がセパレータの役割を担ったり電池構造が変わったりして、セパレータ需要が減る可能性があります。大手自動車メーカーの計画が具体化するほど、中長期の製品戦略の見直しが必要になるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "sk-innovation-skiet-merger-20261223",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "SK이노베이션·SKIET",
+            "en": "SK Innovation / SKIET",
+            "ja": "SKイノベーション／SKIET"
+          },
+          "title": {
+            "ko": "SK이노베이션, 분리막 자회사 SKIET 흡수합병 가결…내년 2월 1일 합병 예정",
+            "en": "SK Innovation approves absorbing separator unit SKIET, merger set for Feb. 1",
+            "ja": "SKイノベーション、セパレータ子会社SKIETの吸収合併を可決　来年2月1日付の予定"
+          },
+          "summary": {
+            "ko": "SK이노베이션 이사회와 SKIET 임시주총이 12월 22일 합병안을 승인했고, 합병이 끝나면 SKIET는 소멸하고 SK이노베이션이 분리막 사업을 직접 운영합니다. SKIET는 2024년 약 2,910억 원, 2025년 약 2,460억 원의 영업손실을 냈다고 보도됐습니다. 다만 주식매수청구 규모에 따라 합병 조건이 영향을 받을 수 있어 1월 중순까지 절차가 남아 있습니다.",
+            "en": "SK Innovation's board and SKIET's extraordinary shareholder meeting approved the merger on Dec. 22. After it closes, SKIET will cease to exist and SK Innovation will run the separator business directly. SKIET reportedly lost about 291 billion won in 2024 and about 246 billion won in 2025. Procedures continue into mid-January, since share buyback requests could affect the deal.",
+            "ja": "SKイノベーションの取締役会とSKIETの臨時株主総会は12月22日、合併案を承認しました。合併後はSKIETが消滅し、SKイノベーションがセパレータ事業を直接運営します。SKIETの営業損失は2024年が約2,910億ウォン、2025年が約2,460億ウォンと報じられています。株式買取請求の規模によって条件に影響し得るため、1月中旬まで手続きが続きます。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "전남일보(진일보)",
+            "date": "2026-12-22",
+            "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096442"
+          },
+          "related": [
+            {
+              "name": "한국정경신문",
+              "url": "https://kpenews.com/View.aspx?No=4370135"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "경쟁사가 적자 속에서 중국 법인 매각과 증평공장 가동 중단 등 생산거점을 조정하고 있어, 일부 지역의 공급 경쟁이 완화될 가능성이 있습니다. 보도된 SNE리서치 자료로는 올해 1~10월 SKIET 탑재량이 20.3% 감소했습니다.",
+              "en": "The rival is restructuring sites amid losses, including selling its China unit and halting commercial operation at its Jeungpyeong plant, which may ease competition in some regions. SNE Research data cited in reports show SKIET's January–October volume fell 20.3%.",
+              "ja": "競合が赤字の中で中国法人の売却や曽坪工場の稼働停止など拠点を見直しており、一部地域では競争が和らぐ可能性があります。報道で引用されたSNEリサーチの数字では、SKIETの1〜10月の搭載量は20.3%減でした。"
+            },
+            "cons": {
+              "ko": "SK이노베이션은 폴란드 중심으로 유럽·북미 시장을 겨냥하고 ESS용 분리막으로 수요처를 넓힐 계획이어서, 해당 시장에서 경쟁이 이어질 수 있습니다. 전기차용 분리막에서 중국계 점유율이 92.2%(3분기)로 높아 가격 압박도 계속될 수 있습니다.",
+              "en": "SK Innovation plans to focus on Poland to target Europe and North America and to widen into ESS separators, so competition in those markets may continue. Chinese makers hold 92.2% of EV separators (Q3), so price pressure could persist.",
+              "ja": "SKイノベーションはポーランドを中心に欧州・北米市場を狙い、ESS向けセパレータにも需要先を広げる計画で、これらの市場で競争が続く可能性があります。EV用セパレータでは中国系シェアが92.2%（第3四半期）と高く、価格圧力も続くかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "ptl-separator-expansion-20261223",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "중국 PTL 분리막 증설",
+            "en": "PTL separator expansion",
+            "ja": "中国PTLのセパレータ増設"
+          },
+          "title": {
+            "ko": "중국 PTL, 분리막 등 여러 프로젝트에 총 105.8억 위안 투자 계획 공시",
+            "en": "China's PTL announces plans to invest 10.58 billion yuan, including separator capacity",
+            "ja": "中国PTL、セパレータなど複数案件に総額105.8億元の投資計画を公表"
+          },
+          "summary": {
+            "ko": "SMM에 따르면 PTL은 저녁 공시에서 자회사를 통해 연 60억㎡ 규모 리튬이온 전지 분리막 생산능력을 짓는 프로젝트(총 50억 위안)와, 연 60억㎡ 규모 코팅 분리막 프로젝트(30억 위안)를 포함한 투자 계획을 밝혔습니다. 모두 회사의 계획 단계이며, 실제 가동 시점은 확인되지 않았습니다.",
+            "en": "According to SMM, PTL's evening filing includes a subsidiary project to build 6 billion m² a year of lithium-ion separator capacity (5 billion yuan in total) and a 6 billion m² coated-separator project (3 billion yuan). These are company plans, and start-up timing has not been confirmed.",
+            "ja": "SMMによると、PTLは夜の開示で、子会社を通じて年60億㎡規模のリチウムイオン電池用セパレータ生産能力を建設する案件（総額50億元）と、年60億㎡規模のコーティングセパレータ案件（30億元）などの投資計画を示しました。いずれも会社の計画段階で、稼働時期は確認できていません。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "SMM (Shanghai Metals Market)",
+            "date": "2026-12-22",
+            "url": "https://news.metal.com/newscontent/STQFRASJHSMEEQB3JBPN7TFK4DYQR336PF6VRTY-ptl-plans-to-invest-a-total-of-1058-billion-yuan-in-multiple-projects-including-lithium-ion-battery-separator-capacity"
+          },
+          "impact": {
+            "stance": "negative",
+            "pros": {
+              "ko": "중국 업체가 분리막에 대규모 투자를 계획한다는 점은 ESS 등을 포함한 전지 수요 확대를 기대하는 신호로 읽힐 수도 있습니다.",
+              "en": "A Chinese maker planning large separator investment may be read as a sign that it expects battery demand, including ESS, to keep growing.",
+              "ja": "中国メーカーがセパレータに大規模投資を計画していることは、ESSを含む電池需要の拡大を見込む兆しと受け取ることもできます。"
+            },
+            "cons": {
+              "ko": "계획대로 가동되면 공급 과잉과 가격 경쟁이 심해질 가능성이 있고, 중국계 업체가 이미 전기차 분리막 시장 대부분을 차지하고 있어 습식·건식 모두 가격 압박이 커질 수 있습니다.",
+              "en": "If built as planned, oversupply and price competition could intensify. Chinese makers already hold most of the EV separator market, so both wet and dry separators may face more pricing pressure.",
+              "ja": "計画通りに稼働すれば、供給過剰と価格競争が激しくなる可能性があります。中国系はすでにEV用セパレータ市場の大半を占めており、湿式・乾式ともに価格圧力が強まるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "korea-us-ess-shift-20261223",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "미국 ESS 시장",
+            "en": "US ESS market",
+            "ja": "米国ESS市場"
+          },
+          "title": {
+            "ko": "국내 배터리 업계, 내년 사업계획을 미국 ESS 중심으로…EV 라인 ESS 전환 이어져",
+            "en": "Korean battery makers center 2027 plans on US ESS, converting EV lines",
+            "ja": "韓国電池各社、来年の事業計画は米国ESS中心に　EVラインの転換が進む"
+          },
+          "summary": {
+            "ko": "ZDNet코리아에 따르면 국내 주요 배터리 기업들은 미국 ESS 공급을 중심으로 내년 사업계획을 세웠습니다. 수요가 확실하고 중국 기업을 배제하는 정책 효과가 이어지는 데다, 미국 현지 생산세액공제(AMPC)를 받기 위해 전기차용 라인을 ESS용으로 바꾸고 있다고 합니다. 매체는 생산 가능한 물량의 공급처가 이미 내후년까지 확정됐다고 전했지만, 구체적 기업별 수치는 확인하지 못했습니다.",
+            "en": "ZDNet Korea reports that major Korean battery makers have built their 2027 plans around US ESS supply. Demand looks solid, policies that shut out Chinese firms continue, and companies are converting EV lines to ESS to benefit from the US production tax credit (AMPC). The outlet says buyers for all producible volume are already set through 2028, but company-level figures were not confirmed.",
+            "ja": "ZDNetコリアによると、韓国の主要電池メーカーは米国ESS向け供給を軸に来年の事業計画を立てました。需要が確実で、中国企業を排除する政策も続いていることに加え、米国の現地生産税額控除（AMPC）を狙ってEV用ラインをESS用に転換しているといいます。同紙は、生産可能な量の供給先は再来年までにすでに確定したと伝えていますが、企業別の具体的な数字は確認できていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "ZDNet Korea",
+            "date": "2026-12-22",
+            "url": "https://zdnet.co.kr/view/?no=20261221173246"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "ESS용 셀 생산이 늘면 셀당 분리막 수요도 함께 늘 수 있어, 습식·건식 분리막 모두 새로운 수요처가 될 가능성이 있습니다.",
+              "en": "More ESS cell production could lift separator demand, and both wet and dry separators may find a new outlet.",
+              "ja": "ESS用セル生産が増えればセパレータ需要も増える可能性があり、湿式・乾式ともに新しい需要先になり得ます。"
+            },
+            "cons": {
+              "ko": "미국 현지 생산과 중국산 배제 정책이 강화되면 분리막 조달에도 현지 생산·원산지 요건이 영향을 줄 수 있습니다. ESS용은 가격 요구가 엄격해 가격 경쟁이 커질 수 있습니다.",
+              "en": "Stricter US local-production and anti-China policies could bring local-sourcing and origin requirements into separator procurement. ESS buyers often press hard on cost, so price competition may grow.",
+              "ja": "米国の現地生産や中国排除の政策が強まれば、セパレータの調達にも現地生産や原産地の要件が影響する可能性があります。ESS向けはコスト要求が厳しく、価格競争が強まるかもしれません。"
+            }
+          }
+        },
+        {
+          "id": "enchem-hana-rehabilitation-20261223",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "엔켐·하나기술",
+            "en": "Enchem / Hana Technology",
+            "ja": "エンケム／ハナ技術"
+          },
+          "title": {
+            "ko": "전해액 업체 엔켐에 이어 장비업체 하나기술도 회생 신청…업계 유동성 경고",
+            "en": "After electrolyte maker Enchem, equipment maker Hana Technology files for rehabilitation",
+            "ja": "電解液のエンケムに続き、装置メーカーのハナ技術も再生手続きを申請"
+          },
+          "summary": {
+            "ko": "하나기술은 12월 15일 수원회생법원에 회생절차 개시를 신청했습니다. 12월 21일 현재 법원의 개시 결정은 나지 않았고, 파산이나 상장폐지가 확정된 것도 아닙니다. 매체는 고객사 설비투자 지연이 수주 감소와 현금흐름 악화로 이어졌다고 전했습니다.",
+            "en": "Hana Technology applied for court rehabilitation at the Suwon Bankruptcy Court on Dec. 15. As of Dec. 21 the court had not decided whether to start proceedings, and neither bankruptcy nor delisting has been confirmed. The outlet said delayed customer capex led to fewer orders and weaker cash flow.",
+            "ja": "ハナ技術は12月15日、水原回生法院に再生手続きの開始を申請しました。12月21日時点で裁判所の開始決定はなく、破産や上場廃止が確定したわけでもありません。同紙は、顧客の設備投資の遅れが受注減とキャッシュフロー悪化につながったと伝えています。"
+          },
+          "companies": [],
+          "materials": [
+            "electrolyte"
+          ],
+          "source": {
+            "name": "JKN뉴스",
+            "date": "2026-12-21",
+            "url": "https://news.jkn.co.kr/post/1183973"
+          },
+          "impact": {
+            "stance": "negative",
+            "pros": {
+              "ko": "분리막 사업에 직접적인 이점은 크지 않습니다. 다만 취약한 업체가 정리되면 공급망이 안정되는 효과가 장기적으로 있을 수도 있습니다.",
+              "en": "There is little direct upside for separators, though a weeding-out of weak players could eventually leave the supply chain more stable.",
+              "ja": "セパレータ事業への直接的なメリットは大きくありません。ただ、体力の弱い企業が整理されれば、長期的にはサプライチェーンが安定する可能性もあります。"
+            },
+            "cons": {
+              "ko": "전해액 소재와 장비 업체에서 자금난이 이어지면 전지 업계의 설비투자 지연과 재무 부담이 분리막 수요나 거래처 신용 관리에도 영향을 줄 수 있습니다.",
+              "en": "Financial stress at electrolyte and equipment makers suggests delayed capex across the battery chain, which could affect separator demand and customer credit management.",
+              "ja": "電解液や装置メーカーの資金難は電池業界の設備投資の遅れを示しており、セパレータ需要や取引先の信用管理にも影響する可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "uk-eu-ev-tariff-battery-rules-20261223",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "영국·EU 배터리 원산지 규정",
+            "en": "UK–EU battery origin rules",
+            "ja": "英EUの電池原産地規則"
+          },
+          "title": {
+            "ko": "영국·EU, 전기차 10% 관세 위험 완화 합의…배터리 원산지 규정 일부 유예",
+            "en": "UK and EU agree to ease risk of 10% EV tariff with battery-origin relief",
+            "ja": "英国とEU、EVへの10%関税リスクを緩和で合意　電池の原産地規則を一部猶予"
+          },
+          "summary": {
+            "ko": "한 매체에 따르면 영국과 EU는 12월 21일(월) 양측 간 전기차에 10% 관세가 붙을 위험을 낮추는 데 합의했습니다. 1월 1일 더 엄격한 배터리 조달 규정이 시행되기 전 조치로, 일부 서류에 대한 완화는 2028년 말까지 적용되는 것으로 전해졌습니다. 세부 조건은 이 매체 보도 기준이므로 공식 문서 확인이 필요합니다.",
+            "en": "A news outlet reports that on Monday, Dec. 21, the UK and EU agreed to ease the risk of a 10% tariff on EVs traded between them. It came before stricter battery-sourcing rules start on Jan. 1, and the paperwork relief is reported to run through the end of 2028. The details are as reported by one outlet, so official documents should be checked.",
+            "ja": "ある報道によると、英国とEUは12月21日（月）、双方間で取引されるEVに10%関税がかかるリスクを和らげることで合意しました。1月1日にはより厳しい電池調達ルールが始まる前の措置で、書類面の緩和は2028年末まで続くと伝えられています。詳細は1媒体の報道に基づくため、公式文書での確認が必要です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "CTOL Digital",
+            "date": "2026-12-21",
+            "url": "https://www.ctol.digital/news/uk-eu-ev-tariffs-2028-battery-origin-volkswagen-toyota-cellcentric/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "관세 부담이 줄면 유럽 내 전기차 거래와 전지 수요가 유지되는 데 도움이 될 수 있고, 유예 기간 동안 현지 전지·소재 공급망을 정비할 시간이 생깁니다.",
+              "en": "Lower tariff risk may help keep EV trade and battery demand steady in Europe, and the grace period gives time to build local cell and material supply chains.",
+              "ja": "関税リスクが下がれば、欧州でのEV取引と電池需要の維持に役立つ可能性があり、猶予期間中に現地の電池・素材のサプライチェーンを整える時間も生まれます。"
+            },
+            "cons": {
+              "ko": "원산지 규정은 결국 유럽 내 전지 생산과 현지 조달 비중을 높이는 방향이라, 유럽 생산이 없는 분리막 공급업체는 고객사의 현지 조달 요구가 커질 가능성이 있습니다.",
+              "en": "The origin rules ultimately push for more battery production and local sourcing in Europe, so separator suppliers without European output may face stronger local-sourcing requests from customers.",
+              "ja": "原産地規則は最終的に欧州域内での電池生産と現地調達比率を高める方向にあり、欧州生産拠点を持たないセパレータ供給元は、顧客から現地調達を求められる圧力が強まる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "yamato-nissan-leaf-reuse-battery-20261223",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "야마토모빌리티",
+            "en": "Yamato Mobility",
+            "ja": "ヤマトモビリティ"
+          },
+          "title": {
+            "ko": "야마토모빌리티, 닛산 리프 재사용 배터리로 트럭 EV 개조…2027년도 시제차 목표",
+            "en": "Yamato Mobility to use reused Nissan Leaf batteries to convert trucks to EVs, prototype in FY2027",
+            "ja": "ヤマトモビリティ、日産リーフの再利用電池でトラックをEV化　2027年度に試作車完成へ"
+          },
+          "summary": {
+            "ko": "물류 전문지 LNEWS에 따르면 야마토모빌리티는 기존 트럭에 사용 후 EV 배터리를 조합해, 차량과 배터리를 모두 재사용하는 EV 개조를 추진합니다. 닛산 리프의 재사용 배터리를 활용하며, 시제차는 2027년도에 완성하는 것을 목표로 합니다. 목표는 자원순환 촉진과 EV 개조 보급 확대입니다.",
+            "en": "LNEWS reports that Yamato Mobility will combine existing trucks with used EV batteries, reusing both the vehicle and the battery in an EV conversion. It plans to use reused Nissan Leaf batteries and aims to finish a prototype in fiscal 2027. The goals are to promote resource circulation and spread EV conversions.",
+            "ja": "物流専門紙LNEWSによると、ヤマトモビリティは既存のトラックと使用済みEVバッテリーを組み合わせ、車両と電池の双方を再利用するEV化を進めます。日産リーフのリユース電池を活用し、2027年度の試作車完成を目指します。資源循環の促進とEVコンバージョンの普及拡大が狙いです。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "LNEWS",
+            "date": "2026-12-22",
+            "url": "https://www.lnews.jp/2026/12/s1222102.html"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "재사용 배터리는 신규 셀 수요를 직접 늘리지는 않아 분리막 사업에 미치는 영향은 거의 없습니다.",
+              "en": "Reused batteries do not directly add new-cell demand, so the effect on the separator business is likely small.",
+              "ja": "リユース電池は新品セルの需要を直接増やさないため、セパレータ事業への影響はほとんどないとみられます。"
+            },
+            "cons": {
+              "ko": "장기적으로 사용 후 배터리 활용이 늘면 신규 셀 교체 수요가 일부 늦춰질 수 있지만, 규모는 아직 작습니다.",
+              "en": "Over the long run, wider reuse could slightly delay demand for new replacement cells, though the scale is still small.",
+              "ja": "長期的には再利用が広がると新品セルへの交換需要が一部後ずれする可能性がありますが、規模はまだ小さいです。"
+            }
+          }
+        }
+      ],
+      "edition": 50
+    },
+    {
       "date": "2026-12-22",
       "title": {
         "ko": "중국 외 전고체 전지 생산 준비 점검, 중국 EV 배터리 불만 급증, 이집트·인도 배터리 투자 움직임",
