@@ -1,6 +1,295 @@
 {
   "issues": [
     {
+      "date": "2026-12-24",
+      "title": {
+        "ko": "전고체 2030년 점유율 0.2% 전망, NIO·CATL 대형 원통형 협력, 미국 배터리 232조 조사",
+        "en": "Solid-state seen at 0.2% share in 2030, NIO–CATL large cylindrical tie-up, US Section 232 battery probe",
+        "ja": "全固体電池は2030年シェア0.2%との見方、NIO・CATLが大型円筒形で協力、米の電池232条調査"
+      },
+      "summary": {
+        "ko": "한 모닝 리포트는 전고체 전지가 2030년에도 시장 점유율 0.2%에 그칠 것이라는 분석을 전했고, 시장조사기관 전망도 크게 엇갈립니다. 같은 시기 NIO와 CATL은 대형 원통형 전지 협력을 확대했고, 미국의 수입 배터리 232조 조사와 K배터리의 ESS 수주 소식도 이어졌습니다.",
+        "en": "A morning market report said solid-state batteries may hold only a 0.2% share in 2030, and research firms' forecasts differ widely. Meanwhile NIO and CATL widened their cooperation on large cylindrical cells, and news continued on the US Section 232 probe into imported batteries and on Korean makers' ESS orders.",
+        "ja": "ある朝のレポートは、全固体電池の2030年の市場シェアは0.2%にとどまると伝え、調査会社の予測も大きく割れています。一方、NIOとCATLは大型円筒形電池での協力を拡大し、米国の輸入電池に対する232条調査や韓国勢のESS受注の話題も続きました。"
+      },
+      "highlights": {
+        "ko": [
+          "전고체 전지 점유율 2030년 0.2% 전망 보도…조사기관별 수요 전망은 86GWh~607GWh로 큰 차이",
+          "NIO와 CATL, 대형 원통형 전지·배터리 교환·장수명 전지 분야 협력 심화 계약 체결",
+          "미국 232조 수입 배터리 조사 지속, 한국 3사는 ESS 수주 막바지(증권가 추정 포함)"
+        ],
+        "en": [
+          "Report: solid-state could be 0.2% of the market in 2030; research firms' demand forecasts range from 86 GWh to 607 GWh",
+          "NIO and CATL signed a deal to deepen work on large cylindrical cells, battery swapping and long-life batteries",
+          "US Section 232 probe of imported batteries continues; Korea's big three push to close ESS orders (partly analyst estimates)"
+        ],
+        "ja": [
+          "全固体電池の2030年シェアは0.2%との報道。調査機関ごとの需要予測は86GWh〜607GWhと大きく異なります",
+          "NIOとCATLが、大型円筒形電池・バッテリー交換・長寿命電池での協力を深める契約を締結しました",
+          "米国の232条による輸入電池調査は継続中。韓国3社はESS受注の最終局面です（証券会社の推定を含む）"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "대형 원통형 전지",
+          "en": "Large cylindrical cell",
+          "ja": "大型円筒形電池"
+        },
+        "desc": {
+          "ko": "건전지처럼 둥근 금속 통에 전극과 분리막을 말아 넣은 전지 중 크기를 키운 형태입니다. 같은 모양으로 대량 생산하기 쉽고, 전기차 제조사들이 차세대 셀 형태로 주목하고 있습니다.",
+          "en": "It is a bigger version of the round, can-shaped battery, where electrodes and a separator are rolled up inside a metal tube. Its uniform shape suits mass production, so carmakers are watching it as a next-generation cell format.",
+          "ja": "乾電池のような丸い金属缶の中に、電極とセパレータを巻いて入れた電池を大きくしたものです。同じ形で大量生産しやすく、自動車メーカーが次世代のセル形状として注目しています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "solid-state-share-02pct-2030-20261224",
+          "category": "nextgen",
+          "format": "main",
+          "subject": {
+            "ko": "전고체 전지 시장 전망",
+            "en": "Solid-state outlook",
+            "ja": "全固体電池の市場見通し"
+          },
+          "title": {
+            "ko": "\"전고체, 2030년 점유율 0.2% 그칠 것\"…관련주 급락 속 전망 엇갈려",
+            "en": "Report: solid-state may reach only 0.2% share in 2030, as forecasts diverge and stocks slump",
+            "ja": "「全固体電池、2030年のシェアは0.2%にとどまる」との報道…関連株は急落、予測は割れる"
+          },
+          "summary": {
+            "ko": "한 모닝 리포트는 '꿈의 배터리'로 불리는 전고체 전지의 2030년 점유율이 0.2%에 그칠 것이라는 분석을 전했습니다. 수요 전망은 조사기관마다 달라, EV탱크는 반고체·하이브리드를 포함해 607.2GWh, 트렌드포스는 약 86GWh로 추산했다고 합니다. 미국 전고체 관련주인 퀀텀스케이프와 솔리드파워는 한국시간 23일 기준 연초 대비 각각 약 75.6%, 67.5% 하락했습니다.",
+            "en": "A morning market report said solid-state batteries, often called the 'dream battery', may hold just a 0.2% market share in 2030. Demand forecasts differ by firm: EV Tank counts 607.2 GWh including semi-solid and hybrid types, while TrendForce estimates about 86 GWh. As of Dec. 23 (KST), QuantumScape and Solid Power shares were down about 75.6% and 67.5% so far this year.",
+            "ja": "ある朝のレポートは、「夢の電池」と呼ばれる全固体電池の2030年のシェアは0.2%にとどまるとの分析を伝えました。需要予測は調査会社で異なり、EV Tankは半固体・ハイブリッドを含め607.2GWh、TrendForceは約86GWhと見積もっています。米国の関連株QuantumScapeとSolid Powerは、韓国時間23日時点で年初比それぞれ約75.6%、67.5%下落しました。"
+          },
+          "background": {
+            "ko": "전고체 전지는 액체 전해질 대신 고체 전해질을 쓰는 차세대 전지로, 화재 위험이 낮고 에너지 밀도가 높다고 평가받습니다. 보도에 따르면 삼성SDI는 내년 하반기~연말 사이 양산을 목표로 하고, LG에너지솔루션은 전기차용을 2029년으로 잡고 있습니다. 서울신문은 미쓰이금속이 황화물계 고체전해질 공급을 결정했고 CATL이 연구개발 인력을 1,000명 이상으로 늘렸다고 전해, 한중일 경쟁이 이어지고 있음을 보여줍니다.",
+            "en": "Solid-state batteries use a solid electrolyte instead of a liquid one, and are seen as safer and more energy-dense. According to the report, Samsung SDI aims for mass production between the second half of next year and year-end, and LG Energy Solution targets 2029 for EV use. Seoul Shinmun separately reported that Mitsui Kinzoku decided to supply a sulfide solid electrolyte and that CATL grew its R&D team to over 1,000 people, showing the Korea–China–Japan race continues.",
+            "ja": "全固体電池は液体の電解質の代わりに固体電解質を使う次世代電池で、発火リスクが低くエネルギー密度が高いとされます。報道によると、サムスンSDIは来年下期から年末の間の量産を目標にし、LGエナジーソリューションはEV向けを2029年としています。ソウル新聞は、三井金属が硫化物系固体電解質の供給を決め、CATLが研究開発人員を1,000人超に増やしたと伝えており、日韓中の競争が続いています。"
+          },
+          "companies": [
+            "samsungsdi",
+            "lges",
+            "catl",
+            "byd"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "네이트뉴스(모닝 리포트)",
+            "date": "2026-12-24",
+            "url": "https://m.news.nate.com/view/20261224n05000"
+          },
+          "related": [
+            {
+              "name": "서울신문: ‘전고체 배터리’ 한중일 경쟁 격화",
+              "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/24/20261224030003"
+            },
+            {
+              "name": "서울신문: 韓·中·日, 전고체 배터리 경쟁 본격화",
+              "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/23/20261223500268"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 전환이 예상보다 늦어진다면 액체 전해질 리튬이온 전지가 오래 주류로 남아, 습식 Hipore·건식 Celgard 분리막 수요가 유지될 수 있습니다.",
+              "en": "If the shift to solid-state is slower than expected, liquid-electrolyte lithium-ion cells could stay mainstream longer, which may sustain demand for wet-process Hipore and dry-process Celgard separators.",
+              "ja": "全固体電池への移行が想定より遅れれば、液体電解質のリチウムイオン電池が長く主流に残り、湿式Hipore・乾式Celgardセパレータの需要が維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "예측치 편차가 매우 커 장기 전망이 불확실하며, 삼성SDI 등이 휴머노이드용 등 소규모 분야부터 양산을 시작하면 일부 용도에서 분리막 필요성이 줄 가능성도 있습니다. 반고체 전지 등 중간 형태에서의 분리막 역할도 지켜볼 필요가 있습니다.",
+              "en": "Forecasts vary so widely that the long-term picture is unclear, and if makers such as Samsung SDI start small-scale solid-state output (for example for humanoids), separator needs could shrink in some uses. The separator's role in in-between designs such as semi-solid cells also needs watching.",
+              "ja": "予測の幅が非常に大きく長期の見通しは不透明です。サムスンSDIなどがヒューマノイド向けなど小規模用途から量産を始めれば、一部の用途でセパレータの必要性が減る可能性もあります。半固体電池など中間的な形でのセパレータの役割も注視が必要です。"
+            }
+          }
+        },
+        {
+          "id": "nio-catl-large-cylindrical-20261223",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "NIO·CATL 협력",
+            "en": "NIO–CATL deal",
+            "ja": "NIO・CATL協力"
+          },
+          "title": {
+            "ko": "NIO·CATL, 대형 원통형 전지·배터리 교환·장수명 전지 협력 심화",
+            "en": "NIO and CATL deepen cooperation on large cylindrical cells, swapping and long-life batteries",
+            "ja": "NIOとCATL、大型円筒形電池・バッテリー交換・長寿命電池で協力を深化"
+          },
+          "summary": {
+            "ko": "NIO와 CATL이 12월 22일 서명식을 열고 전략 협력을 확대하기로 했다고 양사가 발표했습니다. 대형 원통형 전지는 공동 개발과 검증, 차량 적용, 양산 공급까지 다루는 핵심 분야로 꼽혔고, 배터리 교환 표준 마련에도 함께하기로 했습니다. 구체적인 물량이나 금액은 확인되지 않았습니다.",
+            "en": "NIO and CATL said they held a signing ceremony on Dec. 22 to widen their strategic cooperation. Large cylindrical cells are a key focus, covering joint development, validation, vehicle integration and mass-production supply, and the two will also help shape battery-swapping standards. Volumes and amounts were not disclosed in the sources I checked.",
+            "ja": "NIOとCATLは12月22日に調印式を行い、戦略的協力を拡大すると両社が発表しました。大型円筒形電池は共同開発・検証・車両への搭載・量産供給までを含む重点分野で、バッテリー交換の標準づくりにも共に取り組みます。数量や金額は確認できた情報にありません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CnEVPost",
+            "date": "2026-12-23",
+            "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/"
+          },
+          "related": [
+            {
+              "name": "Gasgoo: NIO Inc., CATL Deepen Strategic Cooperation",
+              "url": "https://autonews.gasgoo.com/articles/news/nio-inc-catl-deepen-strategic-cooperation-in-battery-technology-battery-swapping-2135554970719879169"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "대형 원통형 전지도 전극 사이에 분리막이 들어가는 구조라, 이 형태가 늘면 분리막 수요에 간접적으로 도움이 될 수 있습니다.",
+              "en": "Large cylindrical cells also use a separator between the electrodes, so growth in this format could indirectly support separator demand.",
+              "ja": "大型円筒形電池も電極間にセパレータを使う構造のため、この形状が増えればセパレータ需要を間接的に支える可能性があります。"
+            },
+            "cons": {
+              "ko": "CATL 중심의 중국 내 협력이어서 아사히카세이에 직접 연결되는 내용은 기사에 없고, 영향은 제한적일 것으로 보입니다.",
+              "en": "The deal is centered on CATL in China, and the article does not mention a direct link to Asahi Kasei, so the effect is likely limited.",
+              "ja": "CATLを中心とする中国国内の協力で、旭化成に直接つながる内容は記事になく、影響は限定的とみられます。"
+            }
+          }
+        },
+        {
+          "id": "us-section-232-battery-probe-20261223",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "미 232조 배터리 조사",
+            "en": "US Section 232 probe",
+            "ja": "米232条の電池調査"
+          },
+          "title": {
+            "ko": "미국, 수입 배터리·ESS 대상 232조 조사 진행…12월 관세·통상 점검 자료 공개",
+            "en": "US Section 232 probe of imported batteries and ESS continues; law firm releases December trade alert",
+            "ja": "米国の輸入電池・ESS対象の232条調査が継続、法律事務所が12月の関税・通商レポートを公開"
+          },
+          "summary": {
+            "ko": "미국 상무부가 무역확장법 232조에 따라 전기차 배터리와 상업·산업용 ESS의 수입이 국가안보에 미치는 영향을 조사하고 있고, 결과에 따라 관세나 수입 쿼터가 검토될 수 있습니다. 한국경제 사설에 따르면 대상에는 완제품뿐 아니라 전해질·셀 같은 소재·부품과 관련 기기, 소프트웨어도 포함됩니다. 덴톤스 리는 12월 23일 자료에서 이 조사를 2027년 국내 기업의 주요 대응 과제로 다뤘습니다. 조사 결과와 관세 여부는 아직 확정되지 않았습니다.",
+            "en": "The US Commerce Department is investigating, under Section 232, whether imports of EV batteries and commercial/industrial ESS threaten national security, and tariffs or import quotas could follow. A Hankyung editorial says the scope covers not only finished products but also materials and parts such as electrolytes and cells, related equipment and software. Law firm Dentons Lee covered the probe in a Dec. 23 client alert as a key issue for Korean firms in 2027. The outcome and any tariffs are not yet decided.",
+            "ja": "米商務省は通商拡大法232条に基づき、EV用電池と商業・産業用ESSの輸入が国家安全保障に与える影響を調べており、結果次第で関税や輸入割当が検討される可能性があります。韓国経済新聞の社説によると、対象は完成品だけでなく電解質・セルなどの素材・部品や関連機器、ソフトウェアにも及びます。法律事務所Dentons Leeは12月23日のレポートで、これを2027年の韓国企業の主要課題として取り上げました。調査結果や関税の有無はまだ確定していません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Dentons Lee",
+            "date": "2026-12-23",
+            "url": "https://www.dentonslee.com/ko/insights/articles/2026/december/23/customs-trade-client-alert-december-2026-issue-2"
+          },
+          "related": [
+            {
+              "name": "한국경제 사설: 美, 수입 배터리도 국가안보 조사",
+              "url": "https://www.hankyung.com/article/2026121367641"
+            },
+            {
+              "name": "글로벌이코노믹: 트럼프 행정부, 37조 원 수입 배터리 조사 착수",
+              "url": "https://www.g-enews.com/article/World/2026/12/202612121848117732bd56fbc3c_1"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "수입 배터리·부품에 관세 부담이 생기면 미국 내 생산 거점을 가진 Celgard 등 현지 생산 소재가 상대적으로 유리해질 수 있습니다.",
+              "en": "If tariffs hit imported batteries and parts, locally made materials such as Celgard separators produced in the US could become relatively more attractive.",
+              "ja": "輸入電池・部品に関税負担が生じれば、米国に生産拠点を持つCelgardなど現地生産の素材が相対的に有利になる可能性があります。"
+            },
+            "cons": {
+              "ko": "조사 대상에 소재·부품이 포함돼 있어 일본 등에서 들어가는 분리막도 영향을 받을 수 있습니다. 또 관세 부담으로 미국 내 신규 공장 투자가 위축되면 분리막 수요 증가가 늦어질 수 있습니다.",
+              "en": "Because materials and components are in scope, separators shipped from Japan and elsewhere could also be affected. Tariff costs could also slow new US plant investment, delaying separator demand growth.",
+              "ja": "調査対象に素材・部品が含まれるため、日本などから入るセパレータも影響を受ける可能性があります。また関税負担で米国内の新工場投資が鈍れば、セパレータ需要の拡大が遅れる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "ibc-silver-pegasus-spac-20261223",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "인터내셔널 배터리(IBC)",
+            "en": "International Battery Co.",
+            "ja": "International Battery社"
+          },
+          "title": {
+            "ko": "미 IBC, 실버 페가수스와 6억 달러 규모 사업결합 발표…턴키 기가팩토리 솔루션 확대",
+            "en": "US firm IBC announces $600 million business combination with Silver Pegasus to expand turnkey gigafactory offering",
+            "ja": "米International Battery社、Silver Pegasusとの6億ドル規模の事業統合を発表…ターンキー型ギガファクトリー事業を拡大"
+          },
+          "summary": {
+            "ko": "미국 새너제이에 본사를 둔 International Battery Company(IBC)가 특수목적회사 실버 페가수스와 6억 달러 규모 사업결합을 하기로 했다고 12월 23일 발표했습니다. 회사 측 발표에 따르면 IBC는 리튬이온 셀을 공급하고 셀 기술을 라이선스하며, 고객이 자체 배터리 공장을 세우도록 돕는 'GigaNX' 턴키 솔루션도 제공합니다. 외국우려기업(FEOC) 요건에 맞춘 공급망을 내세웠으며, 이번 사업결합은 발표 단계로 아직 완료되지 않았습니다.",
+            "en": "International Battery Company (IBC), based in San Jose, California, announced on Dec. 23 a $600 million business combination with the special-purpose company Silver Pegasus. According to the company, IBC supplies lithium-ion cells, licenses its cell technology and offers a 'GigaNX' turnkey platform to help customers build their own battery plants. It stresses supply chains designed for FEOC rules, and the deal has been announced but not completed.",
+            "ja": "米カリフォルニア州サンノゼに本社を置くInternational Battery Company（IBC）は12月23日、特別目的会社Silver Pegasusと6億ドル規模の事業統合を行うと発表しました。会社側の発表によると、IBCはリチウムイオンセルの供給とセル技術のライセンスに加え、顧客が自前の電池工場を立ち上げるための「GigaNX」ターンキー型ソリューションも提供します。FEOC（懸念される外国企業）要件に対応するサプライチェーンを打ち出しており、今回の統合は発表段階で、まだ完了していません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "GlobeNewswire (Silver Pegasus Acquisition Corp. 보도자료)",
+            "date": "2026-12-23",
+            "url": "https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "턴키 방식으로 미국 내 셀 공장이 새로 생기면 비중국계 소재를 찾는 수요가 늘어, 현지 생산 분리막에 기회가 될 수 있습니다.",
+              "en": "If turnkey cell plants are built in the US, demand for non-Chinese materials could grow, which may be an opportunity for locally produced separators.",
+              "ja": "ターンキー方式で米国内にセル工場が新設されれば、中国系以外の素材への需要が高まり、現地生産のセパレータに機会となる可能性があります。"
+            },
+            "cons": {
+              "ko": "발표된 거래는 아직 미완료이고 실제 공장 건설이나 분리막 조달 계획은 기사에 나와 있지 않아, 수요로 이어질지는 불확실합니다.",
+              "en": "The deal is not yet complete and the release gives no plant or separator sourcing plans, so it is uncertain whether it will turn into demand.",
+              "ja": "発表された取引は未完了で、実際の工場建設やセパレータ調達の計画は記載がなく、需要につながるかは不透明です。"
+            }
+          }
+        },
+        {
+          "id": "kbattery-ess-orders-yearend-20261224",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "K배터리 ESS 수주",
+            "en": "Korean ESS orders",
+            "ja": "韓国勢のESS受注"
+          },
+          "title": {
+            "ko": "K배터리 3사 ESS 수주 연말 막판 경쟁…삼성SDI는 목표 초과 알려져",
+            "en": "Korea's big three battery makers push for year-end ESS orders; Samsung SDI reportedly beat its target",
+            "ja": "韓国電池3社、年末のESS受注で最終攻勢…サムスンSDIは目標超えと報道"
+          },
+          "summary": {
+            "ko": "머니투데이 보도에 따르면 삼성SDI는 올해 ESS 연간 수주 목표를 넘어선 것으로 알려졌고, SK온과 LG에너지솔루션은 막바지 협상을 벌이고 있습니다. LG에너지솔루션의 올해 목표는 90GWh이며, 3분기까지 누적 수주는 약 50GWh로 증권가가 추정했습니다(회사 공식 수치 아님). 북미 5개 거점에서 연말까지 ESS 생산능력 50GWh 이상을 갖출 계획이라고도 전해졌습니다.",
+            "en": "Money Today reports that Samsung SDI is said to have passed its annual ESS order target, while SK On and LG Energy Solution are in final negotiations. LG Energy Solution's target for this year is 90 GWh, and brokerages estimate about 50 GWh of cumulative orders through Q3 (an analyst estimate, not an official figure). It is also reported to be building over 50 GWh of ESS capacity across five North American sites by year-end.",
+            "ja": "マネートゥデイの報道によると、サムスンSDIは今年のESS年間受注目標を超えたとされ、SK OnとLGエナジーソリューションは最終交渉を進めています。LGエナジーソリューションの今年の目標は90GWhで、第3四半期までの累計受注は約50GWhと証券会社が推定しています（会社の公式数値ではありません）。北米5拠点で年末までに50GWh以上のESS生産能力を整える計画とも伝えられています。"
+          },
+          "companies": [
+            "samsungsdi",
+            "skon",
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "머니투데이(서플 게재)",
+            "date": "2026-12-24",
+            "url": "https://supple.kr/news/cmxzw6qzr9to814fxmr5uvzbi"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "ESS용 셀 생산이 늘면 셀당 들어가는 분리막 수요도 함께 늘 수 있어, 북미 ESS 거점 확대는 Celgard 등 현지 공급에 기회가 될 수 있습니다.",
+              "en": "More ESS cell production can lift separator demand, so growth in North American ESS sites may be an opportunity for local supply such as Celgard.",
+              "ja": "ESS用セルの生産が増えればセパレータ需要も増える可能性があり、北米のESS拠点拡大はCelgardなど現地供給の機会になり得ます。"
+            },
+            "cons": {
+              "ko": "ESS는 가격 경쟁이 치열한 분야여서 분리막에도 단가 인하 압력이 커질 수 있습니다. 수주 수치 일부가 추정치라 실제 물량 확정은 확인이 필요합니다.",
+              "en": "ESS is a price-sensitive market, so pressure on separator prices could rise. Part of the order figures are estimates, so actual confirmed volumes need checking.",
+              "ja": "ESSは価格競争が厳しい分野で、セパレータにも値下げ圧力が強まる可能性があります。受注数値の一部は推定のため、実際の確定数量は確認が必要です。"
+            }
+          }
+        }
+      ],
+      "edition": 51
+    },
+    {
       "date": "2026-12-23",
       "title": {
         "ko": "도요타 전고체 양산 준비, SK이노베이션 분리막 합병 확정, 중국 PTL 분리막 증설 계획",
