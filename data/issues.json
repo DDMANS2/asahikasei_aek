@@ -1,6 +1,373 @@
 {
   "issues": [
     {
+      "date": "2026-12-25",
+      "title": {
+        "ko": "삼성SDI 미국 ESS 현지 생산 개시, SK온–네오볼타 9GWh 계약, 삼성SDI 헝가리 증축 승인 정지",
+        "en": "Samsung SDI starts US ESS output, SK On–NeoVolta 9GWh deal, Hungary expansion approval paused",
+        "ja": "サムスンSDIが米ESS現地生産を開始、SK On–ネオボルタ9GWh契約、ハンガリー増設承認が停止"
+      },
+      "summary": {
+        "ko": "삼성SDI가 미국 인디애나 합작공장에서 ESS용 배터리 현지 생산에 들어갔다고 보도됐고, SK온 미국 법인도 네오볼타와 9GWh 규모 공급 계약을 맺었습니다. 한편 삼성SDI 헝가리 공장 증축분의 사용승인 절차가 정지됐고, 테슬라 파워월 2 리콜 조치 등 안전 이슈도 이어졌습니다.",
+        "en": "Samsung SDI was reported to have started local production of ESS batteries at its Indiana joint venture, and SK On's US unit signed a 9GWh supply deal with NeoVolta. Meanwhile, approval for Samsung SDI's Hungary plant expansion was paused, and safety issues such as the Tesla Powerwall 2 recall continued.",
+        "ja": "サムスンSDIが米インディアナ州の合弁工場でESS向け電池の現地生産を始めたと報じられ、SK Onの米国子会社もネオボルタと9GWhの供給契約を結びました。一方、サムスンSDIのハンガリー工場の増設分は使用承認手続きが停止され、テスラのPowerwall 2リコール対応など安全面の話題も続きました。"
+      },
+      "highlights": {
+        "ko": [
+          "삼성SDI가 스텔란티스와의 인디애나 합작공장에서 ESS용 배터리 양산을 시작했다고 보도됐습니다(매체 보도).",
+          "SK온 미국 법인과 네오볼타가 2028~2031년 납품 예정인 9GWh 규모 팩 공급 계약을 체결했습니다.",
+          "삼성SDI 헝가리 괴드 공장 증축분의 사용승인 절차가 정지됐지만 사유와 재개 일정은 공개되지 않았습니다."
+        ],
+        "en": [
+          "Samsung SDI reportedly began mass production of ESS batteries at its Indiana joint venture with Stellantis (media report).",
+          "SK On's US unit and NeoVolta signed a 9GWh battery pack supply deal, with deliveries planned for 2028–2031.",
+          "Approval for the expanded buildings at Samsung SDI's Göd plant in Hungary was paused; no reason or restart date has been disclosed."
+        ],
+        "ja": [
+          "サムスンSDIが、ステランティスとのインディアナ合弁工場でESS向け電池の量産を始めたと報じられました（メディア報道）。",
+          "SK Onの米国子会社とネオボルタが、2028～2031年納入予定の9GWh規模のパック供給契約を結びました。",
+          "サムスンSDIのハンガリー・ゲド工場の増設分について使用承認手続きが停止されましたが、理由や再開時期は公表されていません。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "ESS(에너지저장장치)",
+          "en": "ESS (Energy Storage System)",
+          "ja": "ESS（定置用蓄電システム）"
+        },
+        "desc": {
+          "ko": "ESS는 전기를 배터리에 저장해 두었다가 필요할 때 꺼내 쓰는 대형 저장 설비입니다. 태양광·풍력처럼 발전량이 들쭉날쭉한 전력을 안정적으로 쓰도록 돕습니다.",
+          "en": "An ESS is a large facility that stores electricity in batteries and releases it when needed. It helps make uneven power from solar and wind more stable to use.",
+          "ja": "ESSは、電気を電池にためておき、必要なときに取り出して使う大型の蓄電設備です。太陽光や風力のように発電量が変わりやすい電力を、安定して使うために役立ちます。"
+        }
+      },
+      "stories": [
+        {
+          "id": "samsungsdi-us-ess-production-20261224",
+          "category": "cell",
+          "format": "main",
+          "subject": {
+            "ko": "삼성SDI 미국 ESS 생산",
+            "en": "Samsung SDI US ESS",
+            "ja": "サムスンSDI 米ESS生産"
+          },
+          "title": {
+            "ko": "삼성SDI, 미국 인디애나 합작공장에서 ESS 배터리 현지 생산 개시 보도",
+            "en": "Samsung SDI reported to start local ESS battery production at Indiana joint venture",
+            "ja": "サムスンSDI、米インディアナ合弁工場でESS電池の現地生産を開始と報道"
+          },
+          "summary": {
+            "ko": "한 증시 매체는 삼성SDI가 스텔란티스와 세운 스타플러스에너지 합작법인에서 ESS용 'SBB 2.0'의 현지 생산을 시작했다고 전했습니다. 이 매체에 따르면 회사는 이 거점을 바탕으로 북미 고객 공급을 늘릴 계획입니다. 같은 기사는 회사가 올해 60GWh 넘는 ESS용 배터리 수주를 확보했다고 설명했다고 전했습니다. 다만 삼성SDI의 공식 보도자료가 아니라 매체 보도를 통해 확인한 내용입니다.",
+            "en": "A stock-market news outlet reported that Samsung SDI has begun local production of its ESS product 'SBB 2.0' at StarPlus Energy, its joint venture with Stellantis. According to the outlet, the company plans to expand supply to North American customers from this site. The same article says the company explained it has secured more than 60GWh of ESS battery orders this year. This comes from a media report, not an official Samsung SDI press release.",
+            "ja": "ある株式市況メディアは、サムスンSDIがステランティスとの合弁会社スタープラス・エナジーで、ESS向け「SBB 2.0」の現地生産を始めたと伝えました。同メディアによると、同社はこの拠点をもとに北米顧客への供給を広げる計画です。同記事は、同社が今年60GWh超のESS向け電池の受注を確保したと説明したとも伝えています。サムスンSDIの公式発表ではなく、メディア報道で確認した内容です。"
+          },
+          "background": {
+            "ko": "ESS는 AI 데이터센터 확대와 재생에너지 보급으로 수요가 늘고 있어, 전기차 부진을 겪는 배터리 업체들이 ESS로 무게를 옮기고 있습니다. 미국에서는 현지 생산 여부와 중국계 기업 의존도가 세제 혜택과 전력망 안보 심사에서 중요하게 다뤄집니다. 같은 날 한 매체는 미국 에너지부가 공급업체의 원격 접속·정비 권한을 제한하는 조건으로 거래를 허용할 길을 열어 두었다고 분석했습니다.",
+            "en": "ESS demand is growing with the spread of AI data centers and renewable energy, and battery makers hit by weak EV sales are shifting toward ESS. In the US, local production and reliance on Chinese-linked firms matter for tax benefits and grid-security reviews. A same-day media analysis noted that the US Department of Energy has left room to allow deals if suppliers' remote access and maintenance rights are restricted.",
+            "ja": "ESSはAIデータセンターの拡大や再生可能エネルギーの普及で需要が伸びており、EV販売の低迷に直面する電池メーカーはESSへ軸足を移しています。米国では、現地生産の有無や中国系企業への依存度が、税制優遇や電力網の安全保障審査で重視されます。同日、ある媒体は、米エネルギー省が供給業者の遠隔アクセスや保守の権限を制限することを条件に取引を認める余地を残している、と分析しました。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [],
+          "source": {
+            "name": "잡포스트(JOBPOST)",
+            "date": "2026-12-24",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247727"
+          },
+          "related": [
+            {
+              "name": "글로벌이코노믹: 미국산 배터리 누가 통제하나(LG엔솔·삼성SDI ESS 계약 비교)",
+              "url": "https://www.g-enews.com/article/World/2026/12/2026122417324488429a1f309431_1"
+            },
+            {
+              "name": "파이낸셜뉴스: 삼성SDI 목표가 하향(DB증권)",
+              "url": "https://www.fnnews.com/news/202612230836091533"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "미국 ESS 셀 현지 생산이 늘면 셀에 들어가는 분리막 수요도 함께 늘 수 있고, 현지 조달을 중시하는 고객에게 북미 공급 체제가 강점이 될 수 있습니다.",
+              "en": "More local ESS cell output in the US could lift demand for the separators inside those cells, and a North American supply setup may appeal to customers who value local sourcing.",
+              "ja": "米国でのESSセル現地生産が増えれば、セルに使われるセパレータの需要も増える可能性があり、現地調達を重視する顧客には北米供給体制が強みになり得ます。"
+            },
+            "cons": {
+              "ko": "삼성SDI가 어떤 분리막 공급처를 쓰는지는 기사에서 확인되지 않으며, 현지 조달·안보 요건이 강화되면 공급망 선택에서 불리해질 수도 있습니다. ESS용은 가격 경쟁이 심한 LFP 중심이어서 가격 압력이 커질 수 있습니다.",
+              "en": "The article does not say which separator suppliers Samsung SDI uses, and tighter local-sourcing or security rules could affect supplier selection. ESS is often LFP-based with strong price competition, which may increase pricing pressure.",
+              "ja": "記事ではサムスンSDIがどのセパレータ供給元を使うかは確認できず、現地調達や安全保障の要件が厳しくなると供給網の選定に影響する可能性があります。ESS向けは価格競争の激しいLFP中心のことが多く、価格圧力が強まる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "skon-neovolta-9gwh-20261223",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "SK온·네오볼타",
+            "en": "SK On / NeoVolta",
+            "ja": "SK On・ネオボルタ"
+          },
+          "title": {
+            "ko": "SK온 미국 법인, 네오볼타와 9GWh 배터리 팩 공급 계약",
+            "en": "SK On's US unit signs 9GWh battery pack supply deal with NeoVolta",
+            "ja": "SK On米国子会社、ネオボルタと9GWhのバッテリーパック供給契約"
+          },
+          "summary": {
+            "ko": "ESS 업체 네오볼타는 12월 18일 SK온 미국 법인(SK Battery America)과 9GWh 규모 배터리 팩 공급 계약을 맺었다고 발표했습니다. 네오볼타가 SK온이 미국에서 만든 파우치 셀로 팩을 만들어 공급하고, 납품은 2028년부터 2031년까지 이어질 예정입니다. 8월에 발표된 협력 틀(LFP 파우치 셀 9GWh)이 정식 계약으로 이어진 것으로, 납품 시기는 예정입니다.",
+            "en": "ESS maker NeoVolta announced on December 18 that it signed a 9GWh battery pack supply agreement with SK On's US unit, SK Battery America. NeoVolta will build packs using pouch cells made by SK On in the US, with deliveries planned from 2028 through 2031. It formalizes a framework announced in August (9GWh of LFP pouch cells); the delivery schedule is a plan.",
+            "ja": "ESS事業者のネオボルタは12月18日、SK Onの米国子会社SK Battery Americaと9GWh規模のバッテリーパック供給契約を結んだと発表しました。ネオボルタがSK Onの米国製パウチセルでパックを作って供給し、納入は2028年から2031年まで続く予定です。8月に発表された枠組み（LFPパウチセル9GWh）が正式契約になったもので、納入時期は予定です。"
+          },
+          "companies": [
+            "skon"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Energy-Storage.News",
+            "date": "2026-12-23",
+            "url": "https://energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary"
+          },
+          "related": [
+            {
+              "name": "Charged EVs: NeoVolta to supply SK On with 9 GWh",
+              "url": "https://chargedevs.com/newswire/neovolta-to-supply-sk-on-with-9-gwh-of-battery-packs-for-energy-storage-projects/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미국 내 ESS용 LFP 파우치 셀 수요가 중장기적으로 이어진다는 신호여서, 파우치 셀에도 쓰이는 분리막의 수요 기반이 될 수 있습니다.",
+              "en": "It signals continued mid- to long-term US demand for ESS LFP pouch cells, which could support demand for the separators used in pouch cells.",
+              "ja": "米国のESS向けLFPパウチセルの需要が中長期で続くことを示す動きで、パウチセルにも使われるセパレータの需要の下支えになる可能性があります。"
+            },
+            "cons": {
+              "ko": "납품이 2028년부터라 단기 효과는 제한적이며, 셀 안에 들어가는 분리막 공급사는 기사에서 확인되지 않습니다. SK온은 계열 분리막 업체와의 관계도 있어 외부 업체 몫은 불확실합니다.",
+              "en": "Deliveries start in 2028, so near-term impact is limited, and the article does not name the cell's separator supplier. SK On also has ties to an affiliated separator maker, so the share open to outside suppliers is uncertain.",
+              "ja": "納入は2028年からのため短期的な効果は限られ、セルのセパレータ供給元は記事では確認できません。SK Onにはグループ内のセパレータ企業との関係もあり、外部企業が取れる割合は不透明です。"
+            }
+          }
+        },
+        {
+          "id": "samsungsdi-hungary-approval-paused-20261223",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "삼성SDI 헝가리 공장",
+            "en": "Samsung SDI Hungary",
+            "ja": "サムスンSDI ハンガリー"
+          },
+          "title": {
+            "ko": "삼성SDI 헝가리 괴드 공장 증축분, 사용승인 절차 정지",
+            "en": "Approval procedure paused for expanded buildings at Samsung SDI's Göd plant",
+            "ja": "サムスンSDIのハンガリー・ゲド工場、増設分の使用承認手続きが停止"
+          },
+          "summary": {
+            "ko": "보도에 따르면 헝가리 페슈트주 정부청이 12월 18일 삼성SDI 헝가리법인의 괴드 공장 301동·302동 증축분에 대한 사용승인 절차를 정지하는 행정공고 2건을 게시했습니다. 기존 생산시설 전체의 가동 중단이나 최종 불허와는 구별되는 조치이며, 정지 사유와 재개 일정은 공개되지 않았습니다. 이 소식에 삼성SDI 주가가 약세를 보였다고 매체는 전했습니다.",
+            "en": "According to the report, the Pest County Government Office in Hungary posted two administrative notices on December 18 pausing the occupancy-approval procedure for the expanded buildings 301 and 302 at Samsung SDI's Göd plant. This is distinct from halting the whole existing plant or a final refusal, and neither the reason nor the restart date has been disclosed. The outlet said Samsung SDI's share price weakened.",
+            "ja": "報道によると、ハンガリーのペシュト県政府庁は12月18日、サムスンSDIハンガリー法人のゲド工場301棟・302棟の増設分について、使用承認手続きを停止する行政公告を2件掲示しました。既存の生産設備全体の稼働停止や最終的な不許可とは区別される措置で、停止の理由や再開時期は公表されていません。同メディアは、サムスンSDIの株価が軟調だったと伝えています。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [],
+          "source": {
+            "name": "JKN 뉴스",
+            "date": "2026-12-23",
+            "url": "https://news.jkn.co.kr/post/1188227"
+          },
+          "impact": {
+            "stance": "negative",
+            "pros": {
+              "ko": "기존 생산 시설은 계속 운영되는 것으로 보도돼, 당장 기존 물량에는 큰 변화가 없을 수 있습니다.",
+              "en": "The existing production facilities are reported to remain in operation, so current volumes may not change much for now.",
+              "ja": "既存の生産設備は稼働を続けると報じられており、当面は既存の数量に大きな変化がない可能性があります。"
+            },
+            "cons": {
+              "ko": "증축 가동이 지연되면 유럽 내 셀 생산 확대에 따른 분리막 수요 증가 시점이 늦춰질 수 있습니다. 다만 사유가 공개되지 않아 영향 범위는 불확실합니다.",
+              "en": "If the expansion start is delayed, the timing of higher separator demand from added cell output in Europe could be pushed back. Because no reason has been given, the extent of the impact is uncertain.",
+              "ja": "増設の稼働が遅れれば、欧州でのセル生産拡大に伴うセパレータ需要増の時期が後ろ倒しになる可能性があります。ただし理由が公表されていないため、影響の範囲は不透明です。"
+            }
+          }
+        },
+        {
+          "id": "innox-lithium-hydroxide-mass-supply-20261224",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "이녹스리튬",
+            "en": "Innox Lithium",
+            "ja": "イノックス・リチウム"
+          },
+          "title": {
+            "ko": "이녹스리튬, 국내 배터리사에 수산화리튬 양산 공급 개시",
+            "en": "Innox Lithium begins mass supply of lithium hydroxide to a major Korean battery maker",
+            "ja": "イノックス・リチウム、韓国の大手電池メーカーへ水酸化リチウムの量産供給を開始"
+          },
+          "summary": {
+            "ko": "이녹스첨단소재 자회사 이녹스리튬은 24일 국내 주요 배터리 고객사에서 고순도 수산화리튬의 최종 품질 승인을 받고 양산 공급을 시작했다고 밝혔습니다(회사 측 발표). 연 2만 톤 규모의 오창 생산라인을 쓰며, 회사는 앞으로 고객사 확대와 추가 장기 공급계약을 추진할 방침입니다. 고객사 이름은 공개되지 않았습니다.",
+            "en": "Innox Lithium, a subsidiary of Innox Advanced Materials, said on the 24th that it won final quality approval for high-purity lithium hydroxide from a major Korean battery customer and started mass supply (company announcement). It uses its Ochang line with 20,000 tons of annual capacity, and plans to add customers and seek more long-term contracts. The customer was not named.",
+            "ja": "イノックス先端素材の子会社イノックス・リチウムは24日、韓国の主要電池顧客から高純度水酸化リチウムの最終品質承認を得て、量産供給を始めたと発表しました（会社発表）。年産2万トン規模の梧倉（オチャン）ラインを使い、今後は顧客拡大と追加の長期供給契約を目指す方針です。顧客名は公表されていません。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "뉴스핌",
+            "date": "2026-12-24",
+            "url": "https://www.newspim.com/news/view/20261224000123"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "양극재 원료인 수산화리튬의 국내 공급원이 늘어도 분리막 사업에 직접 미치는 영향은 크지 않으며, 소재 공급망 안정이 셀 생산에 도움이 되는 정도의 간접 효과가 있을 수 있습니다.",
+              "en": "More domestic supply of lithium hydroxide, a cathode raw material, has little direct effect on separators; at most, a steadier materials supply chain may indirectly help cell production.",
+              "ja": "正極材原料の水酸化リチウムの国内供給元が増えても、セパレータ事業への直接の影響は大きくなく、素材供給網の安定がセル生産を支えるという間接的な効果にとどまる可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막과의 직접적인 불리한 요인은 거의 없습니다.",
+              "en": "There are almost no direct downsides for separators.",
+              "ja": "セパレータにとって直接の不利な要因はほとんどありません。"
+            }
+          }
+        },
+        {
+          "id": "daiei-genen-battery-recycling-20261224",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "大栄産業·元年",
+            "en": "Daiei Sangyo / Genen",
+            "ja": "大栄産業・元年"
+          },
+          "title": {
+            "ko": "大栄産業·元年, 전지 판매~방폭 회수~재자원화 연계 업무제휴 기본합의",
+            "en": "Daiei Sangyo and Genen agree in principle on tie-up from battery sales to explosion-proof collection and recycling",
+            "ja": "大栄産業と元年、電池の販売から防爆回収・再資源化までつなぐ業務提携で基本合意"
+          },
+          "summary": {
+            "ko": "두 회사는 리튬이온전지 자원순환에 관한 업무제휴 기본합의서를 맺고, 판매·방폭 회수·재자원화를 잇는 구조를 협의하기 시작했습니다. 대상은 웰리온사의 고액 혼합형 전지 '제로파이어셀'을 쓴 산업용·가정용 축전지와 UPS입니다. 회수한 전지에서 음극 흑연을 꺼내 그래핀으로 만들어 재활용하는 계획도 포함되며, 아직 협의 시작 단계입니다.",
+            "en": "The two companies signed a basic agreement on a lithium-ion battery resource-circulation tie-up and began discussing a scheme linking sales, explosion-proof collection and recycling. It covers industrial and home storage batteries and UPS units using Welion's solid-liquid hybrid 'Zero Fire Cell'. The plan includes turning graphite recovered from the anode into graphene; talks are only at the starting stage.",
+            "ja": "両社はリチウムイオン電池の資源循環に関する業務提携の基本合意書を結び、販売・防爆回収・再資源化をつなぐ仕組みの協議を始めました。対象は、ウェリオン社の固液混合電池「ゼロファイヤーセル」を搭載した産業用・家庭用蓄電池とUPSです。回収した電池から負極の黒鉛を取り出してグラフェンにする計画も含まれ、協議はまだ開始段階です。"
+          },
+          "companies": [],
+          "materials": [
+            "anode",
+            "recycling"
+          ],
+          "source": {
+            "name": "Response.jp",
+            "date": "2026-12-24",
+            "url": "https://response.jp/article/2026/12/24/420665.html"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "사용 후 전지의 회수·재자원화 체계가 늘면 업계 전반의 자원순환 요구에 대응하기 쉬워질 수 있습니다.",
+              "en": "A broader take-back and recycling system for used batteries could make it easier for the industry to meet resource-circulation demands.",
+              "ja": "使用済み電池の回収・再資源化の仕組みが広がれば、業界全体として資源循環への要請に対応しやすくなる可能性があります。"
+            },
+            "cons": {
+              "ko": "이번 건은 소규모 협의 단계이고 분리막 수요나 경쟁 구도에 미치는 직접적 영향은 거의 없습니다.",
+              "en": "This is a small, early-stage discussion with almost no direct effect on separator demand or competition.",
+              "ja": "今回は小規模な協議段階で、セパレータの需要や競争環境への直接的な影響はほとんどありません。"
+            }
+          }
+        },
+        {
+          "id": "tesla-powerwall2-charge-cap-20261224",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "테슬라 파워월 2",
+            "en": "Tesla Powerwall 2",
+            "ja": "テスラ Powerwall 2"
+          },
+          "title": {
+            "ko": "테슬라, 리콜 대상 파워월 2의 충전 상한을 50%로 제한",
+            "en": "Tesla caps recalled Powerwall 2 units at 50% charge",
+            "ja": "テスラ、リコール対象のPowerwall 2の充電上限を50%に制限"
+          },
+          "summary": {
+            "ko": "보도에 따르면 테슬라는 리콜 대상 파워월 2 중 일부를 완전히 정지시키는 대신 충전 상태를 최대 50%로 제한해 계속 쓰게 하고 있습니다. 회사는 해당 제품을 파워월 3로 무상 교체하고 남은 보증을 1년 늘릴 계획이라고 합니다. 미국 리콜 대상은 2020년 11월~2022년 12월 판매된 미국산 약 1만 500대입니다. 이 매체는 일부 경우 연기나 불꽃이 날 수 있다고 전했으며, 원인 부품은 기사에서 확인되지 않습니다.",
+            "en": "According to the report, instead of shutting some recalled Powerwall 2 units down completely, Tesla is limiting their state of charge to up to 50% so they can keep running. The company plans to replace them with a Powerwall 3 free of charge and extend the remaining warranty by a year. The US recall covers about 10,500 US-made units sold between November 2020 and December 2022. The outlet says smoke or flames may occur in isolated cases; the article does not identify the cause.",
+            "ja": "報道によると、テスラはリコール対象のPowerwall 2の一部について、完全停止ではなく充電状態を最大50%に制限して使い続けられるようにしています。同社は該当製品をPowerwall 3へ無償交換し、残りの保証を1年延長する計画とのことです。米国のリコール対象は2020年11月～2022年12月に販売された米国製の約1万500台です。同メディアは、ごくまれに発煙や発火の恐れがあると伝えていますが、原因部品は記事では確認できません。"
+          },
+          "companies": [
+            "tesla"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Latest EV News",
+            "date": "2026-12-24",
+            "url": "https://www.latestevnews.com/articles/tesla-powerwall-2-recalled-batteries-capped-at-50percent"
+          },
+          "related": [
+            {
+              "name": "Drive Tesla: Powerwall 2 recall 50% charge limit",
+              "url": "https://driveteslacanada.ca/energy/powerwall-2-recall-50-percent-charge-limit/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "가정용·ESS 전지의 안전 문제가 부각되면 안전성을 높이는 소재, 특히 내열성이 높은 분리막에 대한 관심이 커질 가능성이 있습니다.",
+              "en": "When safety issues in home and ESS batteries draw attention, interest may grow in safety-enhancing materials such as heat-resistant separators.",
+              "ja": "家庭用・ESS電池の安全問題が注目されると、耐熱性の高いセパレータなど安全性を高める素材への関心が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "원인이 분리막과 관련 있다는 근거는 기사에 없으며, ESS 화재·리콜이 이어지면 ESS 도입 심리가 위축될 수 있습니다.",
+              "en": "Nothing in the article links the cause to separators, and repeated ESS fires or recalls could dampen ESS adoption sentiment.",
+              "ja": "原因がセパレータに関係するという根拠は記事になく、ESSの火災やリコールが続くとESS導入への心理が冷える可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "nite-lib-disposal-warning-20261224",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "NITE 폐기 주의",
+            "en": "NITE disposal warning",
+            "ja": "NITE 廃棄の注意喚起"
+          },
+          "title": {
+            "ko": "일본 NITE, 연말 대청소 때 리튬이온전지 제품 버리는 방법 주의 당부",
+            "en": "Japan's NITE urges care when discarding lithium-ion battery products during year-end cleaning",
+            "ja": "NITE、年末の大掃除でリチウムイオン電池製品の捨て方に注意を呼びかけ"
+          },
+          "summary": {
+            "ko": "일본 제품평가기술기반기구(NITE)는 모바일 배터리 같은 리튬이온전지 제품을 다른 쓰레기와 섞어 버리면 발화 위험이 있다며 주의를 당부했습니다. NHK가 12월 24일 이를 전했습니다. 기사에서 확인된 것은 주의 당부이며 새로운 규제는 아닙니다.",
+            "en": "Japan's National Institute of Technology and Evaluation (NITE) warned that mixing lithium-ion battery products such as mobile batteries with other trash risks fires. NHK reported this on December 24. What was confirmed is a call for caution, not a new regulation.",
+            "ja": "製品評価技術基盤機構（NITE）は、モバイルバッテリーなどリチウムイオン電池を使った製品をほかのゴミと混ぜて捨てると発火するリスクがあるとして、注意を呼びかけています。NHKが12月24日に伝えました。確認できたのは注意喚起で、新たな規制ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "NHK",
+            "date": "2026-12-24",
+            "url": "https://news.web.nhk/newsweb/na/nd-20261224de96768"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "전지 발화 사고에 대한 사회적 관심이 높아지면 안전성이 높은 소재의 가치가 다시 주목받을 가능성이 있습니다.",
+              "en": "Greater public attention to battery fires may bring renewed focus on the value of safer materials.",
+              "ja": "電池の発火事故への社会的関心が高まれば、安全性の高い素材の価値が改めて注目される可能性があります。"
+            },
+            "cons": {
+              "ko": "폐기 단계의 주의 당부여서 분리막 사업에 직접적인 영향은 거의 없습니다.",
+              "en": "As this is a disposal-stage warning, it has almost no direct impact on the separator business.",
+              "ja": "廃棄段階での注意喚起のため、セパレータ事業への直接的な影響はほとんどありません。"
+            }
+          }
+        }
+      ],
+      "edition": 52
+    },
+    {
       "date": "2026-12-24",
       "title": {
         "ko": "전고체 2030년 점유율 0.2% 전망, NIO·CATL 대형 원통형 협력, 미국 배터리 232조 조사",
