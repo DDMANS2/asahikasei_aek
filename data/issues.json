@@ -1,6 +1,363 @@
 {
   "issues": [
     {
+      "date": "2026-12-26",
+      "title": {
+        "ko": "스미토모화학의 도레이 한국 분리막 법인 인수 공시, GAC 60Ah 전고체 셀, LFP 양극재 증설 경쟁",
+        "en": "Sumitomo Chemical to buy Toray's Korean separator unit, GAC's 60Ah solid-state cell, LFP cathode race",
+        "ja": "住友化学が東レ韓国セパレータ会社を取得へ、GACの60Ah全固体セル、LFP正極材の増産競争"
+      },
+      "summary": {
+        "ko": "스미토모화학이 도레이 계열 한국 분리막 법인을 완전 자회사로 편입한다는 공시가 전해졌습니다. 중국 GAC의 60Ah급 전고체 셀 발표, 국내 양극재 업체의 LFP 확대 경쟁, 독일 ESS 시장 성장도 함께 다룹니다.",
+        "en": "A filing reported that Sumitomo Chemical will make Toray's Korean separator company a wholly owned subsidiary. The issue also covers GAC's 60Ah solid-state cell, the LFP cathode race among Korean makers, and Germany's growing storage market.",
+        "ja": "住友化学が東レ系の韓国セパレータ会社を完全子会社にするという開示が伝えられました。中国GACの60Ah級全固体セル、韓国正極材メーカーのLFP拡大競争、ドイツの蓄電市場の成長も取り上げます。"
+      },
+      "highlights": {
+        "ko": [
+          "스미토모화학이 도레이 배터리 분리막 필름 한국 법인의 주식을 취득해 완전 자회사로 만들 계획을 공시했습니다(공시 요약 기준).",
+          "중국 GAC는 60Ah를 넘는 전고체 파우치 셀을 연속 제작했다고 밝혔지만, 2026년 차량 시험 목표는 접은 것으로 보도됐습니다.",
+          "포스코퓨처엠과 엘앤에프 등이 LFP 양극재 양산·증설에 나서며 북미 ESS용 수요를 겨냥하고 있습니다."
+        ],
+        "en": [
+          "Sumitomo Chemical filed notice that it will acquire the shares of Toray's Korean battery separator film company and make it a wholly owned subsidiary (based on a filing summary).",
+          "China's GAC said it has continuously made all-solid-state pouch cells above 60Ah, but reports say it dropped its 2026 vehicle trial target.",
+          "POSCO Future M, L&F and others are starting or expanding LFP cathode output, aiming at North American storage demand."
+        ],
+        "ja": [
+          "住友化学が、東レのバッテリーセパレータフィルム韓国法人の株式を取得し完全子会社にする方針を開示しました（開示要約ベース）。",
+          "中国GACは60Ahを超える全固体パウチセルを連続試作したと述べましたが、2026年の車両試験目標は見送られたと報じられています。",
+          "ポスコフューチャーエムやエルアンドエフなどがLFP正極材の量産・増設を進め、北米の蓄電用需要を狙っています。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "반고체 전지",
+          "en": "Semi-solid battery",
+          "ja": "半固体電池"
+        },
+        "desc": {
+          "ko": "액체 전해질과 고체 전해질을 함께 쓰는 중간 단계의 전지로, '고체·액체 혼합형'이라고도 부릅니다. 완전한 전고체와 달리 분리막 등 기존 부품을 쓰는 경우가 많아, 전고체로 가는 가교 기술로 여겨집니다.",
+          "en": "A semi-solid battery is an in-between design that uses both liquid and solid electrolyte, so it is also called a hybrid solid-liquid battery. Unlike a true all-solid-state cell, it often still uses conventional parts such as separators, so it is seen as a bridge to all-solid-state technology.",
+          "ja": "半固体電池は液体電解質と固体電解質を併用する中間段階の電池で、固液ハイブリッド型とも呼ばれます。完全な全固体電池と違い、セパレータなど従来の部品を使うことが多く、全固体への橋渡し技術と見られています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "sumitomo-chemical-toray-bsf-korea-20261226",
+          "category": "material",
+          "format": "main",
+          "subject": {
+            "ko": "스미토모화학·도레이 한국 분리막",
+            "en": "Sumitomo Chemical / Toray BSF Korea",
+            "ja": "住友化学・東レBSF韓国"
+          },
+          "title": {
+            "ko": "스미토모화학, 도레이 한국 분리막 법인 주식 취득…완전 자회사화 공시",
+            "en": "Sumitomo Chemical files to buy Toray's Korean separator company and make it a wholly owned unit",
+            "ja": "住友化学、東レの韓国セパレータ法人の株式取得・完全子会社化を開示"
+          },
+          "summary": {
+            "ko": "스미토모화학이 '도레이 배터리 세퍼레이터 필름 코리아'의 주식을 취득해 완전 자회사로 만든다고 공시한 것으로 전해집니다. 공시 요약에 따르면 생산 능력을 키우고 데이터센터 축전용 등 리튬이온 분리막 수요 증가에 대응하려는 목적입니다. 주식 양도일은 앞으로 정해질 예정이며 관계 당국의 승인 등이 전제입니다. 실적 전망에 미치는 영향은 검토 중이라고 합니다.",
+            "en": "Sumitomo Chemical is reported to have filed notice that it will acquire the shares of Toray Battery Separator Film Korea and make it a wholly owned subsidiary. The filing summary says the aim is to boost production capacity and meet growing demand for lithium-ion separators, including for data center energy storage. The transfer date is still to be set and depends on approvals. The company says it is still reviewing the effect on its earnings forecast.",
+            "ja": "住友化学が「東レバッテリーセパレータフィルム韓国」の株式を取得し、完全子会社にすると開示したと伝えられています。開示の要約によると、生産能力を高め、データセンター向け蓄電用などリチウムイオン電池用セパレータの需要増に対応する狙いです。株式の譲渡日は今後決まる予定で、必要な承認が前提です。業績予想への影響は精査中とされています。"
+          },
+          "background": {
+            "ko": "분리막은 양극과 음극이 직접 닿지 않게 막으면서 리튬 이온만 통과시키는 얇은 막으로, 배터리 안전에 핵심적인 소재입니다. 한국에는 SK이노베이션의 분리막 자회사 합병 등 업계 재편 움직임이 이어지고 있습니다. 이번 건은 일본 소재 기업이 한국 내 생산 거점을 직접 확보하는 형태로 읽힙니다. 다만 이 내용은 공시를 AI로 요약한 2차 자료 기준이라 세부 조건은 원 공시로 확인이 필요합니다.",
+            "en": "A separator is a thin film that keeps the positive and negative electrodes apart while letting lithium ions pass, so it is key to battery safety. The industry has been reshuffling, for example with SK Innovation's plan to merge its separator unit. This deal looks like a Japanese materials maker taking direct control of a production base in Korea. Note that this is based on an AI summary of the filing, so details should be checked against the original notice.",
+            "ja": "セパレータは正極と負極が直接触れないよう隔てつつリチウムイオンだけを通す薄い膜で、電池の安全性の要となる材料です。SKイノベーションが分離膜子会社を合併する予定など、業界再編の動きが続いています。今回は日本の素材メーカーが韓国の生産拠点を直接押さえる形と読めます。ただし開示をAIで要約した二次情報に基づくため、詳細条件は原開示での確認が必要です。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "6ix(스미토모화학 공시 요약)",
+            "date": "2026-12-25",
+            "url": "https://6ix.com/news/notice-regarding-change-in-subsidiary-share-acquisition"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "ESS·데이터센터용 분리막 수요가 늘고 있다는 점이 업계에서 재확인되어, 분리막 시장 전체의 성장 기대에는 힘이 될 수 있습니다.",
+              "en": "It reinforces that separator demand from storage and data centers is growing, which may support the market's overall growth outlook.",
+              "ja": "ESS・データセンター向けセパレータ需要の拡大が改めて示され、市場全体の成長期待を支える可能性があります。"
+            },
+            "cons": {
+              "ko": "습식 분리막 경쟁사가 한국 생산 거점을 직접 확보하면 한국 배터리사 대상 영업에서 경쟁이 더 치열해질 수 있습니다. 세부 조건이 확인되지 않아 영향 규모는 불확실합니다.",
+              "en": "A rival in wet-process separators securing a Korean production base directly could intensify competition for Korean cell makers' business. Details are unconfirmed, so the scale of impact is uncertain.",
+              "ja": "湿式セパレータの競合が韓国の生産拠点を直接確保すれば、韓国電池メーカー向けの競争が一段と激しくなる可能性があります。詳細は未確認で、影響の大きさは不確実です。"
+            }
+          }
+        },
+        {
+          "id": "gac-solid-state-60ah-20261226",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "GAC 전고체 전지",
+            "en": "GAC solid-state battery",
+            "ja": "GAC全固体電池"
+          },
+          "title": {
+            "ko": "GAC, 60Ah 넘는 전고체 파우치 셀 연속 제작 발표…2026년 차량 시험은 불발",
+            "en": "GAC says it made 60Ah+ all-solid-state pouch cells, but 2026 vehicle trials are off",
+            "ja": "GAC、60Ah超の全固体パウチセルを連続試作と発表、2026年の車両試験は見送り"
+          },
+          "summary": {
+            "ko": "중국 GAC그룹은 12월 25일 60Ah를 넘는 전고체 파우치 셀을 연속 제작했다고 밝혔습니다(회사 측 발표). 다만 보도에 따르면 사이클 수명 격차 때문에 당초 목표였던 2026년 소규모 차량 시험은 이뤄지지 않게 됐습니다. 현재 셀이 이전에 공개한 황화물계 전해질을 쓰는지는 확인되지 않았고, 다른 중국 업체들도 2027년 시험 생산을 목표로 하고 있습니다.",
+            "en": "China's GAC Group said on December 25 that it has continuously produced all-solid-state pouch cells above 60Ah (company statement). Reports say gaps in cycle life mean the small-batch vehicle trials it targeted for 2026 will not happen. It did not confirm whether the cells use the sulfide electrolyte it disclosed earlier, and other Chinese makers also aim for trial production in 2027.",
+            "ja": "中国のGACグループは12月25日、60Ahを超える全固体パウチセルを連続して作製できたと明らかにしました（会社発表）。ただ報道によると、サイクル寿命の差が残るため、当初目標だった2026年の少量車両試験は行われなくなりました。現在のセルが先に公表した硫化物系電解質かは確認されておらず、他の中国メーカーも2027年の試験生産を目指しています。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "CarNewsChina",
+            "date": "2026-12-25",
+            "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "수명 문제로 일정이 늦어지는 모습은 전고체의 본격 보급이 당분간 먼 이야기일 수 있음을 시사해, 액체 전해질 기반 분리막 수요가 당분간 이어질 근거가 됩니다.",
+              "en": "Delays caused by lifespan issues suggest that wide adoption of solid-state may still be some way off, which could keep demand for separators in liquid-electrolyte cells going for now.",
+              "ja": "寿命の課題で日程が遅れていることは、全固体の本格普及がまだ先になる可能性を示し、液体電解質型電池向けセパレータ需要が当面続く根拠になり得ます。"
+            },
+            "cons": {
+              "ko": "셀 용량이 커지는 등 기술은 진전하고 있어 장기적으로는 분리막이 필요 없거나 역할이 달라지는 전환 가능성을 계속 지켜봐야 합니다.",
+              "en": "Cell size is still scaling up, so the long-term possibility that separators become unnecessary or change roles needs continued monitoring.",
+              "ja": "セルの大容量化など技術は進んでおり、長期的にはセパレータが不要になる、または役割が変わる可能性を引き続き注視する必要があります。"
+            }
+          }
+        },
+        {
+          "id": "lfp-cathode-korea-race-20261226",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "LFP 양극재 증설",
+            "en": "LFP cathode expansion",
+            "ja": "LFP正極材の増設"
+          },
+          "title": {
+            "ko": "양극재 업체들, LFP 라인 전환·증설로 선점 경쟁",
+            "en": "Cathode makers convert and expand lines in the race for LFP",
+            "ja": "正極材各社、LFPへのライン転換・増設で先行争い"
+          },
+          "summary": {
+            "ko": "보도에 따르면 포스코퓨처엠은 최근 포항 공장에서 LFP 양극재 양산품을 처음 출하했으며, 북미 ESS용 배터리 소재로 쓰일 예정입니다. 엘앤에프는 삼성SDI·LG에너지솔루션·SK온과 총 2조 8,100억 원 규모의 LFP 양극재 계약을 맺었고, 에코프로비엠은 오창에 4,000t 라인을 두고 고객사와 공급 협의 중이라고 합니다. 계약·증설 규모는 보도에 인용된 업계 및 회사 측 설명입니다.",
+            "en": "According to the report, POSCO Future M recently shipped its first mass-produced LFP cathode from its Pohang plant, intended for North American storage batteries. L&F has LFP cathode contracts with Samsung SDI, LG Energy Solution and SK On worth about 2.81 trillion won in total, and Ecopro BM has a 4,000-ton line in Ochang and is discussing supply with customers. The contract and capacity figures are as cited in the report from industry and company sources.",
+            "ja": "報道によると、ポスコフューチャーエムは最近、浦項工場でLFP正極材の量産品を初出荷し、北米のESS用電池の材料に使われる予定です。エルアンドエフはサムスンSDI、LGエナジーソリューション、SK onと合計約2兆8,100億ウォンのLFP正極材契約を結び、エコプロBMは梧倉に4,000トンのラインを持ち、顧客と供給を協議中とされています。契約・増設の規模は、報道が引用した業界・企業側の説明です。"
+          },
+          "companies": [
+            "poscofm",
+            "ecoprobm",
+            "samsungsdi",
+            "lges",
+            "skon"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "이데일리",
+            "date": "2026-12-23",
+            "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04126246645681472"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "한국 셀 업체의 LFP 기반 ESS 생산이 늘면 해당 셀에 들어가는 분리막 수요도 함께 늘 수 있습니다.",
+              "en": "If Korean cell makers raise LFP-based storage output, demand for the separators used in those cells could rise as well.",
+              "ja": "韓国セルメーカーのLFP系ESS生産が増えれば、そのセルに使われるセパレータ需要も増える可能性があります。"
+            },
+            "cons": {
+              "ko": "LFP 셀은 중국 업체가 가격 경쟁력에서 앞서 있어, 분리막도 저가 조달 압력이 커질 수 있습니다.",
+              "en": "Chinese makers lead on LFP cost, so separators for these cells may face stronger pressure for low-price sourcing.",
+              "ja": "LFPセルは中国勢がコスト面で先行しており、セパレータにも低価格調達の圧力が強まる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "jiuxing-semi-solid-2gwh-20261226",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "주싱신에너지 반고체",
+            "en": "Jiuxing semi-solid line",
+            "ja": "九星新能源 半固体"
+          },
+          "title": {
+            "ko": "중국 주싱신에너지, 2GWh 반고체 전지 1기 공사 마무리 단계…2027년 1분기 양산 목표",
+            "en": "China's Jiuxing nears completion of 2 GWh semi-solid battery line, targets Q1 2027 output",
+            "ja": "中国・九星新能源、2GWh半固体電池の第1期工事が完了間近、2027年1〜3月量産目標"
+          },
+          "summary": {
+            "ko": "장쑤 주싱신에너지는 12월 22일 2GWh 고율 반고체 리튬전지 프로젝트 1기의 토목 공사가 거의 끝났다고 밝혔습니다(회사 측 발표). 양산 목표는 2027년 1분기로, 아직 양산이 시작된 것은 아닙니다. 이 제품은 전고체가 아닌 고체·액체 혼합형이며, 중국에서 곧 시행될 리튬전지 CCC 강제 인증에 대비하겠다는 입장입니다.",
+            "en": "Jiangsu Jiuxing New Energy said on December 22 that civil works on Phase I of its 2 GWh high-rate semi-solid lithium battery project are nearly complete (company statement). Mass production is targeted for Q1 2027, so it has not started yet. The product is a hybrid solid-liquid cell, not all-solid-state, and the firm wants to be ready before China's coming mandatory CCC certification for lithium batteries.",
+            "ja": "江蘇九星新能源は12月22日、2GWhの高レート半固体リチウム電池プロジェクト第1期の土木工事がほぼ完了したと明らかにしました（会社発表）。量産目標は2027年1〜3月で、まだ量産は始まっていません。製品は全固体ではなく固液ハイブリッド型で、中国で間もなく始まるリチウム電池のCCC強制認証への対応を急ぐ方針です。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "separator"
+          ],
+          "source": {
+            "name": "SMM(Shanghai Metals Market)",
+            "date": "2026-12-25",
+            "url": "https://news.metal.com/newscontent/6IO3MO6SSKWHCQS2MVY224KXTOTKJSFCVPHHJJA-jiuxing-new-energy-nears-completion-of-2-gwh-semi-solid-battery-line"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "반고체는 액체 전해질을 일부 유지하는 방식이라 분리막이 계속 쓰일 가능성이 있으며, 전고체로 가는 과도기 수요가 될 수 있습니다.",
+              "en": "Semi-solid cells keep some liquid electrolyte, so separators may still be used, which could provide transitional demand on the way to all-solid-state.",
+              "ja": "半固体は液体電解質を一部残す方式のため、セパレータが引き続き使われる可能性があり、全固体への移行期の需要になり得ます。"
+            },
+            "cons": {
+              "ko": "소규모 중국 업체의 계획이라 아사히카세이의 분리막 사업에 직접 미치는 영향은 제한적일 것으로 보이며, 사용되는 분리막 사양도 확인되지 않았습니다.",
+              "en": "This is a small Chinese maker's plan, so direct impact on Asahi Kasei's separator business looks limited, and the separator specification used is not stated.",
+              "ja": "中国の比較的小規模メーカーの計画で、旭化成のセパレータ事業への直接の影響は限定的とみられ、使用されるセパレータの仕様も示されていません。"
+            }
+          }
+        },
+        {
+          "id": "korea-japan-china-solid-state-race-20261226",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "전고체 한중일 경쟁",
+            "en": "Solid-state race",
+            "ja": "全固体 日中韓競争"
+          },
+          "title": {
+            "ko": "전고체 상용화 일정 잇따라…삼성SDI는 내년 하반기 휴머노이드용 양산 계획",
+            "en": "Solid-state timelines pile up: Samsung SDI eyes humanoid-use production in H2 next year",
+            "ja": "全固体の商用化計画が相次ぐ、サムスンSDIは来年下期にヒューマノイド向け量産を計画"
+          },
+          "summary": {
+            "ko": "서울신문 보도에 따르면 한국·중국·일본 기업들이 내년 전고체 상용화 계획을 잇따라 내놓고 있습니다. 삼성SDI는 내년 하반기 휴머노이드용 전고체 양산 계획이며, 미쓰이금속은 황화물계 고체전해질 공급 결정, 이데미쓰코산은 도요타와 협력한 고체전해질 대형 설비 준공 예정, CATL·BYD는 내년 소규모 생산 후 2030년경 대량 양산을 계획하고 있다고 합니다. 모두 기업의 계획 단계이며 확정된 양산은 아닙니다.",
+            "en": "The Seoul Shinmun reports that Korean, Chinese and Japanese firms are putting out solid-state commercialization plans for next year. Samsung SDI plans production for humanoid robots in the second half of next year, Mitsui Kinzoku decided to supply sulfide solid electrolyte, Idemitsu Kosan is due to finish a large solid-electrolyte plant with Toyota, and CATL and BYD plan small-scale output next year and mass production around 2030. These are company plans, not confirmed mass production.",
+            "ja": "ソウル新聞によると、日中韓の企業が来年の全固体電池の商用化計画を相次いで打ち出しています。サムスンSDIは来年下期にヒューマノイド向けの量産を計画し、三井金属は硫化物系固体電解質の供給を決定、出光興産はトヨタと協力する固体電解質の大型設備が来年完成予定、CATLとBYDは来年に少量生産し2030年ごろの大量生産を計画しているといいます。いずれも企業の計画段階で、量産が確定したわけではありません。"
+          },
+          "companies": [
+            "samsungsdi",
+            "toyota",
+            "catl",
+            "byd"
+          ],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "서울신문(Nate 뉴스 게재)",
+            "date": "2026-12-24",
+            "url": "https://news.nate.com/view/20261224n01648"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "초기 용도가 휴머노이드·프리미엄 차량 등 소량 분야에 한정되고 본격 대량 생산은 2030년경으로 제시돼, 분리막 중심의 현행 시장은 당분간 유지될 수 있습니다.",
+              "en": "Early uses are limited to small-volume areas such as humanoids and premium cars, with mass production around 2030, so the current separator-based market may hold for some time.",
+              "ja": "初期用途はヒューマノイドやプレミアム車など少量分野に限られ、大量生産は2030年ごろとされているため、セパレータが中心の現行市場は当面維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "한·중·일 대기업이 동시에 일정을 앞당기고 있어, 전고체가 분리막 없이 구성되는 경우 장기적으로 수요 감소 요인이 될 수 있습니다.",
+              "en": "Major firms in all three countries are moving at once, and if solid-state cells are built without separators, it could become a long-term drag on demand.",
+              "ja": "日中韓の大手が同時に動いており、全固体がセパレータなしで構成される場合、長期的には需要減の要因になり得ます。"
+            }
+          }
+        },
+        {
+          "id": "germany-storage-12gwh-20261226",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "독일 ESS 설치량",
+            "en": "Germany storage additions",
+            "ja": "ドイツ蓄電設置量"
+          },
+          "title": {
+            "ko": "독일, 올해 배터리 저장설비 12.77GWh 추가…전년 6.90GWh에서 급증",
+            "en": "Germany adds 12.77 GWh of battery storage in 2026, up from 6.90 GWh",
+            "ja": "ドイツ、今年の蓄電池設置は12.77GWh、前年の6.90GWhから大幅増"
+          },
+          "summary": {
+            "ko": "SMM이 12월 24일 공개된 정보를 인용해 전한 바로는, 독일의 2026년 배터리 저장 설치량은 12.77GWh입니다. 가정용 6.09GWh, 대규모 5.92GWh, 상업용 0.76GWh로 구성되며 2025년의 6.90GWh보다 크게 늘었습니다. 이탈리아·루마니아·미국·일본 등에서도 저장 프로젝트가 진행 중이라고 함께 전했습니다.",
+            "en": "Citing information disclosed on December 24, SMM reports that Germany added 12.77 GWh of battery storage in 2026. That breaks down into 6.09 GWh of home systems, 5.92 GWh of large-scale systems and 0.76 GWh of commercial storage, well above 6.90 GWh in 2025. It also noted storage projects moving ahead in Italy, Romania, the US and Japan.",
+            "ja": "SMMが12月24日に公開された情報として伝えたところでは、ドイツの2026年の蓄電池設置量は12.77GWhです。内訳は家庭用6.09GWh、大規模5.92GWh、業務用0.76GWhで、2025年の6.90GWhから大きく増えました。イタリア、ルーマニア、米国、日本などでも蓄電プロジェクトが進んでいると併せて伝えています。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "SMM(Shanghai Metals Market)",
+            "date": "2026-12-25",
+            "url": "https://news.metal.com/newscontent/EPHMCLWSXXUTCD5J6VJMLCGNNG2ZUB5VECPOHXA-smm-ess-flash-germany-adds-1277-gwh-battery-storage-in-2026-as-projects-advance-in-italy-romania-us-and-japan"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "유럽 ESS 설치가 늘면 ESS용 셀 수요가 커지고, 이에 들어가는 분리막 수요에도 도움이 될 수 있습니다.",
+              "en": "Rising storage installations in Europe can lift demand for storage cells and, in turn, for the separators inside them.",
+              "ja": "欧州でESSの設置が増えれば、ESS用セルの需要が拡大し、そこに使われるセパレータ需要の追い風になり得ます。"
+            },
+            "cons": {
+              "ko": "유럽 ESS 시장에서는 중국 셀 업체의 점유가 높은 것으로 알려져 있어, 수요 증가가 곧바로 아사히카세이 제품 수요로 이어질지는 불확실합니다.",
+              "en": "Chinese cell makers are widely seen as strong in the European storage market, so it is uncertain whether higher demand will translate directly into demand for Asahi Kasei's products.",
+              "ja": "欧州のESS市場では中国セルメーカーの存在感が大きいとされ、需要増が旭化成製品の需要にそのままつながるかは不確実です。"
+            }
+          }
+        },
+        {
+          "id": "gwangyang-battery-hub-plan-20261226",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "광양 2차전지 특화단지",
+            "en": "Gwangyang battery cluster",
+            "ja": "光陽 二次電池特化団地"
+          },
+          "title": {
+            "ko": "광양시, 2차전지 소재 실증·폐자원 거점 구축 계획 공개",
+            "en": "Gwangyang city unveils plan for battery materials testing and recycling hub",
+            "ja": "光陽市、二次電池素材の実証・廃資源拠点の整備計画を公表"
+          },
+          "summary": {
+            "ko": "전남광주 광양시가 향후 4년간 2조 3,856억 원을 투입하는 공약 실천 계획을 공개했습니다. 시는 9월 국가첨단전략산업 2차전지 특화단지로 지정됐으며, 원료·소재 실증 플랫폼과 폐자원 수거센터를 만들어 소재 생산에서 재활용까지 잇는 생태계를 구축하겠다는 계획입니다. 이는 지자체의 계획이며 예산·일정이 확정된 사업은 아닙니다.",
+            "en": "Gwangyang city in South Jeolla has released a pledge roadmap that commits 2.3856 trillion won over the next four years. The city was named a national strategic battery cluster in September, and it plans a raw-material and materials testing platform and a waste-resource collection center to link materials production with recycling. This is a local government plan, not a finalized project with fixed budgets and schedules.",
+            "ja": "全羅南道光陽市が、今後4年間で2兆3,856億ウォンを投じる公約実行計画を公表しました。同市は9月に国家先端戦略産業の二次電池特化団地に指定されており、原料・素材の実証プラットフォームと廃資源の収集拠点を整え、素材生産からリサイクルまでつなぐ生態系を築く計画です。これは自治体の計画であり、予算や日程が確定した事業ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "Nate 뉴스(전남광주톡톡)",
+            "date": "2026-12-26",
+            "url": "https://news.nate.com/view/20261226n01538"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소재 시험·검증 시설이 갖춰지면 한국 내 소재 공급망의 기반이 강화되어 장기적으로 한국 고객사 대응에 도움이 될 수 있습니다.",
+              "en": "If testing and verification facilities are built, they could strengthen Korea's materials supply chain base and may help serve Korean customers over the long run.",
+              "ja": "素材の試験・検証施設が整えば、韓国内の素材サプライチェーンの基盤が強まり、長期的には韓国の顧客対応に役立つ可能性があります。"
+            },
+            "cons": {
+              "ko": "지자체 계획 단계이며 분리막과의 직접적인 관련은 기사에 나오지 않아 단기 영향은 거의 없을 것으로 보입니다.",
+              "en": "It is still a local government plan and the article does not link it directly to separators, so short-term impact looks minimal.",
+              "ja": "自治体の計画段階で、記事ではセパレータとの直接の関連は示されておらず、短期的な影響はほとんどないとみられます。"
+            }
+          }
+        }
+      ],
+      "edition": 53
+    },
+    {
       "date": "2026-12-25",
       "title": {
         "ko": "삼성SDI 미국 ESS 현지 생산 개시, SK온–네오볼타 9GWh 계약, 삼성SDI 헝가리 증축 승인 정지",
