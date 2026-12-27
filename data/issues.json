@@ -1,6 +1,288 @@
 {
   "issues": [
     {
+      "date": "2026-12-27",
+      "title": {
+        "ko": "중국 배터리 생산능력 조절 추진, 테슬라 건식 전극 분쟁 합의, 포스코퓨처엠 계약 변경",
+        "en": "China to rein in battery capacity, Tesla settles dry-electrode dispute, POSCO Future M swaps cathode deal for anode",
+        "ja": "中国が電池の生産能力調整へ、テスラが乾式電極の係争で和解、ポスコフューチャーエムが契約変更"
+      },
+      "summary": {
+        "ko": "중국 공업정보화부가 2027년 리튬배터리 생산능력을 조절하겠다는 방침을 밝혔으며, 구체적인 방식과 규모는 아직 공개되지 않았습니다. 테슬라의 건식 전극 특허 분쟁 합의, 포스코퓨처엠의 양극재→음극재 계약 변경도 전해졌습니다.",
+        "en": "China's industry ministry said it will regulate lithium battery production capacity in 2027, but has not yet said how or by how much. Also in the news: Tesla settled its dry-electrode dispute, and POSCO Future M switched a cathode supply deal to an anode deal.",
+        "ja": "中国の工業情報化部は2027年にリチウム電池の生産能力を調整する方針を示しましたが、方法や規模はまだ明らかにされていません。テスラの乾式電極をめぐる係争の和解や、ポスコフューチャーエムの正極材から負極材への契約変更も伝えられました。"
+      },
+      "highlights": {
+        "ko": [
+          "중국이 2027년 리튬배터리 생산능력 조절 방침을 밝혔습니다(세부 방식·규모는 미공개).",
+          "테슬라가 매튜스와 건식 전극 분쟁을 끝내고 기술 사용권 일부를 확보했습니다.",
+          "포스코퓨처엠은 1.8조 원대 양극재 계약을 4,209억 원 규모 음극재 계약으로 바꿨습니다(회사 공시)."
+        ],
+        "en": [
+          "China said it will regulate lithium battery capacity in 2027; the method and scale are not yet disclosed.",
+          "Tesla ended its dry-electrode dispute with Matthews and secured part of the usage rights.",
+          "POSCO Future M changed a roughly 1.8 trillion won cathode contract into a 420.9 billion won anode contract (company filing)."
+        ],
+        "ja": [
+          "中国が2027年のリチウム電池の生産能力調整方針を示しました（方法・規模は未公表）。",
+          "テスラがマシューズとの乾式電極をめぐる係争を終え、技術の使用権の一部を確保しました。",
+          "ポスコフューチャーエムは約1.8兆ウォンの正極材契約を4,209億ウォン規模の負極材契約に変更しました（会社開示）。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "건식 전극",
+          "en": "Dry electrode",
+          "ja": "乾式電極"
+        },
+        "desc": {
+          "ko": "전극을 만들 때 용매(액체)에 섞어 바르고 말리는 대신, 가루 상태 재료를 그대로 눌러 필름으로 만드는 공정입니다. 건조 공정을 줄일 수 있다는 점이 장점이며, 분리막을 만드는 '건식 분리막'과는 다른 개념입니다.",
+          "en": "It is a way of making battery electrodes by pressing powder materials into a film, instead of mixing them in a liquid, coating and drying. It can cut the drying step, and it is a different idea from 'dry-process separators', which are a type of separator.",
+          "ja": "電極を作る際に、溶媒（液体）に混ぜて塗って乾かす代わりに、粉状の材料をそのまま押し固めてフィルムにする工程です。乾燥工程を減らせる点が利点で、セパレータの「乾式セパレータ」とは別の概念です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "china-battery-capacity-control-20261227",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "중국 공업정보화부",
+            "en": "China's MIIT",
+            "ja": "中国・工業情報化部"
+          },
+          "title": {
+            "ko": "중국, 2027년 리튬배터리 생산능력 조절 추진…세부 방식은 미공개",
+            "en": "China plans to regulate lithium battery capacity in 2027; details not yet disclosed",
+            "ja": "中国、2027年にリチウム電池の生産能力調整へ…詳細は未公表"
+          },
+          "summary": {
+            "ko": "중국 정부가 2027년 산업정보화 중점 과제에 리튬배터리 생산능력 조절과 전기차용 동력배터리 디지털 신분증(ID) 관리를 포함했다고 한국 매체가 전했습니다. 해외 매체는 공업정보화부가 12월 25~26일 전국 회의 뒤 이 방침을 밝혔지만 방식과 규모는 공개하지 않았다고 보도했습니다. 아직 구체적 규제 내용은 확정되지 않았습니다.",
+            "en": "Korean media report that China has put lithium battery capacity regulation and digital ID management for EV traction batteries on its 2027 industry priority list. Another outlet says the industry ministry announced this after a national work conference on Dec 25–26, without saying how or by how much. The actual rules are not yet confirmed.",
+            "ja": "中国政府が2027年の産業情報化の重点課題に、リチウム電池の生産能力調整と車載電池のデジタルID管理を盛り込んだと、韓国メディアが伝えました。海外メディアは、工業情報化部が12月25〜26日の全国会議後にこの方針を示したものの、方法や規模は公表していないと報じています。具体的な規制内容は確定していません。"
+          },
+          "background": {
+            "ko": "중국은 전지 업계의 과당경쟁(이른바 '내권')을 줄이는 정책을 이어 왔습니다. 올해 연례 방침에서는 리튬배터리를 생산능력 조절 대상으로 명시했다는 점이 지난해와 다르다고 매체는 설명했습니다. 이 조절이 가격 경쟁을 완화할지, CATL·BYD 같은 선두 기업 쏠림을 키울지가 한국 배터리 3사에게도 변수로 꼽힙니다.",
+            "en": "China has been pushing to curb 'involution', or excessive price competition, in its industries. The report says that this year lithium batteries are named as a target for capacity regulation, which was not the case in last year's policy line. Whether this eases price competition or strengthens leaders such as CATL and BYD is seen as a key variable for Korean battery makers too.",
+            "ja": "中国は業界の過当競争（いわゆる「内巻」）を抑える政策を続けてきました。報道によると、今年はリチウム電池が生産能力調整の対象として明記された点が昨年と異なります。この調整が価格競争を和らげるのか、CATLやBYDなど上位企業への集中を強めるのかが、韓国電池3社にとっても変数とされています。"
+          },
+          "companies": [
+            "catl",
+            "byd",
+            "lges",
+            "samsungsdi",
+            "skon"
+          ],
+          "materials": [],
+          "source": {
+            "name": "글로벌이코노믹",
+            "date": "2026-12-27",
+            "url": "https://www.g-enews.com/article/World/2026/12/2026122622553678792bd56fbc3c_1"
+          },
+          "related": [
+            {
+              "name": "Archyde: China to Regulate Solar and Lithium Battery Capacity in 2027",
+              "url": "https://www.archyde.com/china-regulate-solar-lithium-battery-capacity-2027/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중국 내 과잉 설비가 정리되면 분리막을 포함한 소재 가격 경쟁이 완화될 가능성이 있습니다. 중국 밖 공급망 요건을 중시하는 고객에게 비중국 분리막의 존재감이 커질 수도 있습니다.",
+              "en": "If excess capacity in China is trimmed, price competition in materials including separators could ease. Customers that value non-China supply chains might also give non-Chinese separator makers more weight.",
+              "ja": "中国国内の過剰設備が整理されれば、セパレータを含む材料の価格競争が和らぐ可能性があります。中国外のサプライチェーンを重視する顧客にとって、非中国系セパレータの存在感が高まる可能性もあります。"
+            },
+            "cons": {
+              "ko": "규제 방식이 불명확해 중국 고객사의 투자·발주 일정이 바뀔 수 있습니다. 선두 셀 업체로 쏠림이 강해지면 가격 협상력이 더 커질 가능성도 있습니다.",
+              "en": "Because the method is unclear, Chinese customers' investment and ordering schedules could shift. If volume concentrates in a few leading cell makers, their bargaining power on prices could grow.",
+              "ja": "規制の方法が不明確なため、中国顧客の投資・発注スケジュールが変わる可能性があります。上位セルメーカーへの集中が進めば、価格交渉力がさらに強まる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "tesla-matthews-dry-electrode-20261225",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "테슬라·매튜스",
+            "en": "Tesla & Matthews",
+            "ja": "テスラ・マシューズ"
+          },
+          "title": {
+            "ko": "테슬라, 건식 전극 특허 분쟁 합의…기술 사용권 일부 확보",
+            "en": "Tesla settles dry-electrode dispute and gets partial usage rights",
+            "ja": "テスラ、乾式電極の係争で和解…技術の使用権を一部確保"
+          },
+          "summary": {
+            "ko": "테슬라가 4680 원통형 배터리에 쓰이는 건식 전극 기술을 둘러싼 매튜스와의 법적 분쟁을 끝냈다고 보도됐습니다. 합의에 따라 매튜스는 관련 특허·기술 자료의 사용권을 일부 부여하고, 테슬라는 이미 납품된 장비 대금을 지급합니다. 업계에서는 테슬라가 습식 양극판 외부 조달을 늘릴 가능성이 거론되며, 한 증권사는 습식 양극 수요를 30GWh 이상으로 추산했습니다(증권사 추정이며 확정이 아닙니다).",
+            "en": "Tesla has reportedly ended its legal dispute with Matthews over the dry-electrode technology used in its 4680 cylindrical cells. Under the deal, Matthews grants partial rights to related patents and technical data, and Tesla pays for equipment already delivered. Industry talk says Tesla may source more wet-process cathode sheets from outside; one brokerage estimates demand above 30GWh (an analyst estimate, not confirmed).",
+            "ja": "テスラが4680円筒形電池に使う乾式電極技術をめぐるマシューズとの法的係争を終えたと報じられました。合意により、マシューズは関連特許・技術資料の使用権を一部付与し、テスラは納入済み装置の代金を支払います。業界ではテスラが湿式正極シートの外部調達を増やす可能性が取り沙汰され、ある証券会社は需要を30GWh超と推計しています（証券会社の推計で、確定ではありません）。"
+          },
+          "companies": [
+            "tesla",
+            "lges"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "더퍼블릭",
+            "date": "2026-12-25",
+            "url": "https://thepublic.kr/news/articleView.html?idxno=333062"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "4680 셀 생산이 이어지면 셀에는 여전히 분리막이 필요하므로 간접적인 수요 요인이 될 수 있습니다.",
+              "en": "If 4680 cell production continues, cells still need separators, which could be an indirect demand factor.",
+              "ja": "4680セルの生産が続けば、セルには引き続きセパレータが必要なため、間接的な需要要因になる可能性があります。"
+            },
+            "cons": {
+              "ko": "건식 전극은 전극 공정의 변화이며 분리막 사양에 직접 영향을 준다는 근거는 기사에 없습니다. 분리막 사업에 미치는 영향은 제한적일 것으로 보입니다.",
+              "en": "Dry electrode is a change in the electrode process, and the article gives no sign it directly changes separator specs. The effect on the separator business looks limited.",
+              "ja": "乾式電極は電極工程の変化で、セパレータの仕様に直接影響するとの根拠は記事にありません。セパレータ事業への影響は限定的とみられます。"
+            }
+          }
+        },
+        {
+          "id": "poscofm-cathode-to-anode-20261225",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "포스코퓨처엠",
+            "en": "POSCO Future M",
+            "ja": "ポスコフューチャーエム"
+          },
+          "title": {
+            "ko": "포스코퓨처엠, 1.8조 원대 양극재 계약을 4,209억 원 음극재 계약으로 변경",
+            "en": "POSCO Future M converts a ~1.8 trillion won cathode deal into a 420.9 billion won anode deal",
+            "ja": "ポスコフューチャーエム、約1.8兆ウォンの正極材契約を4,209億ウォンの負極材契約に変更"
+          },
+          "summary": {
+            "ko": "회사 측 공시에 따르면 12월 18일 전기차용 하이니켈 양극재 공급계약이 흑연 음극재 계약(4,209억 원)으로 바뀌었습니다. 고객사가 소재 조달 우선순위를 바꾼 데 따른 합의라고 설명했으며, 음극재 물량은 공개되지 않았습니다. 한 방송 보도는 LFP 확산으로 삼원계 양극재 계약 규모가 줄어드는 흐름과 연결해 설명했습니다.",
+            "en": "According to the company's filing, a high-nickel cathode supply contract for EVs was changed on Dec 18 into a graphite anode contract worth 420.9 billion won. The company said both sides agreed after the customer changed its material sourcing priorities; the anode volume was not disclosed. A TV report linked this to the shift toward LFP, which is shrinking ternary cathode contract values.",
+            "ja": "会社側の開示によると、12月18日にEV向けハイニッケル正極材の供給契約が、黒鉛系負極材の契約（4,209億ウォン）に変更されました。顧客が材料調達の優先順位を変えたことによる合意と説明されており、負極材の数量は公開されていません。あるテレビ報道は、LFPの普及で三元系正極材の契約規模が縮小する流れと結び付けて伝えています。"
+          },
+          "companies": [
+            "poscofm"
+          ],
+          "materials": [
+            "cathode",
+            "anode"
+          ],
+          "source": {
+            "name": "SR타임스",
+            "date": "2026-12-25",
+            "url": "https://srtimes.kr/news/articleView.html?idxno=221313"
+          },
+          "related": [
+            {
+              "name": "이지경제: 포스코퓨처엠 계약변경 분석",
+              "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243253"
+            },
+            {
+              "name": "한국경제TV(네이트): 수주 20조 증발",
+              "url": "https://m.news.nate.com/view/20261221n29877"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "LFP·ESS 비중이 커지는 흐름은 셀 생산량 자체에는 긍정적일 수 있어 분리막 수요의 바탕이 될 가능성이 있습니다.",
+              "en": "The shift toward LFP and ESS can be positive for overall cell volume, which may support separator demand.",
+              "ja": "LFP・ESSの比重が高まる流れはセル生産量そのものには追い風となり得て、セパレータ需要の下支えになる可能性があります。"
+            },
+            "cons": {
+              "ko": "소재 업체들의 수익성 압박과 가격 경쟁이 커지면 공급망 전반에 비용 인하 요구가 번질 수 있습니다. 프리미엄 삼원계 비중이 줄면 고사양 분리막의 상대적 수요가 달라질 가능성도 있습니다.",
+              "en": "Profit pressure and price competition among material makers could spread cost-cut demands across the supply chain. A smaller share of premium ternary cells might also change relative demand for high-spec separators.",
+              "ja": "素材メーカーの収益圧迫と価格競争が強まれば、サプライチェーン全体にコスト削減要求が波及する可能性があります。プレミアムな三元系の比重が下がれば、高仕様セパレータの相対的な需要が変わる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "us-senate-china-vehicle-ban-20261226",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "미국 상원 중국 차량 금지안",
+            "en": "US Senate China vehicle bill",
+            "ja": "米上院 中国関連車両禁止法案"
+          },
+          "title": {
+            "ko": "미 상원, 중국 연계 차량·소프트웨어 2042년까지 금지 법안 만장일치 통과",
+            "en": "US Senate unanimously passes bill banning China-linked vehicles and software until 2042",
+            "ja": "米上院、中国関連の車両・ソフトを2042年まで禁じる法案を全会一致で可決"
+          },
+          "summary": {
+            "ko": "미국 상원이 중국과 연계된 차량, 소프트웨어, 커넥티드카 시스템을 2042년까지 금지하는 법안을 만장일치로 승인했다고 전해졌습니다. 수정된 법안은 아직 하원과 대통령의 승인이 필요해 확정된 것은 아닙니다. 배터리를 직접 겨냥한 내용인지는 확인한 자료에서 확인되지 않았습니다.",
+            "en": "The US Senate has reportedly approved by unanimous vote a bill banning China-linked vehicles, software and connected-car systems until 2042. The amended bill still needs approval from the House and the president, so it is not final. The material I checked does not say whether batteries are directly targeted.",
+            "ja": "米上院が、中国と関連する車両、ソフトウェア、コネクテッドカーのシステムを2042年まで禁じる法案を全会一致で承認したと伝えられました。修正後の法案は下院と大統領の承認が必要で、確定ではありません。確認した資料では、電池が直接対象かどうかは分かりません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Latest EV News",
+            "date": "2026-12-26",
+            "url": "https://www.latestevnews.com/briefing/2026-12-26"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "법안이 확정되면 미국 시장에서 중국 연계 공급망을 피하려는 움직임이 강해져 비중국 소재 조달에 관심이 늘 가능성이 있습니다.",
+              "en": "If enacted, it could strengthen moves to avoid China-linked supply chains in the US, possibly raising interest in non-Chinese materials.",
+              "ja": "成立すれば、米国市場で中国関連のサプライチェーンを避ける動きが強まり、非中国系素材の調達への関心が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "대상이 차량·소프트웨어 중심으로 보이고 아직 입법 절차가 남아 있어, 분리막 사업에 대한 직접 영향은 불확실합니다.",
+              "en": "It appears focused on vehicles and software and is still in the legislative process, so any direct effect on separators is uncertain.",
+              "ja": "対象は車両・ソフトウェア中心とみられ、立法手続きも残っているため、セパレータ事業への直接的な影響は不確実です。"
+            }
+          }
+        },
+        {
+          "id": "philippines-erc-bess-20261226",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "필리핀 에너지규제위",
+            "en": "Philippines ERC",
+            "ja": "フィリピン ERC"
+          },
+          "title": {
+            "ko": "필리핀 규제당국, 2027년 전력난 대비해 배터리 저장설비 확대 검토",
+            "en": "Philippine regulator eyes more battery storage in 2027 to avoid power shortages",
+            "ja": "フィリピン規制当局、2027年の電力不足に備え蓄電設備の拡大を検討"
+          },
+          "summary": {
+            "ko": "필리핀 에너지규제위원회(ERC)가 건기 전력 부족을 막기 위해 2027년 배터리 에너지저장시스템(BESS) 도입을 늘리는 방안을 보고 있다고 밝혔습니다. 2026년에 여러 차례 전력 경보가 발령됐고 노후 발전소 문제가 배경으로 언급됐습니다. 구체적인 규모나 일정은 확인한 기사에 없었습니다.",
+            "en": "The Philippines' Energy Regulatory Commission says it is looking to deploy more battery energy storage systems (BESS) in 2027 to prevent shortages in the dry season. Multiple power alerts in 2026 and ageing plants were cited as background. The article gives no capacity or schedule.",
+            "ja": "フィリピンのエネルギー規制委員会（ERC）は、乾季の電力不足を防ぐため、2027年に蓄電システム（BESS）の導入を増やす方針を検討していると述べました。2026年に複数回の電力警報が出たことや発電所の老朽化が背景として挙げられています。具体的な規模や日程は記事にありませんでした。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "GMA News",
+            "date": "2026-12-26",
+            "url": "https://gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "전력망용 저장 수요가 신흥국으로 넓어지면 ESS용 셀 수요, 나아가 분리막 수요를 키울 수 있는 요인이 됩니다.",
+              "en": "Wider grid-storage demand in emerging markets can raise demand for ESS cells and, in turn, separators.",
+              "ja": "系統用蓄電の需要が新興国に広がれば、ESS向けセル、ひいてはセパレータの需要を押し上げる要因になります。"
+            },
+            "cons": {
+              "ko": "아직 검토 단계이며 규모·일정이 불명확하고, 실제 조달은 저가 셀 중심의 가격 경쟁이 될 가능성이 있습니다.",
+              "en": "It is still at the consideration stage with unclear scale and timing, and actual procurement may turn into price competition centered on low-cost cells.",
+              "ja": "まだ検討段階で規模・時期が不明確であり、実際の調達は低価格セル中心の価格競争になる可能性があります。"
+            }
+          }
+        }
+      ],
+      "edition": 54
+    },
+    {
       "date": "2026-12-26",
       "title": {
         "ko": "스미토모화학의 도레이 한국 분리막 법인 인수 공시, GAC 60Ah 전고체 셀, LFP 양극재 증설 경쟁",
