@@ -1,6 +1,281 @@
 {
   "issues": [
     {
+      "date": "2026-12-28",
+      "title": {
+        "ko": "전고체 경쟁 속 퀀텀스케이프 '오스프리', 한국 소재사의 LFP 양극재 출하, BYD 급속충전 조명",
+        "en": "QuantumScape's Osprey in the solid-state race, Korean LFP cathode shipments, BYD's flash charging in the spotlight",
+        "ja": "全固体電池競争のQuantumScape「Osprey」、韓国素材メーカーのLFP正極材出荷、BYDの急速充電に注目"
+      },
+      "summary": {
+        "ko": "미국 포천은 퀀텀스케이프가 11월 공개한 전고체 플랫폼 '오스프리'가 양산까지는 시간이 걸린다고 전했습니다. 한국 소재사의 LFP 양극재 출하와 BYD 급속충전을 다룬 보도, 인도 재활용 용량 자료도 함께 전합니다.",
+        "en": "Fortune reports that QuantumScape's Osprey solid-state platform, unveiled in November, is still far from mass production. This issue also covers Korean LFP cathode shipments, BYD's flash charging on 60 Minutes, and India's recycling capacity data.",
+        "ja": "米フォーチュン誌は、QuantumScapeが11月に公開した全固体電池プラットフォーム「Osprey」の量産はまだ先だと伝えました。韓国素材メーカーのLFP正極材出荷、BYDの急速充電、インドのリサイクル能力データも紹介します。"
+      },
+      "highlights": {
+        "ko": [
+          "퀀텀스케이프의 '오스프리'는 5분 만에 80% 충전이 가능하다고 회사 측이 밝혔지만, 상용 양산은 2030년대 초로 전망됩니다.",
+          "중국이 98%를 차지하는 LFP 양극재 시장에 한국 소재사가 출하와 증설로 뛰어들고 있다는 보도가 나왔습니다.",
+          "미국 CBS는 BYD의 급속충전과 해외 완성차 업체들의 경계감을 다뤘고, 인도는 배터리 재활용 용량 자료를 공개했습니다."
+        ],
+        "en": [
+          "QuantumScape says Osprey can charge to 80% in five minutes, but commercial production is not expected until the early 2030s.",
+          "Korean materials makers are reportedly moving into LFP cathodes, a market where China makes 98% of global output, through shipments and expansions.",
+          "CBS's 60 Minutes looked at BYD's flash charging and the alarm among non-Chinese automakers, while India released battery recycling capacity data."
+        ],
+        "ja": [
+          "QuantumScapeは「Osprey」が5分で80%まで充電できるとしていますが、商用量産は2030年代初めになる見通しです。",
+          "中国が98%を占めるLFP正極材市場に、韓国の素材メーカーが出荷や増設で参入しているとの報道がありました。",
+          "米CBSがBYDの急速充電と海外自動車メーカーの警戒感を取り上げ、インドは電池リサイクル能力のデータを公表しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "전고체 전지",
+          "en": "All-solid-state battery",
+          "ja": "全固体電池"
+        },
+        "desc": {
+          "ko": "전해질을 액체가 아닌 고체로 바꾼 배터리입니다. 안전성과 에너지 밀도를 높일 수 있다고 기대되지만, 양산 기술 확보가 아직 큰 과제입니다.",
+          "en": "This is a battery that uses a solid electrolyte instead of a liquid one. It is expected to improve safety and energy density, but mass-production technology is still a big challenge.",
+          "ja": "電解質を液体ではなく固体にした電池です。安全性とエネルギー密度の向上が期待されていますが、量産技術の確立がまだ大きな課題です。"
+        }
+      },
+      "stories": [
+        {
+          "id": "quantumscape-osprey-solid-state-race-20261227",
+          "category": "nextgen",
+          "format": "main",
+          "subject": {
+            "ko": "퀀텀스케이프",
+            "en": "QuantumScape",
+            "ja": "QuantumScape"
+          },
+          "title": {
+            "ko": "전고체 경쟁 가열…퀀텀스케이프 '오스프리', 양산은 2030년대 초 전망",
+            "en": "Solid-state race heats up: QuantumScape's Osprey not expected in volume until the early 2030s",
+            "ja": "全固体電池競争が加熱、QuantumScapeの「Osprey」量産は2030年代初めの見通し"
+          },
+          "summary": {
+            "ko": "포천은 도요타, 삼성, 중국 업체, 스타트업이 전고체 전지 상용화를 겨루고 있지만 일정이 계속 늦춰져 왔다고 전했습니다. 퀀텀스케이프는 지난달 첫 전고체 EV용 제품 플랫폼 '오스프리'를 공개했고, 초기 시험에서 낮은 압력으로 5분 만에 80% 충전이 가능했다고 합니다. 이는 회사 측 시험 결과이며, 오스프리 상용 생산은 2030년대 초로 예상됩니다. 회사는 2028년에 데이터센터·AI용 전고체 'QS PowerBlock'을 먼저 생산할 계획입니다(계획 단계).",
+            "en": "Fortune says Toyota, Samsung, Chinese firms and startups are racing to commercialize solid-state batteries, but timelines have kept slipping. QuantumScape unveiled its Osprey platform for a first all-solid-state EV battery last month. Early tests, as reported from the company, show 80% charge in five minutes at low pressure, but commercial production is unlikely before the early 2030s. The company plans to make its first QS PowerBlock units for data centers and AI in 2028 (a plan, not a confirmed result).",
+            "ja": "フォーチュン誌は、トヨタ、サムスン、中国勢、スタートアップが全固体電池の実用化を競う一方、日程は何度も後ろ倒しになってきたと伝えました。QuantumScapeは先月、初の全固体EV電池向けプラットフォーム「Osprey」を公開しました。初期試験では低い圧力で5分で80%充電できたとされますが、これは同社側の試験結果で、商用生産は2030年代初めになる見込みです。同社は2028年にデータセンター・AI向けの「QS PowerBlock」を先に生産する計画です（計画段階）。"
+          },
+          "background": {
+            "ko": "전고체 전지는 액체 전해질 대신 고체 전해질을 쓰는 차세대 전지로, 안전성과 에너지 밀도 향상이 기대됩니다. 다만 대량 생산과 수명·품질 확보가 어려워 업계 일정은 여러 번 미뤄졌습니다. 포천은 퀀텀스케이프의 기존 QSE-5 제품이 엄밀히는 전고체가 아니라는 점도 짚었습니다.",
+            "en": "All-solid-state batteries replace the liquid electrolyte with a solid one, which is expected to improve safety and energy density. However, mass production and durability are hard to achieve, so industry timelines have slipped several times. Fortune also notes that QuantumScape's earlier QSE-5 product is not technically all-solid-state.",
+            "ja": "全固体電池は液体電解質の代わりに固体電解質を使う次世代電池で、安全性とエネルギー密度の向上が期待されています。ただ、量産や寿命・品質の確保が難しく、業界の日程は何度も延期されてきました。フォーチュン誌は、QuantumScapeの従来製品QSE-5が厳密には全固体ではない点も指摘しています。"
+          },
+          "companies": [
+            "toyota"
+          ],
+          "materials": [
+            "solidstate",
+            "separator"
+          ],
+          "source": {
+            "name": "Fortune",
+            "date": "2026-12-27",
+            "url": "https://fortune.com/2026/12/27/race-build-holy-grail-batteries-heating-up-quantumscape/"
+          },
+          "related": [
+            {
+              "name": "Electrek: Toyota says all-solid-state EV batteries coming 2027-2028",
+              "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "오스프리의 양산이 2030년대 초로 전망되어, 당분간 액체 전해질 리튬이온 전지가 시장의 중심이고 분리막 수요도 유지될 가능성이 있습니다. 전고체 일정이 계속 늦춰져 왔다는 점도 전환 속도가 완만할 수 있음을 시사합니다.",
+              "en": "With Osprey not expected in volume until the early 2030s, liquid-electrolyte lithium-ion cells are likely to remain the mainstream for now, which could sustain separator demand. The repeated delays in solid-state timelines also suggest the shift may be gradual.",
+              "ja": "Ospreyの量産が2030年代初めと見込まれるため、当面は液体電解質のリチウムイオン電池が主流で、セパレータ需要も維持される可能性があります。全固体の日程が繰り返し延びていることも、移行が緩やかになる可能性を示しています。"
+            },
+            "cons": {
+              "ko": "전고체 방식에서는 고체 전해질이 분리막 역할을 대신하는 경우가 있어, 장기적으로 분리막 필요성이 줄어들 수 있습니다. 데이터센터용 등 용도가 넓어지면 중장기 대체 압력이 커질 가능성도 있습니다.",
+              "en": "In some solid-state designs the solid electrolyte takes over the separator's role, so long-term separator needs could shrink. If use cases such as data centers widen, substitution pressure could grow over the medium to long term.",
+              "ja": "全固体方式では固体電解質がセパレータの役割を代替する場合があり、長期的にはセパレータの必要性が減る可能性があります。データセンター向けなど用途が広がれば、中長期的な代替圧力が強まる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "korea-lfp-cathode-shipments-20261228",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "한국 LFP 양극재",
+            "en": "Korean LFP cathode",
+            "ja": "韓国LFP正極材"
+          },
+          "title": {
+            "ko": "중국이 98% 차지하는 LFP 양극재에 한국 소재사 진출…포스코퓨처엠 출하 보도",
+            "en": "Korean makers move into LFP cathodes, where China has 98%: POSCO Future M shipment reported",
+            "ja": "中国が98%を占めるLFP正極材に韓国勢が参入、ポスコフューチャーエムの出荷を報道"
+          },
+          "summary": {
+            "ko": "보도에 따르면 AI 데이터센터와 전력망 확충으로 ESS용 배터리 수요가 늘면서 국내 소재사들이 LFP 양극재 시장 공략을 본격화했습니다. 포스코퓨처엠은 NCM 라인 일부를 LFP용으로 전환했고 내년 초 국내 배터리 3사에 대규모 공급할 예정이며, 엘앤에프는 대구 공장 증설을 계획 중입니다(모두 업체 계획 기준). 국제에너지기구(IEA) 자료로는 지난해 세계 LFP 양극재 생산의 98%가 중국에서 나왔습니다.",
+            "en": "Korean press reports that domestic materials makers are moving seriously into LFP cathodes as AI data centers and grid build-outs lift demand for ESS batteries. POSCO Future M converted part of its NCM line to LFP and plans large-scale supply to the three Korean cell makers in early next year, while L&F plans to expand its Daegu plant (both are company plans). According to the IEA, China produced 98% of the world's LFP cathode last year.",
+            "ja": "報道によると、AIデータセンターや電力網の拡充でESS用電池需要が伸びる中、韓国の素材メーカーがLFP正極材市場への参入を本格化しています。ポスコフューチャーエムはNCMラインの一部をLFP用に転換し、来年初めに韓国電池大手3社へ大規模供給する予定で、エルアンドエフは大邱工場の増設を計画しています（いずれも各社の計画ベース）。国際エネルギー機関（IEA）によると、昨年の世界のLFP正極材生産の98%は中国でした。"
+          },
+          "companies": [
+            "poscofm"
+          ],
+          "materials": [
+            "cathode"
+          ],
+          "source": {
+            "name": "네이트뉴스(보도 기사)",
+            "date": "2026-12-28",
+            "url": "https://news.nate.com/view/20261228n01860"
+          },
+          "related": [
+            {
+              "name": "헤럴드경제: 내년 LFP 공급망 구축 원년",
+              "url": "https://biz.heraldcorp.com/article/10976651"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "LFP 기반 ESS 수요가 커지면 셀 생산 증가와 함께 분리막 수요도 늘 수 있습니다. 한국·미국 중심 공급망이 커지면 비중국 분리막 공급처에 대한 관심이 높아질 가능성이 있습니다.",
+              "en": "Growing LFP-based ESS demand could lift cell output and, with it, separator demand. A larger Korea/US-centered supply chain may raise interest in non-Chinese separator suppliers.",
+              "ja": "LFPベースのESS需要が拡大すれば、セル生産の増加とともにセパレータ需要も増える可能性があります。韓国・米国中心のサプライチェーンが広がれば、中国以外のセパレータ供給元への関心が高まる可能性があります。"
+            },
+            "cons": {
+              "ko": "LFP·ESS 시장은 가격 경쟁이 치열해 분리막에도 원가 인하 압력이 커질 수 있습니다. 중국이 소재 공급망 전반을 장악하고 있어 저가 중국산 분리막과의 경쟁이 이어질 수 있습니다.",
+              "en": "The LFP and ESS markets are very price-competitive, which could add cost pressure on separators. China's strong grip on the whole materials chain may keep low-priced Chinese separators in the mix.",
+              "ja": "LFP・ESS市場は価格競争が激しく、セパレータにもコスト低減圧力が強まる可能性があります。中国が素材供給網全体で優位にあるため、低価格の中国製セパレータとの競争が続く可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "byd-60-minutes-flash-charging-20261227",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "BYD",
+            "en": "BYD",
+            "ja": "BYD"
+          },
+          "title": {
+            "ko": "미 CBS '60분', BYD 급속충전과 해외 완성차의 경계감 조명",
+            "en": "CBS's 60 Minutes examines BYD's flash charging and rivals' alarm",
+            "ja": "米CBS「60 Minutes」、BYDの急速充電と海外メーカーの警戒感を特集"
+          },
+          "summary": {
+            "ko": "CBS 방송은 BYD가 세계 최대 전기차 생산업체이며 지난해 460만 대를 판매했다고 전했습니다. BYD 측 관계자는 최신 배터리와 전용 충전소로 10%에서 97%까지 약 9분이 걸린다고 설명했는데, 이는 회사 측 주장입니다. 방송은 중국 밖 완성차 업체들이 BYD의 확장에 경계감을 키우고 있다고 다뤘습니다.",
+            "en": "CBS's program describes BYD as the world's top EV producer, with 4.6 million vehicles sold last year. A BYD executive said its latest batteries and dedicated stations can charge from 10% to 97% in about nine minutes, which is the company's own claim. The report also covers growing alarm among automakers outside China.",
+            "ja": "CBSの番組は、BYDが世界最大のEVメーカーで、昨年は460万台を販売したと伝えました。BYDの幹部は、最新電池と専用充電設備で10%から97%まで約9分かかると説明しましたが、これは同社側の主張です。番組は、中国国外の自動車メーカーの警戒感が強まっている点も取り上げています。"
+          },
+          "companies": [
+            "byd"
+          ],
+          "materials": [],
+          "source": {
+            "name": "CBS News (60 Minutes)",
+            "date": "2026-12-27",
+            "url": "https://cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "급속충전 대응 전지는 발열과 안전 요구가 높아 내열성·균일성이 뛰어난 고성능 분리막의 가치가 커질 가능성이 있습니다. BYD 외 업체들도 급속충전 경쟁에 나서면 고기능 분리막 수요로 이어질 수 있습니다.",
+              "en": "Fast-charging cells face higher heat and safety demands, which could raise the value of high-performance, heat-resistant and uniform separators. If other makers join the fast-charging race, demand for high-function separators may follow.",
+              "ja": "急速充電対応の電池は発熱や安全性への要求が高く、耐熱性・均一性に優れた高性能セパレータの価値が高まる可能性があります。他社も急速充電競争に加われば、高機能セパレータ需要につながる可能性があります。"
+            },
+            "cons": {
+              "ko": "BYD는 자체 배터리를 쓰는 수직계열화 구조여서 외부 분리막 업체가 접근하기 어려울 수 있습니다. 중국 업체의 가격·규모 경쟁력이 커지면 글로벌 분리막 시장의 가격 압력이 이어질 수 있습니다.",
+              "en": "BYD is vertically integrated with in-house batteries, so it may be hard for outside separator makers to reach. Growing Chinese price and scale strength could keep pressure on global separator prices.",
+              "ja": "BYDは自社電池を使う垂直統合型のため、外部のセパレータメーカーが参入しにくい可能性があります。中国勢の価格・規模面の競争力が高まれば、世界のセパレータ価格への圧力が続く可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "india-battery-recycling-capacity-20261225",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "인도 배터리 재활용",
+            "en": "India battery recycling",
+            "ja": "インドの電池リサイクル"
+          },
+          "title": {
+            "ko": "인도 정부, 배터리 재활용 용량 자료 공개…납축전지가 대부분",
+            "en": "India releases battery recycling capacity data, led by lead batteries",
+            "ja": "インド政府が電池リサイクル能力データを公表、鉛蓄電池が大半"
+          },
+          "summary": {
+            "ko": "인도 환경부 소속 장관이 12월 24일 상원 서면 답변에서 배터리 재활용 관련 수치를 공개했습니다. 2026~27 회계연도에는 12월 17일 기준 등록 재활용업체 72곳, 합산 용량 약 61.6만 톤으로 집계됐으며, 납축전지 재활용이 가장 큰 비중입니다. 해당 수치는 포털 기준 잠정치라고 합니다.",
+            "en": "In a written Rajya Sabha reply on December 24, an Indian environment minister of state released battery recycling figures. For fiscal 2026–27, 72 registered recyclers had a combined capacity of about 616,000 tonnes as of December 17, with lead-battery recycling taking the largest share. The figures are provisional, based on portal data.",
+            "ja": "インド環境省の副大臣が12月24日、上院での書面回答で電池リサイクルの数値を公表しました。2026〜27年度は12月17日時点で登録リサイクル事業者が72社、合計能力は約61.6万トンで、鉛蓄電池のリサイクルが最大の割合を占めます。数値はポータルのデータに基づく暫定値とのことです。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "Indian Masterminds(보도 기사)",
+            "date": "2026-12-25",
+            "url": "https://indianmasterminds.com/news/india-battery-recycling-capacity-waste-management-261269"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "리사이클 체계가 정비되면 장기적으로 배터리 시장 전반의 규제 환경이 정돈될 수 있습니다.",
+              "en": "A more organized recycling system could, over time, give the wider battery market a clearer regulatory environment.",
+              "ja": "リサイクル体制が整えば、長期的には電池市場全体の規制環境が整理される可能性があります。"
+            },
+            "cons": {
+              "ko": "수치의 대부분이 납축전지여서 리튬이온 분리막 사업에 직접적인 영향은 거의 없어 보입니다.",
+              "en": "Most of the capacity is for lead batteries, so the direct effect on lithium-ion separators looks minimal.",
+              "ja": "数値の大半が鉛蓄電池向けのため、リチウムイオン電池用セパレータ事業への直接的な影響はほとんどないとみられます。"
+            }
+          }
+        },
+        {
+          "id": "xiaomi-calb-stake-20261224",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "샤오미·CALB",
+            "en": "Xiaomi and CALB",
+            "ja": "小米・CALB"
+          },
+          "title": {
+            "ko": "샤오미, CALB 지분 5.71%로 확대 추진…1억 달러 규모",
+            "en": "Xiaomi to raise CALB stake to 5.71% in $100 million deal",
+            "ja": "小米、CALB出資比率を5.71%へ引き上げへ、約1億ドル"
+          },
+          "summary": {
+            "ko": "배터리 전문 주간 뉴스레터가 12월 24일 자 소식으로, 샤오미가 중국 배터리 업체 CALB 지분을 5.71%로 늘리는 약 1억 달러 규모 거래를 전했습니다. 제가 확인한 것은 제목 수준의 정보로, 거래 조건과 완료 시점 등 세부 내용은 확인하지 못했습니다. '확대 예정'이라는 표현이어서 확정된 사실로 보기는 이릅니다.",
+            "en": "A battery industry weekly digest lists a December 24 item saying Xiaomi will raise its stake in Chinese battery maker CALB to 5.71% in a deal of about $100 million. I could only confirm the headline-level information, not the terms or closing timing. Because it is described as a planned increase, it should not yet be treated as a completed fact.",
+            "ja": "電池業界の週刊ダイジェストが、12月24日付の項目として、小米が中国の電池メーカーCALBへの出資比率を5.71%に引き上げる約1億ドルの取引を伝えています。確認できたのは見出し程度の情報で、取引条件や完了時期などの詳細は確認できていません。「引き上げへ」という表現のため、確定した事実とみるのはまだ早い段階です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Battery-Tech Network",
+            "date": "2026-12-27",
+            "url": "https://battery-tech.net/batterytech-news-updates-2026-52/"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "완성차·IT 기업과 배터리 업체의 관계가 깊어지면 해당 셀의 생산 확대로 분리막 수요가 늘 가능성은 있습니다.",
+              "en": "Closer ties between a consumer-tech or EV brand and a cell maker could lead to more cell output and, possibly, more separator demand.",
+              "ja": "完成車・IT企業と電池メーカーの関係が深まれば、当該セルの生産拡大でセパレータ需要が増える可能性はあります。"
+            },
+            "cons": {
+              "ko": "세부 내용이 확인되지 않았고 중국 업체 간 거래여서, 아사히카세이 분리막 사업에 미치는 영향은 현재로서는 제한적으로 보입니다.",
+              "en": "Details are unconfirmed and it is a deal among Chinese players, so the effect on Asahi Kasei's separator business looks limited for now.",
+              "ja": "詳細が未確認で、中国企業間の取引でもあるため、旭化成のセパレータ事業への影響は現時点では限定的とみられます。"
+            }
+          }
+        }
+      ],
+      "edition": 55
+    },
+    {
       "date": "2026-12-27",
       "title": {
         "ko": "중국 배터리 생산능력 조절 추진, 테슬라 건식 전극 분쟁 합의, 포스코퓨처엠 계약 변경",
