@@ -1,6 +1,281 @@
 {
   "issues": [
     {
+      "date": "2026-12-29",
+      "title": {
+        "ko": "중국산 배터리 소재 의존 심화, 인도·미국 ESS 설치 확대, 분리막 업체 WCP의 ESS 시험대",
+        "en": "Deeper reliance on Chinese battery materials, faster ESS rollouts in India and the US, WCP's ESS test",
+        "ja": "中国製電池材料への依存拡大、インド・米国でESS導入が加速、分離膜WCPのESS挑戦"
+      },
+      "summary": {
+        "ko": "올해 한국의 중국산 NCM 양극재 수입이 크게 늘었고, 3분기 중국계 기업의 분리막 점유율은 92.2%로 보도되었습니다. 한편 인도와 미국에서는 에너지저장장치(ESS) 설치가 빠르게 늘고 있어 분리막 수요를 떠받칠 가능성이 있습니다.",
+        "en": "Korea's imports of Chinese NCM cathode material jumped this year, and Chinese firms were reported to hold 92.2% of the separator market in Q3. Meanwhile, energy storage installations are growing fast in India and the US, which could support separator demand.",
+        "ja": "今年の韓国の中国製NCM正極材の輸入は大きく増え、第3四半期の中国系企業の分離膜シェアは92.2%と報じられました。一方、インドと米国ではエネルギー貯蔵システム（ESS）の設置が急増しており、分離膜需要を支える可能性があります。"
+      },
+      "highlights": {
+        "ko": [
+          "한국의 올해 1~11월 중국산 NCM 양극재 수입액은 약 19.5억 달러로 60.9% 늘었고, 중국 비중은 98.3%였습니다(무역협회 집계 보도).",
+          "인도의 계통용 배터리 저장 설비는 2026년 12월 누적 21GWh로, 1년 전 0.8GWh에서 급증했습니다(IESA 보고서).",
+          "한국 분리막 업체 WCP는 ESS용 분리막으로 활로를 찾고 있지만, 최대주주도 자금난인 데다 늘려 둔 생산능력을 다 채우지 못하고 있다고 보도되었습니다."
+        ],
+        "en": [
+          "Korea's Jan–Nov imports of Chinese NCM cathode material reached about $1.95 billion, up 60.9%, and China's share hit 98.3% (reported from Korea International Trade Association data).",
+          "India's grid-scale battery storage reached a cumulative 21 GWh in December 2026, up from 0.8 GWh a year earlier (IESA report).",
+          "Korean separator maker WCP is betting on ESS separators, but it was reported that its main shareholder is also short of cash and its added capacity is not yet fully used."
+        ],
+        "ja": [
+          "韓国の今年1〜11月の中国製NCM正極材の輸入額は約19.5億ドルで60.9%増、中国の比率は98.3%でした（貿易協会の集計として報道）。",
+          "インドの系統用蓄電設備は2026年12月に累計21GWhとなり、1年前の0.8GWhから急増しました（IESA報告書）。",
+          "韓国の分離膜メーカーWCPはESS向けに活路を探していますが、筆頭株主も資金難で、増強した生産能力を使い切れていないと報じられました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "ESS(에너지저장장치)",
+          "en": "ESS (Energy Storage System)",
+          "ja": "ESS（エネルギー貯蔵システム）"
+        },
+        "desc": {
+          "ko": "ESS는 전기가 남을 때 배터리에 저장했다가 필요할 때 꺼내 쓰는 설비로, 태양광·풍력 같은 재생에너지의 출력 변동을 보완합니다. 전기차 수요가 주춤한 가운데 배터리·소재 업계의 새로운 수요처로 주목받고 있습니다.",
+          "en": "An ESS stores electricity in batteries when there is a surplus and releases it when needed, helping smooth out solar and wind power. With EV demand slowing in some markets, it has become an important new source of demand for battery and materials makers.",
+          "ja": "ESSは、電気が余っているときに電池へ蓄え、必要なときに取り出す設備で、太陽光や風力の出力変動を補います。EV需要が伸び悩む中、電池・材料業界の新たな需要先として注目されています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "china-battery-materials-dependence-20261229",
+          "category": "material",
+          "format": "main",
+          "subject": {
+            "ko": "중국산 배터리 소재",
+            "en": "Chinese battery materials",
+            "ja": "中国製電池材料"
+          },
+          "title": {
+            "ko": "중국산 NCM 양극재 수입 61% 급증…분리막·음극재·전해액도 중국계 점유율 90% 안팎",
+            "en": "Imports of Chinese NCM cathode up 61%; Chinese firms also hold about 90% of separators, anodes and electrolytes",
+            "ja": "中国製NCM正極材の輸入が61%増、分離膜・負極材・電解液も中国系が9割前後のシェア"
+          },
+          "summary": {
+            "ko": "한국무역협회 자료를 인용한 보도에 따르면, 올해 1~11월 중국산 NCM 양극재 수입액은 19억4,760만 달러로 전년 동기보다 60.9% 늘었고 전체 수입에서 중국 비중은 98.3%였습니다. 같은 보도는 올해 3분기 중국계 기업의 음극재·분리막·전해액 시장 점유율을 각각 96.7%, 92.2%, 89.3%로 전했습니다. 중국 저가 공세로 국내 소재 기업의 경영난이 깊어지고 있다는 우려와 함께 보호 정책이 필요하다는 주장도 담겼습니다.",
+            "en": "A report citing Korea International Trade Association data says Korea imported $1.95 billion of Chinese NCM cathode material in January–November, up 60.9% year on year, and China's share of all such imports was 98.3%. It also gives Chinese firms' Q3 market shares as 96.7% for anodes, 92.2% for separators and 89.3% for electrolytes. The article warns that low-priced Chinese supply is deepening the difficulties of Korean materials makers and calls for protective policy.",
+            "ja": "韓国貿易協会のデータを引用した報道によると、今年1〜11月の中国製NCM正極材の輸入額は19億4,760万ドルで前年同期比60.9%増、輸入全体に占める中国の比率は98.3%でした。同報道は、今年第3四半期の中国系企業のシェアを負極材96.7%、分離膜92.2%、電解液89.3%と伝えています。中国の低価格攻勢で韓国の材料企業の経営難が深まっているとして、保護政策の必要性も指摘しています。"
+          },
+          "background": {
+            "ko": "NCM은 니켈·코발트·망간을 쓰는 양극재로, 한국 배터리 업계가 강점을 보여 온 방식입니다. 그동안 중국은 저가의 LFP(리튬인산철) 쪽에서 앞서 있었는데, 이제 NCM 소재 공급망에서도 존재감이 커졌다는 것이 이 기사의 지적입니다. 분리막은 이미 중국계 비중이 매우 높은 소재로 꼽혀, 가격 경쟁과 공급망 정책이 소재 업계의 핵심 변수가 되고 있습니다.",
+            "en": "NCM is a cathode type using nickel, cobalt and manganese, an area where Korean battery makers have traditionally been strong. China has long led in cheaper LFP (lithium iron phosphate), and the article points out that its weight is now growing in the NCM supply chain too. Separators are already a material where Chinese firms hold a very large share, so price competition and supply-chain policy are key factors for materials makers.",
+            "ja": "NCMはニッケル・コバルト・マンガンを使う正極材で、韓国の電池業界が強みを持ってきた方式です。中国は低価格のLFP（リン酸鉄リチウム）で先行してきましたが、NCMの材料供給網でも存在感が高まっている、というのが記事の指摘です。分離膜はすでに中国系の比率が非常に高い材料であり、価格競争とサプライチェーン政策が材料業界の重要な要因になっています。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode",
+            "anode",
+            "separator",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "국민일보",
+            "date": "2026-12-27",
+            "url": "https://kmib.co.kr/article/20261227501198"
+          },
+          "related": [
+            {
+              "name": "올해 1~9월 전기차 배터리 분리막 24.8% 성장…中 92% 점유 (글로벌이코노믹)",
+              "url": "https://www.g-enews.com/article/Industry/2026/11/20261110103225481327fa31d75c_1"
+            }
+          ],
+          "impact": {
+            "stance": "negative",
+            "pros": {
+              "ko": "중국 의존 심화에 대한 경계가 커지면 비중국 공급망을 요구하는 고객·정책 흐름이 강해져, 일본·북미 등에서 생산하는 분리막이 차별점을 가질 가능성이 있습니다.",
+              "en": "Growing concern about dependence on China could strengthen demand and policy for non-China supply chains, which may give separators made in Japan or North America a point of differentiation.",
+              "ja": "中国依存への警戒が強まれば、中国以外の供給網を求める顧客・政策の流れが強まり、日本や北米などで生産する分離膜が差別化できる可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막 시장에서 중국계 점유율이 92%대라는 보도는 가격 경쟁 압력이 강하다는 뜻이며, 습식·건식 모두 판가와 점유율 방어가 쉽지 않을 수 있습니다.",
+              "en": "A Chinese share of about 92% in separators points to strong price pressure, so defending prices and share may be difficult for both wet-process and dry-process products.",
+              "ja": "分離膜で中国系シェアが92%台という報道は価格競争圧力の強さを示しており、湿式・乾式ともに価格とシェアの防衛が難しくなる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "wcp-separator-ess-pivot-20261229",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "WCP(분리막)",
+            "en": "WCP (separators)",
+            "ja": "WCP（分離膜）"
+          },
+          "title": {
+            "ko": "분리막 업체 WCP, ESS로 활로 모색…최대주주도 자금난",
+            "en": "Separator maker WCP looks to ESS as its main shareholder faces a cash squeeze",
+            "ja": "分離膜のWCP、ESSに活路…筆頭株主も資金難"
+          },
+          "summary": {
+            "ko": "블로터는 한국 분리막 업체 WCP가 전기차 시장 침체로 늘려 둔 생산능력을 충분히 활용하지 못하고 있다고 전했습니다. 올해 10월 양산에 들어간 충주공장 8라인은 북미 ESS용 분리막 생산에 쓸 수 있고, LFP 배터리용 분리막 개발도 마쳤다고 합니다. 다만 지난해 삼성SDI 매출 비중이 98.2%(한국IR협의회 인용)로 고객 편중이 크고, 일본 최대주주 W-SCOPE도 자금 사정이 좋지 않다고 보도되었습니다.",
+            "en": "Bloter reports that Korean separator maker WCP is not fully using the capacity it added during the EV boom because of weak EV demand. Its Chungju Line 8, which began mass production in October, can be used for separators for North American ESS, and it has finished developing separators for LFP batteries. However, Samsung SDI accounted for 98.2% of its sales last year (citing the Korea IR Service), and its Japanese largest shareholder W-SCOPE is also reported to be short of funds.",
+            "ja": "ブロッターは、韓国の分離膜メーカーWCPがEV市場の低迷で、増強した生産能力を十分に活用できていないと伝えました。今年10月に量産入りした忠州工場の8ラインは北米ESS向け分離膜の生産に使え、LFP電池向け分離膜の開発も終えたとのことです。ただ、昨年のサムスンSDI向け売上比率は98.2%（韓国IR協議会を引用）と顧客の偏りが大きく、日本の筆頭株主W-SCOPEも資金繰りが厳しいと報じられました。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "블로터",
+            "date": "2026-12-29",
+            "url": "https://bloter.net/news/articleView.html?idxno=682504"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "EV용 설비를 ESS용 분리막에 돌려 쓰는 움직임은 ESS가 분리막의 새 수요처로 자리 잡고 있음을 보여주며, LFP용 분리막 수요가 늘 수 있다는 신호로도 읽힙니다.",
+              "en": "Repurposing EV-oriented lines for ESS separators shows ESS is becoming a new demand source, and it hints that demand for LFP-compatible separators may grow.",
+              "ja": "EV向け設備をESS向け分離膜に転用する動きは、ESSが分離膜の新たな需要先になりつつあることを示し、LFP向け分離膜の需要が増える可能性も示唆します。"
+            },
+            "cons": {
+              "ko": "EV 호황기에 늘린 분리막 생산능력이 남아도는 상황이어서, ESS 시장에서 설비 가동률을 채우려는 경쟁과 가격 압박이 커질 수 있습니다.",
+              "en": "With separator capacity built in the EV boom sitting underused, competition to fill lines with ESS orders and pricing pressure could intensify.",
+              "ja": "EV好況期に増やした分離膜の生産能力が余っているため、ESS市場で稼働率を埋めようとする競争や価格圧力が強まる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "india-bess-20gwh-2026-20261229",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "인도 ESS 설치",
+            "en": "India's storage build-out",
+            "ja": "インドの蓄電設備"
+          },
+          "title": {
+            "ko": "인도, 올해 ESS 20.2GWh 가동…누적 21GWh로 급증",
+            "en": "India commissions 20.2 GWh of grid-scale storage in 2026, reaching 21 GWh in total",
+            "ja": "インド、今年20.2GWhの蓄電設備が稼働…累計21GWhに急増"
+          },
+          "summary": {
+            "ko": "인도에너지저장연합(IESA) 연례 보고서에 따르면 인도의 계통용 배터리 저장 설비는 2026년 12월 누적 21GWh로, 1년 전 0.8GWh에서 크게 늘었습니다. 올해 가동분 20.2GWh 중 17.7GWh는 민간 주도 프로젝트였습니다. 인도의 셀 제조능력은 11.3GWh로, 보고서는 2030년까지 130~150GWh로 늘 것으로 전망했는데, 이는 예측일 뿐 확정된 계획은 아닙니다.",
+            "en": "The India Energy Storage Alliance (IESA) annual report says India's cumulative grid-scale battery storage reached 21 GWh in December 2026, up from 0.8 GWh a year earlier. Of the 20.2 GWh commissioned this year, 17.7 GWh came from merchant-led projects. India's cell manufacturing capacity is 11.3 GWh, and the report projects 130–150 GWh by 2030, though that is a forecast, not a confirmed plan.",
+            "ja": "インド蓄電連盟（IESA）の年次報告書によると、インドの系統用蓄電設備は2026年12月に累計21GWhとなり、1年前の0.8GWhから大きく増えました。今年稼働した20.2GWhのうち17.7GWhは民間主導のプロジェクトでした。セル製造能力は11.3GWhで、報告書は2030年に130〜150GWhへ拡大すると予測していますが、これは見通しであり確定した計画ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "Energy-Storage.news (ESS News)",
+            "date": "2026-12-28",
+            "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+          },
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "ESS 설치와 현지 셀 생산 계획이 늘면 분리막 수요가 새로 생길 수 있고, 인도 진출을 노리는 셀 업체를 통한 공급 기회도 열릴 가능성이 있습니다.",
+              "en": "More ESS installations and local cell-making plans could create new separator demand and may open supply opportunities through cell makers entering India.",
+              "ja": "ESS設置と現地セル生産計画が増えれば、分離膜の新たな需要が生まれ、インド進出を狙うセルメーカー経由の供給機会が開ける可能性があります。"
+            },
+            "cons": {
+              "ko": "현재 인도의 셀 생산능력은 작고 2030년 전망도 예측에 불과하며, 현지 조달 요건과 저가 중국산 조달이 커질 경우 수요가 분리막 공급사에 닿지 않을 수 있습니다.",
+              "en": "India's cell capacity is still small and the 2030 figures are only projections; local-content rules or cheaper Chinese supply could keep demand from reaching separator suppliers.",
+              "ja": "インドのセル生産能力は現状小さく、2030年の数字も予測にすぎません。現地調達要件や低価格の中国製調達が広がれば、需要が分離膜サプライヤーに届かない可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "us-battery-storage-record-december-20261229",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "미국 배터리 저장설비",
+            "en": "US battery storage",
+            "ja": "米国の蓄電設備"
+          },
+          "title": {
+            "ko": "미국 배터리 저장설비 55.7GW…12월 6GW 가동 예정으로 월간 최대",
+            "en": "US battery storage hits 55.7 GW, with a record 6 GW scheduled to start in December",
+            "ja": "米国の蓄電設備は55.7GW、12月に6GWが稼働予定で月間最大"
+          },
+          "summary": {
+            "ko": "미 에너지정보청(EIA) 자료를 인용한 보도에 따르면 미국 대규모 배터리 저장설비는 9월 말 기준 55.7GW였고, 1년간 18.2GW 늘었습니다. 사업자들이 올해 12월 가동을 예정한 용량은 약 6GW로 단일 월 기준 가장 많지만, 이는 계획치이며 실제 가동 여부는 확인되지 않았습니다. 사업자들은 이후 12개월간 24.3GW를 추가할 것으로 예상했습니다.",
+            "en": "A report citing US Energy Information Administration (EIA) data says US utility-scale battery storage stood at 55.7 GW at the end of September, up 18.2 GW over 12 months. Owners scheduled about 6 GW to start operating in December, the largest single month in the outlook, but that is a plan and actual start-ups are not confirmed. Owners expect to add another 24.3 GW over the following 12 months.",
+            "ja": "米エネルギー情報局（EIA）のデータを引用した報道によると、米国の大規模蓄電設備は9月末時点で55.7GWで、1年間で18.2GW増えました。事業者が12月の稼働を予定する容量は約6GWと単月では最大ですが、これは計画値で、実際に稼働したかは確認されていません。事業者は今後12か月でさらに24.3GWを追加すると見込んでいます。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "GCN",
+            "date": "2026-12-28",
+            "url": "https://gcn.com/eia-data-show-record-gigawatts-batteries/24298"
+          },
+          "related": [
+            {
+              "name": "US Commerce Department opens tariff probes into imported batteries, energy storage systems (ESS News)",
+              "url": "https://www.ess-news.com/2026/12/14/us-commerce-department-opens-tariff-probes-into-imported-batteries-energy-"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "미국 ESS 설치가 계속 늘면 ESS용 셀 수요, 나아가 분리막 수요를 떠받칠 가능성이 있습니다.",
+              "en": "Continued growth in US ESS installations could support demand for ESS cells and, in turn, separators.",
+              "ja": "米国のESS設置が増え続ければ、ESS向けセル、ひいては分離膜の需要を支える可能性があります。"
+            },
+            "cons": {
+              "ko": "미국이 수입 배터리·ESS를 대상으로 관세 조사를 진행 중이어서, 어떤 셀이 어디서 조달될지에 따라 분리막 공급 경로가 달라질 수 있습니다.",
+              "en": "With the US investigating tariffs on imported batteries and ESS, the supply route for separators could change depending on where cells are sourced.",
+              "ja": "米国が輸入電池・ESSを対象に関税調査を進めており、どこでセルを調達するかによって分離膜の供給ルートが変わる可能性があります。"
+            }
+          }
+        },
+        {
+          "id": "storage-beyond-lithium-ion-20261229",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "리튬이온 대안 전지",
+            "en": "Beyond lithium-ion",
+            "ja": "リチウムイオン代替電池"
+          },
+          "title": {
+            "ko": "테크크런치, 올해 ESS 성과와 나트륨이온·철-공기 등 리튬이온 대안 조명",
+            "en": "TechCrunch reviews 2026 in storage and alternatives to lithium-ion such as sodium-ion and iron-air",
+            "ja": "TechCrunch、今年のESSを総括しナトリウムイオンや鉄空気などリチウムイオン代替を紹介"
+          },
+          "summary": {
+            "ko": "테크크런치는 리튬이온이 전력망의 규칙을 바꿨고, 이제 새로운 저장 기술이 변화를 더 키울 수 있다고 정리했습니다. 나트륨이온 스타트업 피크 에너지가 올해 GM과 협력을 발표했고, 철-공기 전지 업체 오레 에너지는 2028년부터 1GWh급 설치 계약을 맺었다고 소개했습니다. 대부분 아직 초기 단계의 사례입니다.",
+            "en": "TechCrunch says lithium-ion has rewritten the rules of the grid and that a new crop of storage technologies could take that further. It notes that sodium-ion startup Peak Energy announced a partnership with GM this year and that iron-air developer Ore Energy signed a deal for a 1 GWh installation starting in 2028. Most of these are still early-stage examples.",
+            "ja": "TechCrunchは、リチウムイオンが電力網のルールを書き換えたが、新しい蓄電技術がさらに変化を広げる可能性があると整理しました。ナトリウムイオンのスタートアップPeak Energyが今年GMとの提携を発表し、鉄空気電池のOre Energyが2028年開始の1GWh規模の設置契約を結んだと紹介しています。いずれもまだ初期段階の事例が中心です。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "TechCrunch",
+            "date": "2026-12-28",
+            "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "나트륨이온 전지 등은 구조상 분리막을 쓰는 경우가 많아, 저장용 전지 시장이 넓어지면 분리막이 활용될 여지가 생길 수 있습니다.",
+              "en": "Sodium-ion and similar cells often still use separators, so a broader storage market could create room for separator use.",
+              "ja": "ナトリウムイオン電池などは構造上、分離膜を使う場合が多く、蓄電池市場が広がれば分離膜が使われる余地が生まれる可能性があります。"
+            },
+            "cons": {
+              "ko": "철-공기 등 분리막을 쓰지 않거나 다른 방식을 쓰는 기술이 ESS에서 점유율을 얻으면, 리튬이온용 분리막 수요를 일부 대체할 가능성이 있습니다. 다만 현재는 초기 단계로 영향은 불확실합니다.",
+              "en": "If technologies like iron-air, which differ from lithium-ion designs, gain ESS share, they could displace some lithium-ion separator demand. They are early-stage today, so the effect is uncertain.",
+              "ja": "鉄空気など、リチウムイオンとは異なる方式の技術がESSでシェアを得れば、リチウムイオン用分離膜需要の一部を代替する可能性があります。ただし現状は初期段階で、影響は不確かです。"
+            }
+          }
+        }
+      ],
+      "edition": 56
+    },
+    {
       "date": "2026-12-28",
       "title": {
         "ko": "전고체 경쟁 속 퀀텀스케이프 '오스프리', 한국 소재사의 LFP 양극재 출하, BYD 급속충전 조명",
