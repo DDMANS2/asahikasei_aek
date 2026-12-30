@@ -1,6 +1,345 @@
 {
   "issues": [
     {
+      "date": "2026-12-30",
+      "title": {
+        "ko": "중국 배터리 수출 부가세 환급 폐지 임박, 전고체 2026년 생산 0.1GWh 추정, 황화물 전해질 공기 안정성 진전",
+        "en": "China's battery export VAT rebate ends soon, all-solid-state output estimated at 0.1 GWh in 2026, sulfide electrolyte air-stability progress",
+        "ja": "中国の電池輸出増値税還付が廃止間近、2026年の全固体電池生産は0.1GWh推計、硫化物電解質の大気安定性に進展"
+      },
+      "summary": {
+        "ko": "중국이 1월 1일부터 배터리 수출 부가가치세 환급을 없애고 생산능력 조절도 추진한다는 소식에 국내 2차전지주가 이틀 연속 강세를 보였습니다. 전고체 분야에서는 2026년 실제 생산이 극히 적었다는 추정과 함께 2027년 시연을 향한 투자·기술 소식이 이어졌습니다.",
+        "en": "Korean battery stocks rose for a second day as China moves to end its battery export VAT rebate on January 1 and to adjust production capacity. In solid-state batteries, one estimate shows very small real output in 2026, while investment and technology news points toward 2027 demonstrations.",
+        "ja": "中国が1月1日から電池の輸出増値税還付を廃止し、生産能力の調整も進めるとの報道で、韓国の二次電池関連株が2日連続で上昇しました。全固体電池では2026年の実生産は極めて小さいとの推計が出る一方、2027年の実証に向けた投資・技術の動きが続いています。"
+      },
+      "highlights": {
+        "ko": [
+          "중국의 배터리 수출 부가세 환급이 2027년 1월 1일 전면 폐지되며, 중국산 저가 공세가 약해질 것이라는 기대가 국내 배터리주에 반영됐습니다.",
+          "SMM은 2026년 전 세계 전고체 셀 생산이 0.1GWh에 그쳤고 반고체(하이브리드)가 먼저 확산했다고 추정했습니다.",
+          "CATL의 전고체 설비 입찰, 웨이란신에너지의 약 20억 위안 투자 유치 등 전고체 투자 소식이 이어졌습니다."
+        ],
+        "en": [
+          "China's battery export VAT rebate ends fully on January 1, 2027, and Korean battery stocks priced in hopes of weaker low-price pressure from Chinese makers.",
+          "SMM estimates global all-solid-state cell output at only 0.1 GWh in 2026, with hybrid solid-liquid cells scaling first.",
+          "Solid-state investment news continued, including a CATL equipment tender and about RMB 2 billion raised by WeLion."
+        ],
+        "ja": [
+          "中国の電池輸出増値税還付は2027年1月1日に全面廃止され、中国勢の低価格攻勢が和らぐとの期待が韓国の電池関連株に反映されました。",
+          "SMMは2026年の世界の全固体電池セル生産を0.1GWhにとどまると推計し、半固体（ハイブリッド）が先に普及したとしています。",
+          "CATLの設備入札やWeLionの約20億元の資金調達など、全固体関連の投資ニュースが続きました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "반고체 전지",
+          "en": "Semi-solid-state battery",
+          "ja": "半固体電池"
+        },
+        "desc": {
+          "ko": "전해질에 액체를 일부 남기고 고체 성분을 섞은 전지로, 전고체로 가기 전의 중간 단계로 불립니다. 기존 리튬이온 전지의 제조 방식을 일부 활용할 수 있어 전고체보다 먼저 양산에 들어간 사례가 있습니다.",
+          "en": "This is a battery that keeps some liquid in the electrolyte and mixes in solid components, often seen as a step before all-solid-state cells. Because it can reuse parts of today's lithium-ion manufacturing, it has reached mass production earlier than all-solid-state cells.",
+          "ja": "電解質に液体を一部残しつつ固体成分を混ぜた電池で、全固体電池に至る前の中間段階とされます。既存のリチウムイオン電池の製造方法の一部を使えるため、全固体より先に量産された例があります。"
+        }
+      },
+      "stories": [
+        {
+          "id": "china-battery-export-vat-rebate-end-20261230",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "중국 배터리 수출 환급 폐지",
+            "en": "China battery VAT rebate",
+            "ja": "中国の電池輸出還付廃止"
+          },
+          "title": {
+            "ko": "중국, 1월 1일 배터리 수출 부가세 환급 폐지…K배터리주 이틀 연속 강세",
+            "en": "China to end battery export VAT rebate on Jan. 1; Korean battery stocks rise for a second day",
+            "ja": "中国、1月1日に電池の輸出増値税還付を廃止へ…韓国電池株は2日連続高"
+          },
+          "summary": {
+            "ko": "한국경제는 중국이 배터리 생산능력 조절과 수출 부가가치세 환급 폐지에 나서면서 중국 업체의 저가 공세가 누그러질 것이라는 기대로 국내 2차전지주가 이틀 연속 강세라고 30일 보도했습니다. SMM 분석에 따르면 환급률은 올해 4월 9%에서 6%로 낮춰졌고, 2027년 1월 1일부터 리튬이온 배터리를 포함한 품목에서 완전히 없어집니다. 적용은 세관 신고상 수출일 기준이라 2026년에 계약·생산한 물량도 1월 이후 선적되면 새 규정을 받을 수 있습니다.",
+            "en": "Hankyung reported on Dec. 30 that Korean battery stocks rose for a second straight day, on hopes that China's capacity adjustment and the end of the export VAT rebate will soften low-price pressure from Chinese makers. According to an SMM analysis, the rebate was cut from 9% to 6% in April 2026 and will be removed on January 1, 2027, including for lithium-ion batteries. The rule follows the export date on the customs declaration, so orders signed or made in 2026 can still be hit if they ship in January or later.",
+            "ja": "韓国経済新聞は30日、中国が電池の生産能力調整と輸出増値税還付の廃止に動くことで、中国勢の低価格攻勢が和らぐとの期待から韓国の二次電池関連株が2日連続で上昇したと報じました。SMMの分析によると、還付率は2026年4月に9%から6%へ引き下げられ、2027年1月1日からリチウムイオン電池を含む品目で完全に廃止されます。適用は通関申告上の輸出日で決まるため、2026年に契約・生産した分も1月以降に出荷されれば新ルールの対象になり得ます。"
+          },
+          "background": {
+            "ko": "중국은 올해 4월 태양광 제품의 수출 환급을 없애고 배터리는 9%에서 6%로 낮추는 단계적 조치를 시행해 왔습니다. 중국 정부의 2027년 배터리 생산능력 조절 방침은 이미 알려졌으며, 구체적 방식은 아직 공개되지 않았습니다. 환급 폐지는 수출 가격 구조에 직접 영향을 주는 확정된 세제 변경이라는 점에서 방침 단계의 생산능력 조절과 구분됩니다.",
+            "en": "China removed the export rebate on solar products in April and has been cutting the battery rebate in steps, from 9% to 6%. China's plan to adjust battery production capacity in 2027 was already known, and its detailed method has not been disclosed. The rebate removal is a fixed tax change that directly affects export pricing, unlike the capacity adjustment, which is still at the policy-direction stage.",
+            "ja": "中国は4月に太陽光製品の輸出還付を廃止し、電池については9%から6%へ段階的に引き下げてきました。2027年の電池生産能力を調整する方針はすでに伝えられていますが、具体的な方法は公表されていません。還付廃止は輸出価格に直接響く確定済みの税制変更であり、方針段階にある生産能力調整とは区別されます。"
+          },
+          "companies": [
+            "ecoprobm"
+          ],
+          "materials": [],
+          "source": {
+            "name": "한국경제",
+            "date": "2026-12-30",
+            "url": "https://www.hankyung.com/article/202612300695i"
+          },
+          "related": [
+            {
+              "name": "SMM Analysis: China Is Ending Its Battery Export VAT Rebate. Who Pays?",
+              "url": "https://news.metal.com/newscontent/YQLJSSVFIFQLTU32R2ENVDA4OA4SMT5AKCOH7IY-smm-analysis-china-is-ending-its-battery-export-vat-rebate-who-pays"
+            },
+            {
+              "name": "한국경제 오늘의 프리미엄9 콘텐츠 다이제스트(12월 30일)",
+              "url": "https://www.hankyung.com/article/202612301593i"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "중국산 셀의 수출 가격 경쟁력이 약해지면 한국·일본 등 비중국 셀 제조사의 입지가 나아지고, 이들 고객사가 쓰는 비중국계 분리막(Hipore·Celgard)의 수요에도 도움이 될 수 있습니다.",
+              "en": "If Chinese cells lose some export price advantage, non-Chinese cell makers in Korea and Japan may gain ground, which could help demand for non-Chinese separators such as Hipore and Celgard.",
+              "ja": "中国製セルの輸出価格競争力が弱まれば、韓国・日本など中国以外のセルメーカーの立場が改善し、その顧客が使う中国以外のセパレータ（Hipore・Celgard）の需要にも追い風となる可能性があります。"
+            },
+            "cons": {
+              "ko": "환급 폐지의 효과는 중국 내수와 기업의 가격 전가 능력에 따라 달라지며, 중국계 분리막 업체의 낮은 가격대는 당장 바뀌지 않을 수 있습니다. 세계 최대 시장인 중국의 생산·수요 조정이 분리막 업계의 가동률에도 영향을 줄 수 있습니다.",
+              "en": "The effect depends on China's domestic market and how well suppliers can pass on costs, and the low price levels of Chinese separator makers may not change right away. Production and demand adjustments in China, the largest market, could also affect separator-industry utilization.",
+              "ja": "還付廃止の効果は中国国内市場や価格転嫁力によって変わり、中国系セパレータメーカーの低価格水準がすぐに変わるとは限りません。最大市場である中国の生産・需要調整が、セパレータ業界の稼働率に影響する可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "solid-state-output-01gwh-smm-20261229",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "전고체 2026년 생산 추정",
+            "en": "2026 solid-state output",
+            "ja": "2026年の全固体生産推計"
+          },
+          "title": {
+            "ko": "SMM \"2026년 전고체 셀 생산 0.1GWh\"…반고체가 먼저 확산",
+            "en": "SMM: all-solid-state cell output only 0.1 GWh in 2026, hybrid cells scale first",
+            "ja": "SMM「2026年の全固体セル生産は0.1GWh」、半固体が先行"
+          },
+          "summary": {
+            "ko": "상하이금속시장(SMM)은 2026년 전 세계 전고체 셀 생산이 0.1GWh에 그쳤다고 추정했습니다. 비용은 Wh당 약 5.8위안으로 추정했고, 고체·액체를 섞은 하이브리드 셀이 먼저 규모를 키웠다고 밝혔습니다. SMM에 따르면 중국 6개 업체가 2027년 차량 시연을 계획하고 있습니다(SMM 추정이며 확정된 양산 계획은 아닙니다).",
+            "en": "Shanghai Metals Market (SMM) estimates global all-solid-state cell output at just 0.1 GWh in 2026. It puts the cost at about RMB 5.8 per Wh and says hybrid solid-liquid cells scaled up first. SMM says six Chinese firms plan vehicle demonstrations in 2027; these are SMM's estimates and not confirmed mass-production plans.",
+            "ja": "上海金属網（SMM）は、2026年の世界の全固体セル生産が0.1GWhにとどまったと推計しています。コストは1Whあたり約5.8元とし、固体と液体を併用するハイブリッドセルが先に規模を拡大したとしています。SMMによると中国の6社が2027年の車両実証を計画しています（SMMの推計であり、量産計画の確定ではありません）。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "separator"
+          ],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-29",
+            "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+          },
+          "related": [
+            {
+              "name": "SMM: 2026 REVIEW All-solid-state cell output reaches 0.1 GWh",
+              "url": "https://news.metal.com/newscontent/PPJNAWOITVJQTLS3DST2GP4AACDTN2IF3J52PFI-2026-review-all-solid-state-cell-output-reaches-01-gwh-in-2026-hybrid-leads"
+            }
+          ],
+          "impact": {
+            "stance": "positive",
+            "pros": {
+              "ko": "전고체 상용화가 늦어지고 있다는 평가는 당분간 액체 전해질 기반 리튬이온 전지와 분리막의 수요가 유지될 가능성을 뒷받침합니다. 하이브리드(반고체) 셀도 형태에 따라 분리막을 쓰는 경우가 있어 기회가 될 수 있습니다.",
+              "en": "The view that all-solid-state commercialization is slow supports the possibility that demand for liquid-electrolyte lithium-ion cells and their separators holds up for now. Hybrid (semi-solid) cells may also use separators depending on design, which could be an opportunity.",
+              "ja": "全固体の実用化が遅れているとの評価は、当面は液体電解質のリチウムイオン電池とセパレータの需要が維持される可能性を裏づけます。ハイブリッド（半固体）セルも設計によってはセパレータを使うため、機会になり得ます。"
+            },
+            "cons": {
+              "ko": "2027년 시연이 이어지고 비용이 내려가면 장기적으로 분리막이 필요 없거나 사양이 달라지는 설계가 늘어날 가능성이 있습니다. 다만 이번 수치는 SMM의 추정입니다.",
+              "en": "If demonstrations proceed in 2027 and costs fall, designs that need no separator, or a different separator specification, could grow over the long term. Note that these figures are SMM estimates.",
+              "ja": "2027年の実証が進みコストが下がれば、長期的にはセパレータが不要、または仕様が異なる設計が増える可能性があります。ただし今回の数値はSMMの推計です。"
+            }
+          }
+        },
+        {
+          "id": "sulfide-electrolyte-air-stability-20261229",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "국가동력전지혁신센터",
+            "en": "National Power Battery Innovation Center",
+            "ja": "国家動力電池イノベーションセンター"
+          },
+          "title": {
+            "ko": "중국 혁신센터, 황화물 전해질 공기 안정성 문제 해결 발표",
+            "en": "Chinese innovation center reports progress on sulfide electrolyte air stability",
+            "ja": "中国のイノベーションセンター、硫化物電解質の大気安定性の課題解決を発表"
+          },
+          "summary": {
+            "ko": "궈롄연구원 산하 국가동력전지혁신센터가 12월 29일 2026년 전고체 전지 연구 성과를 공개했습니다. 센터 측 발표에 따르면 황화물 전해질을 2시간 공기에 노출한 뒤에도 이온전도도의 90% 이상이 유지됐고, 충전된 삼원계 양극과의 열반응 온도는 280도까지 높아졌습니다. 센터가 자체 보고한 성과로, 독립적으로 검증됐는지는 확인되지 않았습니다.",
+            "en": "The National Power Battery Innovation Center under Guolian Research Institute released its 2026 all-solid-state battery progress on Dec. 29. According to the center, a sulfide electrolyte kept over 90% of its ionic conductivity after two hours in air, and the thermal reaction temperature with a fully charged ternary cathode rose to 280°C. These are self-reported results, and independent verification has not been confirmed.",
+            "ja": "国聯研究院傘下の国家動力電池イノベーションセンターは12月29日、2026年の全固体電池の研究成果を公表しました。センターの発表によると、硫化物電解質を2時間大気にさらした後もイオン伝導度の90%超が保たれ、満充電の三元系正極との熱反応温度は280度に高まりました。センターが自ら報告した成果であり、第三者による検証は確認できていません。"
+          },
+          "companies": [],
+          "materials": [
+            "solidstate",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-29",
+            "url": "https://news.metal.com/newscontent/N7VZJTLXYUIE4YPQCWVXEYTEPXLL7P7WSDB7CJY-solid-state-national-battery-innovation-center-reports-key-all-solid-state-progress"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전고체 상용화까지는 여전히 해결할 과제가 많아, 당분간 액체 전해질 기반 전지가 주력으로 남을 가능성이 있습니다.",
+              "en": "Many challenges remain before all-solid-state cells are commercial, so liquid-electrolyte cells may stay mainstream for the time being.",
+              "ja": "全固体の実用化までには課題が多く、当面は液体電解質ベースの電池が主力であり続ける可能性があります。"
+            },
+            "cons": {
+              "ko": "황화물 전해질의 취급·안전성 난제가 하나씩 풀리면 분리막이 필요 없는 전고체의 현실성이 높아질 수 있어 장기적인 대체 위험으로 지켜볼 필요가 있습니다.",
+              "en": "As handling and safety hurdles of sulfide electrolytes are solved one by one, separator-free all-solid-state cells become more realistic, which is a long-term substitution risk to watch.",
+              "ja": "硫化物電解質の取り扱い・安全面の課題が一つずつ解けるほど、セパレータ不要の全固体の現実味が増し、長期的な代替リスクとして注視が必要です。"
+            }
+          }
+        },
+        {
+          "id": "catl-solid-state-tender-welion-funding-20261230",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "CATL·웨이란신에너지",
+            "en": "CATL and WeLion",
+            "ja": "CATLとWeLion"
+          },
+          "title": {
+            "ko": "CATL 전고체 설비 입찰·웨이란 20억 위안 조달에 중국 배터리주 강세",
+            "en": "CATL solid-state equipment tender and WeLion's RMB 2 billion raise lift Chinese battery stocks",
+            "ja": "CATLの全固体設備入札とWeLionの20億元調達で中国電池株が上昇"
+          },
+          "summary": {
+            "ko": "뉴스핌은 30일 중국 증시 마감 보도에서, CATL이 12월 전고체 관련 특허를 잇달아 공개하고 등방압 성형·건식 공정 설비를 대상으로 약 2억 6,500만 위안 규모의 입찰을 진행했다고 전했습니다. 전고체 개발사 웨이란신에너지(WeLion)는 약 20억 위안의 프리IPO 자금 조달을 마쳤다고 합니다. 이런 소식이 배터리 업종 강세의 재료가 됐으며, 모두 개발·투자 단계의 소식이고 양산 확정은 아닙니다.",
+            "en": "In its China market close report on Dec. 30, Newspim said CATL has published solid-state patents in December and run a tender of about RMB 265 million for isostatic pressing and dry-process equipment. Solid-state developer WeLion reportedly completed a pre-IPO round of about RMB 2 billion. This news supported battery stocks, but it concerns development and investment, not confirmed mass production.",
+            "ja": "ニュースピムは30日の中国株式市場の報道で、CATLが12月に全固体関連の特許を相次いで公開し、等方圧成形・乾式工程の設備を対象に約2億6,500万元規模の入札を行ったと伝えました。全固体電池開発のWeLion（衛藍新能源）は約20億元のプレIPO資金調達を完了したとされます。これらが電池株上昇の材料になりましたが、いずれも開発・投資段階の話で、量産の確定ではありません。"
+          },
+          "companies": [
+            "catl"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "뉴스핌",
+            "date": "2026-12-30",
+            "url": "https://www.newspim.com/news/view/20261230001036"
+          },
+          "related": [
+            {
+              "name": "SMM: Solid-state battery progress lags in 2026 ahead of 2027 demos",
+              "url": "https://news.metal.com/newscontent/SPPKAWXXV6GIJAQIDLYRVX7MLN2LCMRUTXTOQEY-solid-state-battery-progress-lags-in-2026-ahead-of-2027-demos"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "WeLion처럼 반고체 셀을 이미 양산하는 업체도 있어, 고체·액체 혼합형 설계에서 분리막이 계속 쓰일 여지가 있습니다.",
+              "en": "Some players such as WeLion already mass-produce semi-solid cells, so separators may keep a role in mixed solid-liquid designs.",
+              "ja": "WeLionのように半固体セルをすでに量産する企業もあり、固体・液体混合型の設計ではセパレータが使われ続ける余地があります。"
+            },
+            "cons": {
+              "ko": "CATL 같은 최대 셀 업체가 전고체 설비에 투자하는 것은 장기적으로 분리막 의존도를 낮추는 방향의 신호일 수 있습니다. 구체적인 도입 시기는 확인되지 않았습니다.",
+              "en": "A top cell maker like CATL investing in solid-state equipment may signal a long-term move away from separator dependence. The timing of any adoption has not been confirmed.",
+              "ja": "CATLのような最大手セルメーカーが全固体設備に投資することは、長期的にセパレータへの依存を下げる方向のシグナルとなり得ます。具体的な導入時期は確認されていません。"
+            }
+          }
+        },
+        {
+          "id": "uk-black-mass-stockpile-recyclus-20261229",
+          "category": "recycle",
+          "format": "brief",
+          "subject": {
+            "ko": "영국 블랙매스 비축 제안",
+            "en": "UK black mass reserve",
+            "ja": "英国のブラックマス備蓄提案"
+          },
+          "title": {
+            "ko": "영국 재활용업체 Recyclus \"블랙매스 비축 필요\"…연 최대 1만 톤 해외 수출",
+            "en": "UK recycler Recyclus urges black mass stockpile as up to 10,000 tonnes are exported a year",
+            "ja": "英Recyclus、ブラックマスの備蓄を提言…年最大1万トンが海外へ"
+          },
+          "summary": {
+            "ko": "영국 리튬이온 배터리 재활용업체 Recyclus의 경영진이 29일 영국 정부가 폐배터리에서 나온 블랙매스를 사들여 비축해야 한다고 제안했습니다. 업계 추정으로 영국은 블랙매스를 연간 8,000~1만 톤 수출하고 있으며 대부분 아시아로 향합니다. 이는 업체 측 제안이며 정부가 채택한 정책은 아닙니다.",
+            "en": "An executive at UK lithium-ion battery recycler Recyclus proposed on Dec. 29 that the government buy and hold reserves of black mass from spent batteries. Industry estimates say the UK exports 8,000–10,000 tonnes of black mass a year, mostly to Asia. This is a company proposal, not an adopted government policy.",
+            "ja": "英国のリチウムイオン電池リサイクル企業Recyclusの経営幹部は29日、政府が使用済み電池由来のブラックマスを購入して備蓄すべきだと提案しました。業界推計では英国は年8,000〜1万トンのブラックマスを輸出しており、大半はアジア向けです。これは企業側の提案であり、政府が採用した政策ではありません。"
+          },
+          "companies": [],
+          "materials": [
+            "recycling"
+          ],
+          "source": {
+            "name": "Oilprice.com",
+            "date": "2026-12-29",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html"
+          },
+          "related": [
+            {
+              "name": "SMM: Recyclus Urges UK to Create Battery Black Mass Reserves",
+              "url": "https://news.metal.com/newscontent/GFMREN3NMRZ5EIPNJG74X2GVI2Z5NH4BQD4Z26Q-recyclus-urges-uk-to-create-battery-black-mass-reserves-as-exports-hit-8000%E2%80%9310000-tonnes"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "분리막 사업에 직접적인 영향은 거의 없으며, 서방의 핵심광물 자급 흐름을 보여주는 사례 정도입니다.",
+              "en": "There is little direct effect on the separator business; it mainly illustrates the Western push for critical-mineral self-sufficiency.",
+              "ja": "セパレータ事業への直接的な影響はほとんどなく、欧米の重要鉱物の自給化の流れを示す事例にとどまります。"
+            },
+            "cons": {
+              "ko": "특별히 불리한 점은 없습니다.",
+              "en": "There is no notable downside.",
+              "ja": "特段の不利な点はありません。"
+            }
+          }
+        },
+        {
+          "id": "ecopro-profit-shift-strategy-20261230",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "에코프로 사업 다각화",
+            "en": "Ecopro diversification",
+            "ja": "エコプロの事業多角化"
+          },
+          "title": {
+            "ko": "에코프로, 전기차 의존 낮추고 전고체·ESS·리사이클로 흑자 체질 강화",
+            "en": "Ecopro cuts EV reliance, targets solid-state, ESS and recycling to firm up profitability",
+            "ja": "エコプロ、EV依存を下げ全固体・ESS・リサイクルで黒字体質を強化"
+          },
+          "summary": {
+            "ko": "이투데이는 30일 에코프로그룹이 전기차 의존도를 낮추고 수익성 중심으로 사업을 재편한다고 전했습니다. 내년 사업화할 5대 중점기술로 차세대 양극재, 전고체 배터리 소재, 리사이클, 반도체 소재, 차세대 환경기술을 선정했다고 합니다. 에코프로비엠은 지난 10월 삼성SDI와 2027년 황화물계 전고체 상용화를 목표로 소재 공동개발 협약을 맺은 바 있습니다(목표 시점은 계획이며 확정된 사실은 아닙니다).",
+            "en": "Etoday reported on Dec. 30 that Ecopro Group is reshaping its business around profitability and away from EV dependence. It has picked five key technologies to commercialize next year: next-gen cathode, solid-state battery materials, recycling, semiconductor materials and next-gen environmental technology. In October, Ecopro BM signed a materials co-development agreement with Samsung SDI aiming at 2027 sulfide solid-state commercialization; that date is a target, not a confirmed result.",
+            "ja": "イートゥデイは30日、エコプログループがEV依存度を下げ、収益性重視に事業を再編していると報じました。来年事業化を進める5大重点技術として、次世代正極材、全固体電池材料、リサイクル、半導体材料、次世代環境技術を選んだとのことです。エコプロBMは10月にサムスンSDIと、2027年の硫化物系全固体の実用化を目標とする材料共同開発の協約を結んでいます（目標時期は計画であり確定事実ではありません）。"
+          },
+          "companies": [
+            "ecoprobm",
+            "samsungsdi"
+          ],
+          "materials": [
+            "cathode",
+            "solidstate",
+            "recycling"
+          ],
+          "source": {
+            "name": "이투데이",
+            "date": "2026-12-30",
+            "url": "https://etoday.co.kr/news/view/2666820"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "전기차 부진 속에서 ESS 등으로 수요처를 넓히는 흐름은 셀 수요 유지와 함께 분리막 수요 다변화에도 도움이 될 수 있습니다.",
+              "en": "Broadening demand toward ESS and other uses amid weak EV demand could help sustain cell demand and diversify separator demand.",
+              "ja": "EV需要が弱い中でESSなどへ需要先を広げる流れは、セル需要の維持とともにセパレータ需要の多様化にもつながる可能性があります。"
+            },
+            "cons": {
+              "ko": "주요 소재사와 셀 업체가 황화물계 전고체 소재 개발에 힘을 싣는 것은 장기적으로 분리막이 덜 필요한 전지로의 전환 가능성을 키우는 요소입니다.",
+              "en": "Leading materials and cell makers putting effort into sulfide solid-state materials raises the long-term possibility of a shift to cells that need fewer separators.",
+              "ja": "主要な材料メーカーやセルメーカーが硫化物系全固体の材料開発に力を入れることは、長期的にセパレータの必要性が下がる電池への転換可能性を高める要素です。"
+            }
+          }
+        }
+      ],
+      "edition": 57
+    },
+    {
       "date": "2026-12-29",
       "title": {
         "ko": "중국산 배터리 소재 의존 심화, 인도·미국 ESS 설치 확대, 분리막 업체 WCP의 ESS 시험대",
