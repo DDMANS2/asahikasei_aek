@@ -1,6 +1,247 @@
 {
   "issues": [
     {
+      "date": "2026-12-31",
+      "title": {
+        "ko": "삼성SDI, 스텔란티스 합작 지분 전량 인수·도레이첨단소재 분리막 철수·헝가리 보조금 분쟁 경고",
+        "en": "Samsung SDI buys out Stellantis JV stake, Toray Advanced Materials exits separators, Hungary warns of subsidy disputes",
+        "ja": "サムスンSDIがステランティスとの合弁持分を全取得、東レ先端素材がセパレータから撤退、ハンガリーで補助金紛争の警告"
+      },
+      "summary": {
+        "ko": "삼성SDI가 스텔란티스의 스타플러스에너지 지분 49%를 인수해 미국 공장을 단독 운영하고, ESS 생산을 늘리는 방향을 밝혔습니다. 한국에서는 도레이첨단소재가 분리막 사업에서 철수하는 것으로 보도됐고, 헝가리 배터리협회는 보조금 계약 분쟁 가능성을 경고했습니다.",
+        "en": "Samsung SDI said it will buy Stellantis' 49% stake in StarPlus Energy and run the US plant alone, with a stronger focus on ESS batteries. Toray Advanced Materials is reported to be leaving the separator business in Korea, and the Hungarian battery association warned of possible subsidy-contract disputes.",
+        "ja": "サムスンSDIは、ステランティスが持つスタープラス・エナジーの持分49%を取得して米国工場を単独運営し、ESS向け生産を拡大する方針を示しました。韓国では東レ先端素材がセパレータ事業から撤退すると報じられ、ハンガリー電池協会は補助金契約をめぐる紛争の可能性を警告しました。"
+      },
+      "highlights": {
+        "ko": [
+          "삼성SDI가 스텔란티스 보유 스타플러스에너지 지분 49%를 약 8.1억 달러에 인수한다고 공시했습니다(미 에너지부 승인 등 절차 후 종결 예정).",
+          "도레이첨단소재가 분리막 사업에서 철수한다는 보도가 나왔고, 중국 업체의 저가 공세와 가동률 저하가 배경으로 꼽힙니다.",
+          "LG에너지솔루션의 올해 매출은 ESS 덕분에 3년 만에 반등할 것으로 증권가가 전망했고, 헝가리 업계는 가동률 50~60%와 보조금 분쟁 가능성을 거론했습니다."
+        ],
+        "en": [
+          "Samsung SDI disclosed it will buy Stellantis' 49% stake in StarPlus Energy for about $812 million, with closing subject to steps such as US Department of Energy approval.",
+          "Toray Advanced Materials is reported to be exiting the separator business, with cheap Chinese competition and low plant utilization cited as reasons.",
+          "Brokerages expect LG Energy Solution's 2026 sales to rebound for the first time in three years thanks to ESS, while Hungary's battery industry cited 50–60% utilization and possible subsidy disputes."
+        ],
+        "ja": [
+          "サムスンSDIは、ステランティス保有のスタープラス・エナジー持分49%を約8.1億ドルで取得すると開示しました(米エネルギー省の承認などの手続き後に完了予定)。",
+          "東レ先端素材がセパレータ事業から撤退すると報じられ、中国勢の低価格攻勢と稼働率の低下が背景に挙げられています。",
+          "LGエナジーソリューションの今年の売上高はESSの寄与で3年ぶりに反発する見通しと証券各社が予想し、ハンガリー業界は稼働率50〜60%と補助金紛争の可能性に言及しました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "LFP(리튬인산철) 배터리",
+          "en": "LFP (lithium iron phosphate) battery",
+          "ja": "LFP(リン酸鉄リチウム)電池"
+        },
+        "desc": {
+          "ko": "양극에 니켈·코발트 대신 인산철을 쓰는 리튬이온 배터리로, 상대적으로 값이 싸고 안정성이 높은 편입니다. 에너지밀도는 낮은 편이어서 전력을 저장하는 ESS와 보급형 전기차에 많이 쓰입니다.",
+          "en": "An LFP battery is a lithium-ion battery whose cathode uses iron phosphate instead of nickel and cobalt. It is relatively cheap and stable, but stores less energy per weight, so it is widely used in grid storage (ESS) and lower-cost EVs.",
+          "ja": "LFP電池は、正極にニッケルやコバルトの代わりにリン酸鉄を使うリチウムイオン電池です。比較的安価で安全性が高い一方、エネルギー密度は低めなため、電力を蓄えるESSや普及価格帯のEVで多く使われます。"
+        }
+      },
+      "stories": [
+        {
+          "id": "samsungsdi-starplus-stellantis-stake-20261230",
+          "category": "biz",
+          "format": "main",
+          "subject": {
+            "ko": "삼성SDI·스타플러스에너지",
+            "en": "Samsung SDI / StarPlus",
+            "ja": "サムスンSDI/スタープラス"
+          },
+          "title": {
+            "ko": "삼성SDI, 스텔란티스 합작사 지분 49% 인수…미국 인디애나 공장 단독 운영",
+            "en": "Samsung SDI to buy Stellantis' 49% of StarPlus Energy and run the Indiana plant alone",
+            "ja": "サムスンSDI、ステランティスの合弁持分49%を取得へ…米インディアナ工場を単独運営"
+          },
+          "summary": {
+            "ko": "삼성SDI는 12월 30일 스텔란티스가 가진 스타플러스에너지(SPE) 지분 49%를 8억1,193만 달러(약 1조 원대)에 인수한다고 공시했습니다. 거래는 미국 에너지부 승인 등 종결 조건이 충족된 뒤 마무리될 예정이어서 아직 완료된 것은 아닙니다. 스텔란티스는 이번 결정이 상업·계약 사안을 포괄적으로 정리하는 과정의 일부라고 밝혔고, 양사는 향후 협력 논의를 이어가겠다고 했습니다.",
+            "en": "On December 30, Samsung SDI disclosed that it will buy Stellantis' 49% stake in StarPlus Energy (SPE) for about $812 million (roughly 1 trillion won). The deal is not complete yet; it will close after conditions such as US Department of Energy approval are met. Stellantis said the move is part of a wider settlement of commercial and contractual matters, and both companies said they will keep talking about future cooperation.",
+            "ja": "サムスンSDIは12月30日、ステランティスが持つスタープラス・エナジー(SPE)の持分49%を約8億1,193万ドル(約1兆ウォン台)で取得すると開示しました。取引は米エネルギー省の承認などの条件を満たした後に完了する予定で、まだ完了していません。ステランティスは、今回の決定は商業・契約上の事項を包括的に整理する一環だと説明し、両社は今後の協力について協議を続けるとしています。"
+          },
+          "background": {
+            "ko": "스타플러스에너지는 2022년 미국 인디애나주 코코모에 전기차용 배터리를 만들기 위해 세워진 합작사입니다. 보도에 따르면 이 공장은 전기차용과 ESS용 LFP 배터리를 함께 생산합니다. 삼성SDI는 앞서 GM과의 합작사도 단독 운영 체제로 바꿨다고 보도돼, 이번에 미국 내 두 번째 단독 생산거점을 확보하게 됩니다.",
+            "en": "StarPlus Energy was set up in 2022 in Kokomo, Indiana, to make EV batteries. According to press reports, the plant makes both EV batteries and LFP batteries for ESS. Samsung SDI had already moved its GM joint venture to sole control, so this would be its second wholly owned production base in the US.",
+            "ja": "スタープラス・エナジーは、EV用電池を生産するため2022年に米インディアナ州ココモに設立された合弁会社です。報道によると、同工場はEV用電池とESS用LFP電池の両方を生産しています。サムスンSDIは先にGMとの合弁も単独運営に切り替えたと報じられており、今回で米国内2つ目の単独生産拠点を持つことになります。"
+          },
+          "companies": [
+            "samsungsdi"
+          ],
+          "materials": [],
+          "source": {
+            "name": "Stellantis(공식 보도자료)",
+            "date": "2026-12-30",
+            "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+          },
+          "related": [
+            {
+              "name": "뉴스핌: 삼성SDI, 스텔란티스와 합작 청산…美 배터리 공장 단독 운영",
+              "url": "https://www.newspim.com/news/view/20261230001126"
+            },
+            {
+              "name": "THE ELEC: 삼성SDI, 스텔란티스 합작 종료...美 공장 ESS 확대",
+              "url": "https://www.thelec.kr/news/articleView.html?idxno=67632"
+            },
+            {
+              "name": "The Korea Herald: Samsung SDI to buy Stellantis' stake in US battery venture",
+              "url": "https://koreaherald.com/article/10984583"
+            }
+          ]
+        },
+        {
+          "id": "toray-advanced-materials-separator-exit-20261230",
+          "category": "material",
+          "format": "brief",
+          "subject": {
+            "ko": "도레이첨단소재 분리막",
+            "en": "Toray Adv. Materials",
+            "ja": "東レ先端素材"
+          },
+          "title": {
+            "ko": "도레이첨단소재, 분리막 사업 철수 보도…SKIET는 SK이노베이션과 합병 의결",
+            "en": "Toray Advanced Materials reported to exit separators; SKIET shareholders approve merger with SK Innovation",
+            "ja": "東レ先端素材、セパレータ事業から撤退と報道…SKIETはSKイノベーションとの合併を決議"
+          },
+          "summary": {
+            "ko": "뉴데일리는 도레이첨단소재가 한국 분리막 사업을 접는다고 12월 30일 보도했습니다. 수익성 악화와 중국 업체의 저가 공세, 낮은 가동률이 배경으로 꼽혔고, 사업장 직원은 100명 미만이며 고용 승계 등 후속 절차는 정해지지 않았다고 합니다. 같은 기사는 SKIET가 12월 22일 임시 주총에서 모회사 SK이노베이션과의 합병안을 의결했다고도 전했습니다.",
+            "en": "Newdaily reported on December 30 that Toray Advanced Materials will close its Korean separator business, citing weak profits, low-priced Chinese competition and low plant utilization. The site has fewer than 100 employees, and follow-up steps such as job transfers have not been decided, according to the company. The article also said SKIET shareholders approved a merger with parent SK Innovation on December 22.",
+            "ja": "ニューデイリーは12月30日、東レ先端素材が韓国のセパレータ事業をたたむと報じました。収益悪化、中国勢の低価格攻勢、低い稼働率が背景とされ、事業所の従業員は100人未満で、雇用の引き継ぎなどの後続手続きは未定とのことです。同記事は、SKIETが12月22日の臨時株主総会で親会社SKイノベーションとの合併案を決議したとも伝えています。"
+          },
+          "companies": [],
+          "materials": [
+            "separator"
+          ],
+          "source": {
+            "name": "뉴데일리 경제",
+            "date": "2026-12-30",
+            "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050088.html"
+          },
+          "related": [
+            {
+              "name": "THE ELEC: 헝가리 이어 구미도 정리…도레이 분리막 사업 구조조정",
+              "url": "https://www.thelec.kr/news/articleView.html?idxno=67432"
+            },
+            {
+              "name": "브릿지경제: 1∼10월 배터리 분리막 적재량 27%↑(SNE리서치)",
+              "url": "https://www.viva100.com/article/20261210500713"
+            }
+          ]
+        },
+        {
+          "id": "hungary-battery-association-subsidy-dispute-20261230",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "헝가리 배터리협회",
+            "en": "Hungary battery body",
+            "ja": "ハンガリー電池協会"
+          },
+          "title": {
+            "ko": "헝가리 배터리협회장, 보조금 계약 분쟁 가능성 경고…업계 가동률 50~60%",
+            "en": "Hungary's battery association chief warns of subsidy-contract disputes; industry utilization at 50–60%",
+            "ja": "ハンガリー電池協会会長が補助金契約の紛争可能性を警告…業界稼働率は50〜60%"
+          },
+          "summary": {
+            "ko": "페테르 카데르야크 헝가리 배터리협회장은 12월 30일 현지 통신사 MTI 인터뷰에서, 시장 기대가 낮아지면 기업과 정부 간 보조금 계약을 둘러싼 분쟁이 생길 수 있다고 말한 것으로 보도됐습니다. 협회 추산으로 업계 가동률은 50~60%이고, 삼성SDI와 SK온의 헝가리 합산 생산능력은 연 80~90GWh입니다. CATL 데브레첸 1단계(40GWh)는 2027년 하반기 양산 확대가 예상되지만 100GWh 계획 전체의 허가는 아직 받지 못했습니다.",
+            "en": "Péter Kaderják, head of the Hungarian battery association, was reported on December 30 as telling the MTI news agency that lower market expectations could lead to disputes over subsidy contracts between companies and the government. The association estimates industry utilization at 50–60%, and Samsung SDI and SK On's combined Hungarian capacity at 80–90 GWh a year. CATL's Debrecen phase 1 (40 GWh) is expected to ramp up in the second half of 2027, but it has not yet secured full permits for its 100 GWh plan.",
+            "ja": "ハンガリー電池協会のペーテル・カデルヤーク会長は12月30日、現地通信社MTIのインタビューで、市場の期待が下がれば企業と政府の間で補助金契約をめぐる紛争が起こり得ると述べたと報じられました。協会の推計では業界の稼働率は50〜60%で、サムスンSDIとSK onのハンガリーでの合計生産能力は年80〜90GWhです。CATLのデブレツェン第1期(40GWh)は2027年下半期に量産拡大が見込まれますが、100GWh計画全体の許可はまだ得ていません。"
+          },
+          "companies": [
+            "samsungsdi",
+            "skon",
+            "catl"
+          ],
+          "materials": [],
+          "source": {
+            "name": "글로벌이코노믹",
+            "date": "2026-12-30",
+            "url": "https://www.g-enews.com/article/World/2026/12/2026123021392650872bd56fbc3c_1"
+          },
+          "related": [
+            {
+              "name": "Daily News Hungary: South Korean battery makers reconsider Hungary as regulations tighten",
+              "url": "https://dailynewshungary.com/battery-makers-hungary-tighten-regulation/"
+            }
+          ]
+        },
+        {
+          "id": "lges-2026-sales-rebound-forecast-20261231",
+          "category": "biz",
+          "format": "brief",
+          "subject": {
+            "ko": "LG에너지솔루션",
+            "en": "LG Energy Solution",
+            "ja": "LGエナジーソリューション"
+          },
+          "title": {
+            "ko": "LG에너지솔루션, 올해 매출 3년 만에 반등 전망…ESS가 견인",
+            "en": "LG Energy Solution's 2026 sales expected to rebound for the first time in three years, led by ESS",
+            "ja": "LGエナジーソリューション、今年の売上高は3年ぶり反発の見通し…ESSが牽引"
+          },
+          "summary": {
+            "ko": "12월 31일 소비자가만드는신문은 증권가 컨센서스 기준 LG에너지솔루션의 올해 매출이 33조8,194억 원으로 전년보다 42.9% 늘 것이라고 전했습니다. 전기차 수요 둔화 속에서 ESS와 북미 현지 생산, 대형 고객 확보를 늘린 점이 배경으로 설명됐습니다. 이는 확정 실적이 아니라 증권가 전망치이며, 김동명 대표가 제시한 2028년 매출 목표까지는 아직 거리가 있다고 기사는 짚었습니다.",
+            "en": "On December 31, Consumer News reported that, based on the brokerage consensus, LG Energy Solution's 2026 sales are expected to reach 33.82 trillion won, up 42.9% from a year earlier. The rebound is attributed to a push into ESS, North American local production and large customers while EV demand slowed. This is an analyst forecast, not confirmed results, and the article notes the company is still far from the 2028 sales target set by its CEO.",
+            "ja": "12月31日、消費者がつくる新聞は、証券各社のコンセンサスでLGエナジーソリューションの今年の売上高が33兆8,194億ウォンと前年比42.9%増になる見通しだと伝えました。EV需要の鈍化の中で、ESS、北米での現地生産、大口顧客の確保を進めたことが背景と説明されています。これは確定した実績ではなく証券各社の予想で、金東明社長が掲げた2028年の売上目標にはまだ距離があると記事は指摘しています。"
+          },
+          "companies": [
+            "lges"
+          ],
+          "materials": [],
+          "source": {
+            "name": "소비자가 만드는 신문",
+            "date": "2026-12-31",
+            "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771333"
+          },
+          "related": [
+            {
+              "name": "KB Think: LG엔솔, 日 이스즈에 전기차 배터리 3천806억원어치 공급",
+              "url": "https://kbthink.com/news-list/view.html?newsId=20261217174106444"
+            }
+          ]
+        },
+        {
+          "id": "global-ess-shipments-2026-review-20261229",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "ESS용 배터리 시장",
+            "en": "ESS battery market",
+            "ja": "ESS用電池市場"
+          },
+          "title": {
+            "ko": "2026 결산: 3분기 누적 글로벌 ESS용 배터리 출하 779.9GWh, K배터리는 전기차 라인을 ESS로 전환",
+            "en": "2026 review: global ESS battery shipments hit 779.9 GWh through Q3, as Korean makers convert EV lines to ESS",
+            "ja": "2026年総括: ESS用電池の世界出荷は第3四半期累計779.9GWh、韓国勢はEVラインをESSに転換"
+          },
+          "summary": {
+            "ko": "시사저널e의 연말 결산 기사에 따르면 올해 3분기 누적 글로벌 ESS용 리튬이온 배터리 출하량은 779.9GWh로 전년 동기보다 73% 증가했습니다. 국내 배터리 3사는 전기차 수요 변화에 맞춰 전기차용 생산라인을 ESS용으로 바꾸는 작업을 빠르게 진행했습니다. 기사는 소재업계의 LFP 사업이 아직 초기 단계이고 중국 기업이 충전 속도·에너지밀도·차세대 전지에서 앞서가고 있다는 점을 과제로 꼽았습니다.",
+            "en": "A year-end review by Sisa Journal-e says global ESS lithium-ion battery shipments reached 779.9 GWh in the first three quarters of 2026, up 73% from a year earlier. The three Korean battery makers moved quickly to convert EV production lines to ESS in response to changing EV demand. The article lists challenges: the materials industry's LFP business is still at an early stage, and Chinese firms lead in charging speed, energy density and next-generation batteries.",
+            "ja": "時事ジャーナルeの年末総括記事によると、今年第3四半期までの世界のESS用リチウムイオン電池の出荷量は779.9GWhで、前年同期比73%増でした。韓国電池大手3社は、EV需要の変化に合わせてEV用生産ラインをESS用へ切り替える作業を急ぎました。記事は、素材業界のLFP事業がまだ初期段階であること、中国企業が充電速度やエネルギー密度、次世代電池で先行していることを課題に挙げています。"
+          },
+          "companies": [
+            "lges",
+            "samsungsdi",
+            "skon"
+          ],
+          "materials": [],
+          "source": {
+            "name": "시사저널e",
+            "date": "2026-12-29",
+            "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426085"
+          },
+          "related": [
+            {
+              "name": "디지털투데이: 전기차→ESS…美 배터리 시장 대전환",
+              "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726728"
+            }
+          ]
+        }
+      ],
+      "edition": 58
+    },
+    {
       "date": "2026-12-30",
       "title": {
         "ko": "중국 배터리 수출 부가세 환급 폐지 임박, 전고체 2026년 생산 0.1GWh 추정, 황화물 전해질 공기 안정성 진전",
