@@ -1,6 +1,332 @@
 {
   "issues": [
     {
+      "date": "2027-01-01",
+      "title": {
+        "ko": "1월 1일 발효 배터리 무역 규칙, 중국 나트륨이온 관세 항목 신설, 보조배터리 기내 100Wh 제한",
+        "en": "Battery trade rules start Jan. 1, China adds sodium-ion tariff line, 100Wh power bank cap on planes",
+        "ja": "1月1日発効の電池貿易ルール、中国がナトリウムイオン電池の関税項目を新設、モバイルバッテリー機内100Wh上限"
+      },
+      "summary": {
+        "ko": "새해 첫날 EU-영국 무관세 원산지 요건 등 배터리 관련 무역·운송 규칙이 발효됐고, 미 상무부 232조 조사 의견서 마감은 1월 15일로 연장됐습니다. 중국은 2027년 관세표에 나트륨이온전지 항목을 새로 넣었습니다. 이번 호는 신년 특성상 '오늘 시행된 제도'를 중심으로 구성했고, 일부 기사는 48시간보다 이전에 게재됐습니다.",
+        "en": "Several battery trade and shipping rules took effect on New Year's Day, including an EU-UK origin requirement for tariff-free trade. The comment deadline for the US Section 232 battery import probe was extended to Jan. 15. China also added a sodium-ion battery line to its 2027 tariff schedule. Because today is a holiday, this issue focuses on rules that start today, and a few articles were published more than 48 hours ago.",
+        "ja": "元日に、EUと英国の無関税取引における原産地要件など、電池に関わる貿易・輸送ルールが発効しました。米商務省の232条調査への意見提出期限は1月15日に延びました。中国は2027年の関税表にナトリウムイオン電池の項目を新設しました。元日のため、本日施行の制度を中心に構成しており、一部の記事は48時間より前に掲載されたものです。"
+      },
+      "highlights": {
+        "ko": [
+          "1월 1일부터 EU-영국 간 전기차·배터리 무관세 거래에 현지 생산 셀과 양극재가 필요해졌고, 미국 232조 조사 의견서 마감은 1월 15일로 미뤄졌습니다.",
+          "중국이 2027년 관세표에 나트륨이온전지 항목을 새로 추가했고, 항공기 보조배터리는 100Wh 초과 제품 반입이 막혔습니다.",
+          "도요타는 전고체 전지를 2027~2028년에 양산한다는 일정을 유지한다고 보도됐고, 호주 가정용 배터리 보조금은 약 16% 줄었습니다."
+        ],
+        "en": [
+          "From Jan. 1, EU-UK tariff-free trade in EVs and batteries requires locally made cells and cathode material, and the US Section 232 comment deadline moved to Jan. 15.",
+          "China added a sodium-ion battery line to its 2027 tariff schedule, and power banks above 100Wh are now barred from aircraft.",
+          "Media report Toyota still targets 2027-2028 for solid-state battery production, and Australia's home battery rebate fell by about 16%."
+        ],
+        "ja": [
+          "1月1日から、EU・英国間のEV・電池の無関税取引には域内生産のセルと正極材が必要になり、米232条調査の意見提出期限は1月15日に延びました。",
+          "中国は2027年の関税表にナトリウムイオン電池の項目を追加し、100Whを超えるモバイルバッテリーは航空機に持ち込めなくなりました。",
+          "トヨタは全固体電池を2027〜2028年に量産する予定を維持と報じられ、豪州の家庭用蓄電池補助金は約16%減りました。"
+        ]
+      },
+      "term": {
+        "name": {
+          "ko": "원산지 규정(Rules of Origin)",
+          "en": "Rules of origin",
+          "ja": "原産地規則"
+        },
+        "desc": {
+          "ko": "제품이 어디에서 만들어졌는지를 따져 무관세 같은 혜택을 줄지 정하는 규칙입니다. 배터리는 완제품뿐 아니라 셀과 양극재 같은 핵심 부품의 생산지까지 요건이 되는 경우가 늘고 있습니다.",
+          "en": "These are rules that decide whether a product gets benefits such as zero tariffs, based on where it was made. For batteries, the requirement increasingly covers key parts such as cells and cathode material, not just the finished product.",
+          "ja": "製品がどこで作られたかを基準に、無関税などの優遇を与えるかを決めるルールです。電池では、完成品だけでなく、セルや正極材といった主要部材の生産地まで要件になるケースが増えています。"
+        }
+      },
+      "stories": [
+        {
+          "id": "battery-trade-rules-take-effect-20270101",
+          "category": "policy",
+          "format": "main",
+          "subject": {
+            "ko": "1월 1일 발효 무역 규칙",
+            "en": "Jan. 1 trade rules",
+            "ja": "1月1日発効の貿易ルール"
+          },
+          "title": {
+            "ko": "새해 첫날 배터리 무역·운송 규칙 4건 발효…EU-영국 무관세에 현지 셀·양극재 요건",
+            "en": "Four battery trade and shipping rules start on Jan. 1, including local cell and cathode rules for EU-UK tariff-free trade",
+            "ja": "元日に電池の貿易・輸送ルール4件が発効、EU・英国の無関税に域内セル・正極材の要件"
+          },
+          "summary": {
+            "ko": "전지 추적 자료 사이트 집계에 따르면 1월 1일부터 배터리 수출·표시·세금과 관련된 규칙 4건이 시행됩니다. EU-영국 간 전기차·배터리 무관세 거래에는 현지에서 만든 셀과 양극재가 필요해졌습니다. 미 상무부 232조 배터리 수입 조사에 대한 의견서 마감은 1월 6일에서 1월 15일로 연장됐습니다.",
+            "en": "A battery-policy tracking site lists four rules on battery exports, labelling and tax that start on Jan. 1. Tariff-free EU-UK trade in EVs and batteries now requires locally made cells and cathode material. Comments on the US Commerce Department's Section 232 battery import probe are now due Jan. 15 instead of Jan. 6.",
+            "ja": "電池関連の情報サイトによると、1月1日から電池の輸出・表示・税に関する4つのルールが施行されます。EUと英国の間のEV・電池の無関税取引には、域内で作ったセルと正極材が必要になりました。米商務省の232条電池輸入調査への意見提出期限は、1月6日から1月15日に延長されました。"
+          },
+          "background": {
+            "ko": "무관세 혜택을 받으려면 제품이 일정 비율 이상 역내에서 만들어져야 한다는 원산지 요건이 배터리 공급망으로 확대되는 흐름입니다. 이번 집계에는 중국의 배터리 수출 부가세 환급 종료와 IATA 위험물 규정 2027년판 적용도 포함돼 있습니다. 미국 232조 조사의 대상에는 셀, 음극재, 양극재, 전해질, ESS 등이 들어간다고 정리돼 있지만, 최종 조치는 아직 정해지지 않았습니다.",
+            "en": "Origin rules, which require a set share of a product to be made within a trade area to earn zero tariffs, are now reaching the battery supply chain. The list also includes the end of China's battery export VAT rebate and the 2027 edition of IATA's dangerous goods rules. The US Section 232 probe is listed as covering cells, anodes, cathodes, electrolytes and energy storage systems, but no final action has been decided.",
+            "ja": "製品の一定割合を域内で作ることを無関税の条件とする原産地要件が、電池のサプライチェーンにも広がっています。今回の一覧には、中国の電池輸出増値税還付の終了や、IATA危険物規則2027年版の適用も含まれています。米232条調査の対象にはセル、負極材、正極材、電解液、蓄電システムなどが挙げられていますが、最終的な措置はまだ決まっていません。"
+          },
+          "companies": [],
+          "materials": [
+            "cathode",
+            "anode",
+            "electrolyte"
+          ],
+          "source": {
+            "name": "Battery policy tracker (terminal.naatbatt.org)",
+            "date": "2027-01-01",
+            "url": "https://terminal.naatbatt.org/"
+          },
+          "related": [
+            {
+              "name": "Battery Storage Tariffs 2026: US Importer Guide (NexCap Energy)",
+              "url": "https://nexcapenergy.com/battery-storage-tariffs-us/"
+            },
+            {
+              "name": "Change to Lithium Battery Mark In Effect January 1, 2027 (Lion)",
+              "url": "https://www.lion.com/lion-news/september-2026/lithium-battery-mark-may-no-longer-display-phone-number-as-of-january-1"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "셀과 소재의 현지 조달 요건이 강해지면 EU·미국 등 역내에서 공급할 수 있는 분리막 업체가 유리해질 수 있습니다.",
+              "en": "As local-sourcing rules for cells and materials tighten, separator makers that can supply from inside the EU or US may gain an advantage.",
+              "ja": "セルや材料の域内調達要件が強まれば、EUや米国などの域内から供給できるセパレータメーカーに有利に働く可能性があります。"
+            },
+            "cons": {
+              "ko": "분리막이 요건 대상에 포함되는지는 확인되지 않았고, 규칙이 복잡해지면 고객사의 조달 계획이 바뀌어 수요 예측이 어려워질 수 있습니다. 232조 조사 결과에 따라 관세 부담이 생길 가능성도 있습니다.",
+              "en": "It is not confirmed whether separators are covered, and more complex rules could shift customers' sourcing plans and make demand harder to forecast. The Section 232 outcome could also bring tariff costs.",
+              "ja": "セパレータが要件の対象かどうかは確認できておらず、ルールが複雑になると顧客の調達計画が変わり、需要予測が難しくなる可能性があります。232条調査の結果次第では関税負担が生じる可能性もあります。"
+            }
+          }
+        },
+        {
+          "id": "china-sodium-ion-tariff-line-20261230",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "중국 2027 관세 조정",
+            "en": "China 2027 tariffs",
+            "ja": "中国の2027年関税調整"
+          },
+          "title": {
+            "ko": "중국, 2027년 관세표에 나트륨이온전지 항목 신설",
+            "en": "China adds a sodium-ion battery line to its 2027 tariff schedule",
+            "ja": "中国、2027年の関税表にナトリウムイオン電池の項目を新設"
+          },
+          "summary": {
+            "ko": "상하이금속시장(SMM)에 따르면 중국 재정부의 2027년 관세 조정안에 나트륨이온전지 등의 국가 세번(세율 분류 번호)이 새로 추가됩니다. 조정 후 관세표는 총 8,982개 항목이 됩니다. 이번 글은 납축전지 관세 변경도 함께 다루고 있으며, 나트륨이온전지의 구체 세율은 확인하지 못했습니다.",
+            "en": "Shanghai Metals Market reports that China's 2027 tariff adjustment adds new national tariff subheadings, including one for sodium-ion batteries. The schedule will total 8,982 subheadings afterward. The report also covers lead-acid battery tariff changes; I could not confirm a specific rate for sodium-ion batteries.",
+            "ja": "上海金属市場（SMM）によると、中国財政部の2027年関税調整で、ナトリウムイオン電池などの国別税番が新設されます。調整後の関税表は計8,982項目になります。記事は鉛蓄電池の関税変更も扱っており、ナトリウムイオン電池の具体的な税率は確認できていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Shanghai Metals Market (SMM)",
+            "date": "2026-12-30",
+            "url": "https://news.metal.com/newscontent/JQKA7HR5ESUEA3TSHK3HCCQ2THHKKXYVTHTYVXI-smm-interprets-the-2027-tariff-adjustment-plan-which-metals-will-be-affected-smm-special"
+          },
+          "related": [
+            {
+              "name": "2027 Tariff Adjustment Plan: lead-related products (SMM)",
+              "url": "https://news.metal.com/newscontent/SZOX4TOWJPTGFFOGU7ETEVRQBL6B52UFU2BUADI-2027-tariff-adjustment-plan-detailed-rules-for-import-and-export-tariff-adjustments-on-lead-related-products-smm-analysis"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "나트륨이온전지도 양극과 음극 사이에 분리막이 필요한 구조여서, 시장이 커지면 새로운 분리막 수요처가 될 수 있습니다.",
+              "en": "Sodium-ion cells also need a separator between the electrodes, so a growing market could become a new source of separator demand.",
+              "ja": "ナトリウムイオン電池も正極と負極の間にセパレータが必要な構造のため、市場が広がれば新たな需要先になる可能性があります。"
+            },
+            "cons": {
+              "ko": "나트륨이온전지가 ESS나 저가 용도에서 리튬이온전지를 일부 대체하면 고성능 분리막 수요에 영향을 줄 수 있습니다. 이번 조치는 관세 분류 신설일 뿐 수요 확대를 확정하는 것은 아닙니다.",
+              "en": "If sodium-ion cells replace some lithium-ion cells in energy storage or low-cost uses, demand for high-performance separators could be affected. This is only a new tariff classification and does not confirm demand growth.",
+              "ja": "ナトリウムイオン電池が蓄電や低価格用途でリチウムイオン電池の一部を置き換えれば、高性能セパレータの需要に影響する可能性があります。今回は関税分類の新設にすぎず、需要拡大が確定したわけではありません。"
+            }
+          }
+        },
+        {
+          "id": "iata-power-bank-100wh-20270101",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "보조배터리 기내 규정",
+            "en": "Power bank rule",
+            "ja": "モバイルバッテリー規則"
+          },
+          "title": {
+            "ko": "1월 1일부터 100Wh 초과 보조배터리 기내 반입 금지",
+            "en": "Power banks over 100Wh banned on aircraft from Jan. 1",
+            "ja": "1月1日から100Wh超のモバイルバッテリーは機内持ち込み禁止に"
+          },
+          "summary": {
+            "ko": "코리아데일리는 IATA의 새 위험물 규정이 시행되면서 100Wh를 넘는 리튬이온 보조배터리의 기내 반입이 금지된다고 전했습니다. 항공사 승인으로 최대 160Wh까지 허용하던 예외도 없어집니다. 3.7V 기준 약 2만 7,000mAh가 100Wh에 해당해 1만·2만mAh 제품은 대부분 가능하지만 3만mAh 이상은 초과할 수 있습니다.",
+            "en": "Korea Daily reports that under IATA's new dangerous goods rules, lithium-ion power banks above 100Wh are banned from aircraft. The exception that let airlines approve units up to 160Wh is removed. At 3.7V, 100Wh is roughly 27,000mAh, so most 10,000 and 20,000mAh units are fine but 30,000mAh and above may exceed it.",
+            "ja": "コリアデイリーによると、IATAの新しい危険物規則の施行で、100Whを超えるリチウムイオンのモバイルバッテリーは機内持ち込みが禁止されます。航空会社の承認で最大160Whまで認めていた例外もなくなります。3.7V換算で100Whは約2万7,000mAhに当たり、1万・2万mAhの製品はほぼ問題ありませんが、3万mAh以上は超える可能性があります。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Korea Daily (코리아데일리)",
+            "date": "2026-12-31",
+            "url": "https://www.koreadaily.com/article/20261231055228925"
+          },
+          "related": [
+            {
+              "name": "Change to Lithium Battery Mark In Effect January 1, 2027 (Lion)",
+              "url": "https://www.lion.com/lion-news/september-2026/lithium-battery-mark-may-no-longer-display-phone-number-as-of-january-1"
+            }
+          ],
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "소비자용 배터리의 안전 기준이 엄격해지는 흐름은 열 안정성이 높은 분리막의 가치를 설명하기 쉬운 환경을 만들 수 있습니다.",
+              "en": "Tighter safety rules for consumer batteries could make it easier to explain the value of separators with strong thermal stability.",
+              "ja": "民生用電池の安全基準が厳しくなる流れは、熱安定性の高いセパレータの価値を訴求しやすい環境につながる可能性があります。"
+            },
+            "cons": {
+              "ko": "이 규정은 휴대 방법에 관한 것으로 분리막 수요나 가격에 직접 미치는 영향은 거의 없습니다.",
+              "en": "The rule is about how batteries are carried, so it has little direct effect on separator demand or prices.",
+              "ja": "この規則は持ち運び方法に関するもので、セパレータの需要や価格への直接的な影響はほとんどありません。"
+            }
+          }
+        },
+        {
+          "id": "dnv-ship-battery-safety-score-20270101",
+          "category": "cell",
+          "format": "brief",
+          "subject": {
+            "ko": "DNV 선박 배터리 안전",
+            "en": "DNV ship battery safety",
+            "ja": "DNV船舶電池の安全"
+          },
+          "title": {
+            "ko": "DNV 연구진, 선박 배터리 안전을 실시간으로 보여주는 '안전 상태' 지표 제안",
+            "en": "DNV researchers propose a live 'State of Safety' score for ship batteries",
+            "ja": "DNVの研究者、船舶用電池の安全度をリアルタイムで示す「安全状態」指標を提案"
+          },
+          "summary": {
+            "ko": "해운 매체 마린크래프트에 따르면 DNV 연구진이 선박 배터리가 위험에 얼마나 가까운지 승무원이 실시간으로 확인할 수 있는 지표를 제안했습니다. 고장이 화재로 번지기 전에 경고하는 것이 목적입니다. 제안 단계의 연구이며 제가 확인한 범위에서는 도입 시기가 나와 있지 않습니다.",
+            "en": "Maritime outlet MarineCraft reports that DNV researchers proposed a measure that lets crews track in real time how close a ship's battery is to danger. It aims to warn crews before a fault turns into a fire. This is a proposal, and I found no rollout date.",
+            "ja": "海事メディアのMarineCraftによると、DNVの研究者が、船の電池がどれだけ危険に近いかを乗組員がリアルタイムで確認できる指標を提案しました。不具合が火災に発展する前に警告することが狙いです。提案段階の研究で、確認できた範囲では導入時期は示されていません。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "MarineCraft",
+            "date": "2027-01-01",
+            "url": "https://marinecraft.my/dnv-researchers-propose-a-live-safety-score-for-ship-batteries"
+          },
+          "impact": {
+            "stance": "neutral",
+            "pros": {
+              "ko": "전지 안전을 수치로 관리하려는 움직임이 커지면 내부 단락을 막는 분리막의 안전 성능이 더 주목받을 수 있습니다.",
+              "en": "As batteries come to be managed with safety metrics, the safety performance of separators, which help prevent internal short circuits, may draw more attention.",
+              "ja": "電池の安全を数値で管理する動きが広がれば、内部短絡を防ぐセパレータの安全性能がより注目される可能性があります。"
+            },
+            "cons": {
+              "ko": "제안 단계의 모니터링 지표여서 분리막 사양이나 수요에 직접 연결되는 내용은 기사에 없습니다.",
+              "en": "It is a proposed monitoring metric, and the article does not link it directly to separator specifications or demand.",
+              "ja": "提案段階の監視指標であり、セパレータの仕様や需要に直結する内容は記事にありません。"
+            }
+          }
+        },
+        {
+          "id": "toyota-solid-state-2027-2028-20261229",
+          "category": "nextgen",
+          "format": "brief",
+          "subject": {
+            "ko": "도요타 전고체 전지",
+            "en": "Toyota solid-state",
+            "ja": "トヨタ全固体電池"
+          },
+          "title": {
+            "ko": "도요타 전고체 전지, 2027~2028년 양산 일정 유지 보도",
+            "en": "Toyota's solid-state battery reported to stay on track for 2027-2028",
+            "ja": "トヨタの全固体電池、2027〜2028年の量産予定を維持と報道"
+          },
+          "summary": {
+            "ko": "자동차 매체 오토모티브 애딕츠는 도요타가 전고체 전지 양산 일정을 2027~2028년으로 유지하고 제조 공정을 준비 중이라고 전했습니다. 충방전 때 내부가 팽창·수축해 균열이 생기는 문제를 특수 소재와 구조로 개선했다는 회사 측 설명도 담겼습니다. 이 기사는 3일 전 게재돼 48시간 기준을 벗어나며, 양산은 어디까지나 예정입니다.",
+            "en": "Automotive Addicts reports that Toyota is keeping its solid-state battery production target at 2027-2028 and preparing manufacturing processes. It also relays Toyota's claim of progress on cracking caused by cells swelling and shrinking during charging. The article was posted about three days ago, outside the 48-hour window, and production is still only a plan.",
+            "ja": "自動車メディアのAutomotive Addictsは、トヨタが全固体電池の量産目標を2027〜2028年に維持し、製造工程を準備していると伝えました。充放電時の膨張・収縮による割れの問題を、特殊な材料と構造で改善したというトヨタ側の説明も紹介しています。記事は3日前の掲載で48時間の基準から外れており、量産はあくまで予定です。"
+          },
+          "companies": [
+            "toyota"
+          ],
+          "materials": [
+            "solidstate"
+          ],
+          "source": {
+            "name": "Automotive Addicts",
+            "date": "2026-12-29",
+            "url": "https://www.automotiveaddicts.com/127942/toyotas-solid-state-ev-batteries-on-track-2027-could-change-electric-car-game"
+          },
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "초기 전고체는 생산량이 제한적일 것으로 보여 당분간 리튬이온 전지와 분리막 수요가 유지될 가능성이 있습니다.",
+              "en": "Early solid-state output is likely to be limited, so demand for lithium-ion cells and separators may hold for some time.",
+              "ja": "初期の全固体電池は生産規模が限られるとみられ、当面はリチウムイオン電池とセパレータの需要が続く可能性があります。"
+            },
+            "cons": {
+              "ko": "전고체는 고체 전해질이 분리막 역할을 대신하는 구조가 많아, 장기적으로 분리막 수요가 줄 가능성이 있습니다. 일정이 확정되면 고객사의 투자 방향에도 영향을 줄 수 있습니다.",
+              "en": "Many solid-state designs use a solid electrolyte in place of a separator, so long-term separator demand could shrink. A firm schedule may also influence customers' investment choices.",
+              "ja": "全固体電池は固体電解質がセパレータの役割を担う構造が多く、長期的にはセパレータ需要が減る可能性があります。スケジュールが固まれば、顧客の投資方針にも影響し得ます。"
+            }
+          }
+        },
+        {
+          "id": "australia-battery-rebate-step-down-20270101",
+          "category": "policy",
+          "format": "brief",
+          "subject": {
+            "ko": "호주 가정용 배터리 보조금",
+            "en": "Australia battery rebate",
+            "ja": "豪州の家庭用蓄電池補助"
+          },
+          "title": {
+            "ko": "호주 가정용 배터리 연방 보조금, 1월 1일부터 약 16% 축소",
+            "en": "Australia's federal home battery rebate drops about 16% from Jan. 1",
+            "ja": "豪州の家庭用蓄電池の連邦補助金、1月1日から約16%縮小"
+          },
+          "summary": {
+            "ko": "호주 에너지 업체 앰버에 따르면 1월 1일부터 가정용 배터리 보조금의 기본 인증서 비율이 kWh당 6.8에서 5.7로 내려가 약 16% 줄어듭니다. 다음 인하는 7월 1일로 예정돼 있습니다. 이 기사는 이전에 게재됐지만 제도 변경이 오늘 시행됩니다.",
+            "en": "Australian energy firm Amber says the base certificate rate for the home battery rebate falls from 6.8 to 5.7 per kWh from Jan. 1, a cut of about 16%. The next reduction is scheduled for July 1. The article was published earlier, but the change takes effect today.",
+            "ja": "豪州のエネルギー企業Amberによると、1月1日から家庭用蓄電池補助の基本証書レートがkWhあたり6.8から5.7に下がり、約16%減ります。次の引き下げは7月1日の予定です。記事は以前の掲載ですが、制度変更は本日施行されます。"
+          },
+          "companies": [],
+          "materials": [],
+          "source": {
+            "name": "Amber Electric",
+            "date": "2026-12-04",
+            "url": "https://www.amber.com.au/blog/solar-and-battery-rebates-are-changing-on-1-january-heres-what-you-need-to-know"
+          },
+          "related": [
+            {
+              "name": "3 Deadlines Battery and EV Buyers Need to Know Before April 2027 (Energy Matters)",
+              "url": "https://www.energymatters.com.au/renewable-news/battery-rebate-ev-tax-deadlines-2027/"
+            }
+          ],
+          "impact": {
+            "stance": "mixed",
+            "pros": {
+              "ko": "보조금이 축소돼도 2027년에 설치하는 배터리는 계속 지원을 받아, 가정용 ESS 수요 기반은 유지될 수 있습니다.",
+              "en": "Batteries installed in 2027 still qualify for support, so the base of home storage demand may hold up.",
+              "ja": "補助金が縮小しても2027年設置分は引き続き支援を受けられるため、家庭用蓄電の需要基盤は維持される可能性があります。"
+            },
+            "cons": {
+              "ko": "12월 막판 설치 쏠림 뒤 2027년 초 주문이 둔화될 수 있고, 추가 축소도 예정돼 있어 ESS용 셀·분리막 수요 전망에 불확실성이 남습니다.",
+              "en": "Installations rushed into December could slow early 2027 orders, and further cuts are scheduled, leaving uncertainty for storage cell and separator demand.",
+              "ja": "12月の駆け込み設置の反動で2027年初の注文が鈍る可能性があり、追加の縮小も予定されているため、蓄電用セル・セパレータ需要の見通しには不確実性が残ります。"
+            }
+          }
+        }
+      ],
+      "edition": 59
+    },
+    {
       "date": "2026-12-31",
       "title": {
         "ko": "삼성SDI, 스텔란티스 합작 지분 전량 인수·도레이첨단소재 분리막 철수·헝가리 보조금 분쟁 경고",
